@@ -8,6 +8,8 @@ Here a(6) is the least possible largest member of a set of six **distinct positi
 
 This package supports the updated lower bound for [OEIS A115040](https://oeis.org/A115040). It extends the earlier submission's evidence from S < 4,763,200,000,000 to S < 12,000,000,000,000, using the same enumeration source. The new continuations are supplied as compact evidence archives; their bulk five-set outputs remain outside this repository.
 
+This work was performed by the AI coding agents Claude (Anthropic) and Codex (OpenAI) under my supervision. A later result, a(6) > 10^14, is in the folder [`../bound-104t`](../bound-104t/README.md).
+
 ## 1. What was searched, and why it proves the bound
 
 Write a candidate sextuple in increasing order as

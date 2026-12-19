@@ -1,0 +1,8440 @@
+{
+ "tool": "close_fives.py",
+ "tool_version": "1.0",
+ "tool_sha256": "c2261b1ac2934260b2efaa898aecce759f4d00c8878c7cfa909465c469cf3b28",
+ "python": "3.14.4",
+ "status": "ok",
+ "statement": "for every input row, the listed extensions are all positive integers y, not a member, with y + x a perfect square for every member x = multiplier * entry; rows not listed have none, at any height of y",
+ "input": "quarter-104T.csv",
+ "input_sha256": "3c1fcb826fd0a14bf1eeac7e3b6ad34a8c97f3413f8c613290f828eb3d8efe99",
+ "input_bytes": 9892056,
+ "input_gzip": false,
+ "data_sha256": "3c1fcb826fd0a14bf1eeac7e3b6ad34a8c97f3413f8c613290f828eb3d8efe99",
+ "multiplier": 4,
+ "members_per_row": 5,
+ "rows": 140091,
+ "distinct_rows": 140091,
+ "largest_member": 103998814899272,
+ "candidates_examined": {
+  "method_a": 75914395,
+  "method_b": 96798335
+ },
+ "method_a": {
+  "pair": "two smallest members",
+  "factoring": "Miller-Rabin and Pollard rho, divisors from the prime factorisation",
+  "factor_pairs_examined": 100814779,
+  "candidates_examined": 75914395,
+  "positive_candidates_tested": 68057589,
+  "rows_with_extension": 0,
+  "extensions": 0
+ },
+ "method_b": {
+  "pair": "two largest members",
+  "factoring": "square link through the third largest member, trial division of the two cofactors",
+  "factor_pairs_examined": 127783860,
+  "candidates_examined": 96798335,
+  "positive_candidates_tested": 80011931,
+  "rows_with_extension": 0,
+  "extensions": 0
+ },
+ "methods_agree": true,
+ "disagreements": [],
+ "rows_with_extension_count": 0,
+ "rows_with_extension": [],
+ "member_hits_excluded": [
+  {
+   "line": 2,
+   "members_with_square_double": [
+    34711112
+   ]
+  },
+  {
+   "line": 3,
+   "members_with_square_double": [
+    45582152
+   ]
+  },
+  {
+   "line": 11,
+   "members_with_square_double": [
+    291949448
+   ]
+  },
+  {
+   "line": 12,
+   "members_with_square_double": [
+    293304200
+   ]
+  },
+  {
+   "line": 21,
+   "members_with_square_double": [
+    154094650952
+   ]
+  },
+  {
+   "line": 22,
+   "members_with_square_double": [
+    474936200
+   ]
+  },
+  {
+   "line": 23,
+   "members_with_square_double": [
+    478641800
+   ]
+  },
+  {
+   "line": 28,
+   "members_with_square_double": [
+    549394952
+   ]
+  },
+  {
+   "line": 30,
+   "members_with_square_double": [
+    561125000
+   ]
+  },
+  {
+   "line": 57,
+   "members_with_square_double": [
+    1227898568
+   ]
+  },
+  {
+   "line": 60,
+   "members_with_square_double": [
+    1239024200
+   ]
+  },
+  {
+   "line": 121,
+   "members_with_square_double": [
+    2358745928
+   ]
+  },
+  {
+   "line": 129,
+   "members_with_square_double": [
+    2453641352
+   ]
+  },
+  {
+   "line": 131,
+   "members_with_square_double": [
+    2482869512
+   ]
+  },
+  {
+   "line": 137,
+   "members_with_square_double": [
+    2573313800
+   ]
+  },
+  {
+   "line": 147,
+   "members_with_square_double": [
+    2721744200
+   ]
+  },
+  {
+   "line": 149,
+   "members_with_square_double": [
+    2740664648
+   ]
+  },
+  {
+   "line": 153,
+   "members_with_square_double": [
+    2821206728
+   ]
+  },
+  {
+   "line": 154,
+   "members_with_square_double": [
+    2823610952
+   ]
+  },
+  {
+   "line": 157,
+   "members_with_square_double": [
+    2874336200
+   ]
+  },
+  {
+   "line": 160,
+   "members_with_square_double": [
+    2949427208
+   ]
+  },
+  {
+   "line": 166,
+   "members_with_square_double": [
+    3151227272
+   ]
+  },
+  {
+   "line": 167,
+   "members_with_square_double": [
+    3214416200
+   ]
+  },
+  {
+   "line": 170,
+   "members_with_square_double": [
+    3294446792
+   ]
+  },
+  {
+   "line": 172,
+   "members_with_square_double": [
+    3351184712
+   ]
+  },
+  {
+   "line": 186,
+   "members_with_square_double": [
+    3590433800
+   ]
+  },
+  {
+   "line": 189,
+   "members_with_square_double": [
+    3633269768
+   ]
+  },
+  {
+   "line": 192,
+   "members_with_square_double": [
+    3743201288
+   ]
+  },
+  {
+   "line": 196,
+   "members_with_square_double": [
+    3778586312
+   ]
+  },
+  {
+   "line": 212,
+   "members_with_square_double": [
+    4058284232
+   ]
+  },
+  {
+   "line": 213,
+   "members_with_square_double": [
+    4077767432
+   ]
+  },
+  {
+   "line": 221,
+   "members_with_square_double": [
+    4220599688
+   ]
+  },
+  {
+   "line": 222,
+   "members_with_square_double": [
+    4231632008
+   ]
+  },
+  {
+   "line": 349,
+   "members_with_square_double": [
+    6721041800
+   ]
+  },
+  {
+   "line": 378,
+   "members_with_square_double": [
+    7333573832
+   ]
+  },
+  {
+   "line": 408,
+   "members_with_square_double": [
+    7895217800
+   ]
+  },
+  {
+   "line": 423,
+   "members_with_square_double": [
+    8071105352
+   ]
+  },
+  {
+   "line": 443,
+   "members_with_square_double": [
+    8416233800
+   ]
+  },
+  {
+   "line": 452,
+   "members_with_square_double": [
+    8520345800
+   ]
+  },
+  {
+   "line": 464,
+   "members_with_square_double": [
+    8841840200
+   ]
+  },
+  {
+   "line": 481,
+   "members_with_square_double": [
+    9160623368
+   ]
+  },
+  {
+   "line": 493,
+   "members_with_square_double": [
+    9502689800
+   ]
+  },
+  {
+   "line": 508,
+   "members_with_square_double": [
+    9702245000
+   ]
+  },
+  {
+   "line": 520,
+   "members_with_square_double": [
+    9794960648
+   ]
+  },
+  {
+   "line": 522,
+   "members_with_square_double": [
+    9842045000
+   ]
+  },
+  {
+   "line": 554,
+   "members_with_square_double": [
+    10538616200
+   ]
+  },
+  {
+   "line": 576,
+   "members_with_square_double": [
+    10895832200
+   ]
+  },
+  {
+   "line": 598,
+   "members_with_square_double": [
+    11402312072
+   ]
+  },
+  {
+   "line": 605,
+   "members_with_square_double": [
+    11628125000
+   ]
+  },
+  {
+   "line": 627,
+   "members_with_square_double": [
+    12003201800
+   ]
+  },
+  {
+   "line": 668,
+   "members_with_square_double": [
+    12771216200
+   ]
+  },
+  {
+   "line": 678,
+   "members_with_square_double": [
+    6706484333192
+   ]
+  },
+  {
+   "line": 683,
+   "members_with_square_double": [
+    13164153800
+   ]
+  },
+  {
+   "line": 684,
+   "members_with_square_double": [
+    13255176200
+   ]
+  },
+  {
+   "line": 694,
+   "members_with_square_double": [
+    13423738952
+   ]
+  },
+  {
+   "line": 714,
+   "members_with_square_double": [
+    13794605000
+   ]
+  },
+  {
+   "line": 721,
+   "members_with_square_double": [
+    13967889800
+   ]
+  },
+  {
+   "line": 740,
+   "members_with_square_double": [
+    14378688200
+   ]
+  },
+  {
+   "line": 747,
+   "members_with_square_double": [
+    14476532168
+   ]
+  },
+  {
+   "line": 759,
+   "members_with_square_double": [
+    14715730568
+   ]
+  },
+  {
+   "line": 781,
+   "members_with_square_double": [
+    15218145800
+   ]
+  },
+  {
+   "line": 804,
+   "members_with_square_double": [
+    15646805000
+   ]
+  },
+  {
+   "line": 816,
+   "members_with_square_double": [
+    15859805000
+   ]
+  },
+  {
+   "line": 820,
+   "members_with_square_double": [
+    15911139272
+   ]
+  },
+  {
+   "line": 858,
+   "members_with_square_double": [
+    16521984200
+   ]
+  },
+  {
+   "line": 880,
+   "members_with_square_double": [
+    16968504200
+   ]
+  },
+  {
+   "line": 881,
+   "members_with_square_double": [
+    16987668488
+   ]
+  },
+  {
+   "line": 887,
+   "members_with_square_double": [
+    17225907272
+   ]
+  },
+  {
+   "line": 907,
+   "members_with_square_double": [
+    17594628872
+   ]
+  },
+  {
+   "line": 920,
+   "members_with_square_double": [
+    36247810199048
+   ]
+  },
+  {
+   "line": 921,
+   "members_with_square_double": [
+    17879405000
+   ]
+  },
+  {
+   "line": 940,
+   "members_with_square_double": [
+    18343785800
+   ]
+  },
+  {
+   "line": 945,
+   "members_with_square_double": [
+    18409734728
+   ]
+  },
+  {
+   "line": 953,
+   "members_with_square_double": [
+    180492336200
+   ]
+  },
+  {
+   "line": 966,
+   "members_with_square_double": [
+    19016400200
+   ]
+  },
+  {
+   "line": 979,
+   "members_with_square_double": [
+    19290408200
+   ]
+  },
+  {
+   "line": 998,
+   "members_with_square_double": [
+    19636070792
+   ]
+  },
+  {
+   "line": 1000,
+   "members_with_square_double": [
+    19677312200
+   ]
+  },
+  {
+   "line": 1004,
+   "members_with_square_double": [
+    19772649800
+   ]
+  },
+  {
+   "line": 1045,
+   "members_with_square_double": [
+    20754993800
+   ]
+  },
+  {
+   "line": 1047,
+   "members_with_square_double": [
+    20769665672
+   ]
+  },
+  {
+   "line": 1069,
+   "members_with_square_double": [
+    21210584648
+   ]
+  },
+  {
+   "line": 1073,
+   "members_with_square_double": [
+    21255096200
+   ]
+  },
+  {
+   "line": 1078,
+   "members_with_square_double": [
+    21340953608
+   ]
+  },
+  {
+   "line": 1114,
+   "members_with_square_double": [
+    22273161800
+   ]
+  },
+  {
+   "line": 1144,
+   "members_with_square_double": [
+    22791125000
+   ]
+  },
+  {
+   "line": 1177,
+   "members_with_square_double": [
+    23370355208
+   ]
+  },
+  {
+   "line": 1271,
+   "members_with_square_double": [
+    25365627848
+   ]
+  },
+  {
+   "line": 1316,
+   "members_with_square_double": [
+    252092601800
+   ]
+  },
+  {
+   "line": 1341,
+   "members_with_square_double": [
+    26618627912
+   ]
+  },
+  {
+   "line": 1387,
+   "members_with_square_double": [
+    27466992200
+   ]
+  },
+  {
+   "line": 1519,
+   "members_with_square_double": [
+    30737121800
+   ]
+  },
+  {
+   "line": 1618,
+   "members_with_square_double": [
+    32836643912
+   ]
+  },
+  {
+   "line": 1639,
+   "members_with_square_double": [
+    33250015688
+   ]
+  },
+  {
+   "line": 1649,
+   "members_with_square_double": [
+    33475263752
+   ]
+  },
+  {
+   "line": 1662,
+   "members_with_square_double": [
+    33649368200
+   ]
+  },
+  {
+   "line": 1663,
+   "members_with_square_double": [
+    33668049032
+   ]
+  },
+  {
+   "line": 1683,
+   "members_with_square_double": [
+    33998931848
+   ]
+  },
+  {
+   "line": 1726,
+   "members_with_square_double": [
+    34688726408
+   ]
+  },
+  {
+   "line": 1758,
+   "members_with_square_double": [
+    35428025672
+   ]
+  },
+  {
+   "line": 1787,
+   "members_with_square_double": [
+    35803809608
+   ]
+  },
+  {
+   "line": 1899,
+   "members_with_square_double": [
+    38179687112
+   ]
+  },
+  {
+   "line": 1953,
+   "members_with_square_double": [
+    39284045000
+   ]
+  },
+  {
+   "line": 2018,
+   "members_with_square_double": [
+    40360950728
+   ]
+  },
+  {
+   "line": 2043,
+   "members_with_square_double": [
+    40983845000
+   ]
+  },
+  {
+   "line": 2082,
+   "members_with_square_double": [
+    41949140552
+   ]
+  },
+  {
+   "line": 2087,
+   "members_with_square_double": [
+    42032601800
+   ]
+  },
+  {
+   "line": 2110,
+   "members_with_square_double": [
+    42537444488
+   ]
+  },
+  {
+   "line": 2157,
+   "members_with_square_double": [
+    43325082248
+   ]
+  },
+  {
+   "line": 2246,
+   "members_with_square_double": [
+    44905249928
+   ]
+  },
+  {
+   "line": 2349,
+   "members_with_square_double": [
+    46714017800
+   ]
+  },
+  {
+   "line": 2385,
+   "members_with_square_double": [
+    47268285512
+   ]
+  },
+  {
+   "line": 2458,
+   "members_with_square_double": [
+    48516125000
+   ]
+  },
+  {
+   "line": 2492,
+   "members_with_square_double": [
+    5882573480648
+   ]
+  },
+  {
+   "line": 2623,
+   "members_with_square_double": [
+    174260103368
+   ]
+  },
+  {
+   "line": 2643,
+   "members_with_square_double": [
+    52176128648
+   ]
+  },
+  {
+   "line": 2673,
+   "members_with_square_double": [
+    52767009800
+   ]
+  },
+  {
+   "line": 2679,
+   "members_with_square_double": [
+    52860610952
+   ]
+  },
+  {
+   "line": 2704,
+   "members_with_square_double": [
+    53379513800
+   ]
+  },
+  {
+   "line": 2793,
+   "members_with_square_double": [
+    54720936200
+   ]
+  },
+  {
+   "line": 2795,
+   "members_with_square_double": [
+    54776528072
+   ]
+  },
+  {
+   "line": 2829,
+   "members_with_square_double": [
+    55278125000
+   ]
+  },
+  {
+   "line": 2966,
+   "members_with_square_double": [
+    6950110445000
+   ]
+  },
+  {
+   "line": 2988,
+   "members_with_square_double": [
+    245176431752
+   ]
+  },
+  {
+   "line": 3082,
+   "members_with_square_double": [
+    59992323272
+   ]
+  },
+  {
+   "line": 3099,
+   "members_with_square_double": [
+    60403147592
+   ]
+  },
+  {
+   "line": 3121,
+   "members_with_square_double": [
+    60767952200
+   ]
+  },
+  {
+   "line": 3220,
+   "members_with_square_double": [
+    62718902792
+   ]
+  },
+  {
+   "line": 3239,
+   "members_with_square_double": [
+    63076416200
+   ]
+  },
+  {
+   "line": 3326,
+   "members_with_square_double": [
+    64818721352
+   ]
+  },
+  {
+   "line": 3365,
+   "members_with_square_double": [
+    65526344072
+   ]
+  },
+  {
+   "line": 3391,
+   "members_with_square_double": [
+    66258192392
+   ]
+  },
+  {
+   "line": 3443,
+   "members_with_square_double": [
+    67055614472
+   ]
+  },
+  {
+   "line": 3502,
+   "members_with_square_double": [
+    68043605000
+   ]
+  },
+  {
+   "line": 3679,
+   "members_with_square_double": [
+    71504005448
+   ]
+  },
+  {
+   "line": 3719,
+   "members_with_square_double": [
+    3044613714248
+   ]
+  },
+  {
+   "line": 3873,
+   "members_with_square_double": [
+    76042200200
+   ]
+  },
+  {
+   "line": 3915,
+   "members_with_square_double": [
+    76996728200
+   ]
+  },
+  {
+   "line": 3928,
+   "members_with_square_double": [
+    77326713800
+   ]
+  },
+  {
+   "line": 3949,
+   "members_with_square_double": [
+    77745708488
+   ]
+  },
+  {
+   "line": 3976,
+   "members_with_square_double": [
+    9352068614792
+   ]
+  },
+  {
+   "line": 4176,
+   "members_with_square_double": [
+    81933139208
+   ]
+  },
+  {
+   "line": 4184,
+   "members_with_square_double": [
+    82069209800
+   ]
+  },
+  {
+   "line": 4385,
+   "members_with_square_double": [
+    3642548812232
+   ]
+  },
+  {
+   "line": 4390,
+   "members_with_square_double": [
+    86047772168
+   ]
+  },
+  {
+   "line": 4418,
+   "members_with_square_double": [
+    86632863752
+   ]
+  },
+  {
+   "line": 4565,
+   "members_with_square_double": [
+    10686489820232
+   ]
+  },
+  {
+   "line": 4573,
+   "members_with_square_double": [
+    89415438728
+   ]
+  },
+  {
+   "line": 5093,
+   "members_with_square_double": [
+    8531671704200
+   ]
+  },
+  {
+   "line": 5103,
+   "members_with_square_double": [
+    100246299848
+   ]
+  },
+  {
+   "line": 5177,
+   "members_with_square_double": [
+    101756431688
+   ]
+  },
+  {
+   "line": 5179,
+   "members_with_square_double": [
+    101799744200
+   ]
+  },
+  {
+   "line": 5356,
+   "members_with_square_double": [
+    2818688233928
+   ]
+  },
+  {
+   "line": 5362,
+   "members_with_square_double": [
+    9019099089800
+   ]
+  },
+  {
+   "line": 5442,
+   "members_with_square_double": [
+    6599853129800
+   ]
+  },
+  {
+   "line": 5453,
+   "members_with_square_double": [
+    67064274003272
+   ]
+  },
+  {
+   "line": 5476,
+   "members_with_square_double": [
+    108345125000
+   ]
+  },
+  {
+   "line": 5729,
+   "members_with_square_double": [
+    41863629033800
+   ]
+  },
+  {
+   "line": 5877,
+   "members_with_square_double": [
+    116275779848
+   ]
+  },
+  {
+   "line": 5944,
+   "members_with_square_double": [
+    10034572809800
+   ]
+  },
+  {
+   "line": 5975,
+   "members_with_square_double": [
+    118438445000
+   ]
+  },
+  {
+   "line": 6064,
+   "members_with_square_double": [
+    5087526853448
+   ]
+  },
+  {
+   "line": 6236,
+   "members_with_square_double": [
+    10562619144200
+   ]
+  },
+  {
+   "line": 6305,
+   "members_with_square_double": [
+    125642824328
+   ]
+  },
+  {
+   "line": 6375,
+   "members_with_square_double": [
+    126949542728
+   ]
+  },
+  {
+   "line": 6526,
+   "members_with_square_double": [
+    130771116872
+   ]
+  },
+  {
+   "line": 6648,
+   "members_with_square_double": [
+    133572129800
+   ]
+  },
+  {
+   "line": 6720,
+   "members_with_square_double": [
+    135044045000
+   ]
+  },
+  {
+   "line": 6780,
+   "members_with_square_double": [
+    11659330761800
+   ]
+  },
+  {
+   "line": 7090,
+   "members_with_square_double": [
+    12227996045000
+   ]
+  },
+  {
+   "line": 7122,
+   "members_with_square_double": [
+    144337048328
+   ]
+  },
+  {
+   "line": 7281,
+   "members_with_square_double": [
+    147674385800
+   ]
+  },
+  {
+   "line": 7311,
+   "members_with_square_double": [
+    148218345800
+   ]
+  },
+  {
+   "line": 7327,
+   "members_with_square_double": [
+    148850592200
+   ]
+  },
+  {
+   "line": 7594,
+   "members_with_square_double": [
+    176929209800
+   ]
+  },
+  {
+   "line": 7624,
+   "members_with_square_double": [
+    155470032200
+   ]
+  },
+  {
+   "line": 7637,
+   "members_with_square_double": [
+    26199099297800
+   ]
+  },
+  {
+   "line": 7688,
+   "members_with_square_double": [
+    14009216021768
+   ]
+  },
+  {
+   "line": 7743,
+   "members_with_square_double": [
+    158225625800
+   ]
+  },
+  {
+   "line": 7782,
+   "members_with_square_double": [
+    159167590472
+   ]
+  },
+  {
+   "line": 7787,
+   "members_with_square_double": [
+    159239817800
+   ]
+  },
+  {
+   "line": 7902,
+   "members_with_square_double": [
+    161641608200
+   ]
+  },
+  {
+   "line": 8031,
+   "members_with_square_double": [
+    164497008200
+   ]
+  },
+  {
+   "line": 8054,
+   "members_with_square_double": [
+    165186024200
+   ]
+  },
+  {
+   "line": 8072,
+   "members_with_square_double": [
+    165641563592
+   ]
+  },
+  {
+   "line": 8288,
+   "members_with_square_double": [
+    170324828552
+   ]
+  },
+  {
+   "line": 8383,
+   "members_with_square_double": [
+    172531128200
+   ]
+  },
+  {
+   "line": 8426,
+   "members_with_square_double": [
+    37588438305800
+   ]
+  },
+  {
+   "line": 8735,
+   "members_with_square_double": [
+    180694268168
+   ]
+  },
+  {
+   "line": 8845,
+   "members_with_square_double": [
+    727541243912
+   ]
+  },
+  {
+   "line": 8928,
+   "members_with_square_double": [
+    31533139339592
+   ]
+  },
+  {
+   "line": 9065,
+   "members_with_square_double": [
+    188755968200
+   ]
+  },
+  {
+   "line": 9141,
+   "members_with_square_double": [
+    190677825800
+   ]
+  },
+  {
+   "line": 9386,
+   "members_with_square_double": [
+    196667341448
+   ]
+  },
+  {
+   "line": 9470,
+   "members_with_square_double": [
+    198538209800
+   ]
+  },
+  {
+   "line": 9543,
+   "members_with_square_double": [
+    199901645000
+   ]
+  },
+  {
+   "line": 9584,
+   "members_with_square_double": [
+    200752359368
+   ]
+  },
+  {
+   "line": 9588,
+   "members_with_square_double": [
+    755982672200
+   ]
+  },
+  {
+   "line": 9631,
+   "members_with_square_double": [
+    201594720392
+   ]
+  },
+  {
+   "line": 9724,
+   "members_with_square_double": [
+    203391868808
+   ]
+  },
+  {
+   "line": 9832,
+   "members_with_square_double": [
+    205961321672
+   ]
+  },
+  {
+   "line": 10051,
+   "members_with_square_double": [
+    210982284872
+   ]
+  },
+  {
+   "line": 10195,
+   "members_with_square_double": [
+    214300332488
+   ]
+  },
+  {
+   "line": 10198,
+   "members_with_square_double": [
+    214357947848
+   ]
+  },
+  {
+   "line": 10429,
+   "members_with_square_double": [
+    19566590972552
+   ]
+  },
+  {
+   "line": 10511,
+   "members_with_square_double": [
+    220992816200
+   ]
+  },
+  {
+   "line": 10523,
+   "members_with_square_double": [
+    221189646728
+   ]
+  },
+  {
+   "line": 10572,
+   "members_with_square_double": [
+    222308452808
+   ]
+  },
+  {
+   "line": 10635,
+   "members_with_square_double": [
+    223718956232
+   ]
+  },
+  {
+   "line": 10671,
+   "members_with_square_double": [
+    224645682632
+   ]
+  },
+  {
+   "line": 10679,
+   "members_with_square_double": [
+    72721848240008
+   ]
+  },
+  {
+   "line": 10740,
+   "members_with_square_double": [
+    7622247768200
+   ]
+  },
+  {
+   "line": 10978,
+   "members_with_square_double": [
+    231638127368
+   ]
+  },
+  {
+   "line": 11005,
+   "members_with_square_double": [
+    232275648200
+   ]
+  },
+  {
+   "line": 11010,
+   "members_with_square_double": [
+    232357445000
+   ]
+  },
+  {
+   "line": 11143,
+   "members_with_square_double": [
+    235174536200
+   ]
+  },
+  {
+   "line": 11256,
+   "members_with_square_double": [
+    237903742472
+   ]
+  },
+  {
+   "line": 11266,
+   "members_with_square_double": [
+    238229433800
+   ]
+  },
+  {
+   "line": 11380,
+   "members_with_square_double": [
+    240609845000
+   ]
+  },
+  {
+   "line": 11446,
+   "members_with_square_double": [
+    242327726792
+   ]
+  },
+  {
+   "line": 11596,
+   "members_with_square_double": [
+    245944508552
+   ]
+  },
+  {
+   "line": 11746,
+   "members_with_square_double": [
+    249684177800
+   ]
+  },
+  {
+   "line": 11765,
+   "members_with_square_double": [
+    250136645000
+   ]
+  },
+  {
+   "line": 11881,
+   "members_with_square_double": [
+    253258445000
+   ]
+  },
+  {
+   "line": 12025,
+   "members_with_square_double": [
+    256955599688
+   ]
+  },
+  {
+   "line": 12106,
+   "members_with_square_double": [
+    259041624200
+   ]
+  },
+  {
+   "line": 12332,
+   "members_with_square_double": [
+    264430281992
+   ]
+  },
+  {
+   "line": 12410,
+   "members_with_square_double": [
+    266523005000
+   ]
+  },
+  {
+   "line": 12425,
+   "members_with_square_double": [
+    266932017800
+   ]
+  },
+  {
+   "line": 12466,
+   "members_with_square_double": [
+    268207809608
+   ]
+  },
+  {
+   "line": 12498,
+   "members_with_square_double": [
+    268893777800
+   ]
+  },
+  {
+   "line": 12501,
+   "members_with_square_double": [
+    268987653512
+   ]
+  },
+  {
+   "line": 12519,
+   "members_with_square_double": [
+    269516009672
+   ]
+  },
+  {
+   "line": 12758,
+   "members_with_square_double": [
+    275843237768
+   ]
+  },
+  {
+   "line": 12807,
+   "members_with_square_double": [
+    480446991752
+   ]
+  },
+  {
+   "line": 12924,
+   "members_with_square_double": [
+    279701138312
+   ]
+  },
+  {
+   "line": 12956,
+   "members_with_square_double": [
+    280389658952
+   ]
+  },
+  {
+   "line": 13024,
+   "members_with_square_double": [
+    281805273800
+   ]
+  },
+  {
+   "line": 13178,
+   "members_with_square_double": [
+    285873849800
+   ]
+  },
+  {
+   "line": 13244,
+   "members_with_square_double": [
+    287497312328
+   ]
+  },
+  {
+   "line": 13375,
+   "members_with_square_double": [
+    290306760200
+   ]
+  },
+  {
+   "line": 13428,
+   "members_with_square_double": [
+    291435585800
+   ]
+  },
+  {
+   "line": 13682,
+   "members_with_square_double": [
+    297809835848
+   ]
+  },
+  {
+   "line": 13703,
+   "members_with_square_double": [
+    298310148872
+   ]
+  },
+  {
+   "line": 13736,
+   "members_with_square_double": [
+    299392505672
+   ]
+  },
+  {
+   "line": 13772,
+   "members_with_square_double": [
+    300452016200
+   ]
+  },
+  {
+   "line": 13859,
+   "members_with_square_double": [
+    302950166408
+   ]
+  },
+  {
+   "line": 13881,
+   "members_with_square_double": [
+    303411152072
+   ]
+  },
+  {
+   "line": 13897,
+   "members_with_square_double": [
+    346781251208
+   ]
+  },
+  {
+   "line": 14063,
+   "members_with_square_double": [
+    9917009265800
+   ]
+  },
+  {
+   "line": 14190,
+   "members_with_square_double": [
+    311528817800
+   ]
+  },
+  {
+   "line": 14226,
+   "members_with_square_double": [
+    312508368200
+   ]
+  },
+  {
+   "line": 14231,
+   "members_with_square_double": [
+    312660177992
+   ]
+  },
+  {
+   "line": 14283,
+   "members_with_square_double": [
+    101570184731912
+   ]
+  },
+  {
+   "line": 14362,
+   "members_with_square_double": [
+    315627837128
+   ]
+  },
+  {
+   "line": 14494,
+   "members_with_square_double": [
+    319453033928
+   ]
+  },
+  {
+   "line": 14666,
+   "members_with_square_double": [
+    323906248712
+   ]
+  },
+  {
+   "line": 14728,
+   "members_with_square_double": [
+    325369537928
+   ]
+  },
+  {
+   "line": 14745,
+   "members_with_square_double": [
+    4297620075848
+   ]
+  },
+  {
+   "line": 14831,
+   "members_with_square_double": [
+    328085640968
+   ]
+  },
+  {
+   "line": 14877,
+   "members_with_square_double": [
+    328967560712
+   ]
+  },
+  {
+   "line": 14922,
+   "members_with_square_double": [
+    330175632200
+   ]
+  },
+  {
+   "line": 15167,
+   "members_with_square_double": [
+    336524798408
+   ]
+  },
+  {
+   "line": 15236,
+   "members_with_square_double": [
+    12885954086408
+   ]
+  },
+  {
+   "line": 15299,
+   "members_with_square_double": [
+    340784563592
+   ]
+  },
+  {
+   "line": 15437,
+   "members_with_square_double": [
+    344738900552
+   ]
+  },
+  {
+   "line": 15587,
+   "members_with_square_double": [
+    348235182152
+   ]
+  },
+  {
+   "line": 15623,
+   "members_with_square_double": [
+    14831091845000
+   ]
+  },
+  {
+   "line": 15627,
+   "members_with_square_double": [
+    349244045768
+   ]
+  },
+  {
+   "line": 15639,
+   "members_with_square_double": [
+    349384466888
+   ]
+  },
+  {
+   "line": 15652,
+   "members_with_square_double": [
+    349678774088
+   ]
+  },
+  {
+   "line": 15726,
+   "members_with_square_double": [
+    351648461192
+   ]
+  },
+  {
+   "line": 15767,
+   "members_with_square_double": [
+    2334657969800
+   ]
+  },
+  {
+   "line": 15813,
+   "members_with_square_double": [
+    353724605000
+   ]
+  },
+  {
+   "line": 15822,
+   "members_with_square_double": [
+    1155838488200
+   ]
+  },
+  {
+   "line": 15932,
+   "members_with_square_double": [
+    357272807432
+   ]
+  },
+  {
+   "line": 15969,
+   "members_with_square_double": [
+    4084870846088
+   ]
+  },
+  {
+   "line": 16000,
+   "members_with_square_double": [
+    877139529032
+   ]
+  },
+  {
+   "line": 16029,
+   "members_with_square_double": [
+    93016234277192
+   ]
+  },
+  {
+   "line": 16135,
+   "members_with_square_double": [
+    362621499272
+   ]
+  },
+  {
+   "line": 16160,
+   "members_with_square_double": [
+    363173553800
+   ]
+  },
+  {
+   "line": 16176,
+   "members_with_square_double": [
+    2105163220232
+   ]
+  },
+  {
+   "line": 16392,
+   "members_with_square_double": [
+    369383877128
+   ]
+  },
+  {
+   "line": 16495,
+   "members_with_square_double": [
+    956305776392
+   ]
+  },
+  {
+   "line": 16603,
+   "members_with_square_double": [
+    33460028349512
+   ]
+  },
+  {
+   "line": 16643,
+   "members_with_square_double": [
+    33934925257928
+   ]
+  },
+  {
+   "line": 16724,
+   "members_with_square_double": [
+    378425640392
+   ]
+  },
+  {
+   "line": 16765,
+   "members_with_square_double": [
+    379721265800
+   ]
+  },
+  {
+   "line": 17033,
+   "members_with_square_double": [
+    13034494704200
+   ]
+  },
+  {
+   "line": 17038,
+   "members_with_square_double": [
+    386978271752
+   ]
+  },
+  {
+   "line": 17094,
+   "members_with_square_double": [
+    388112216648
+   ]
+  },
+  {
+   "line": 17189,
+   "members_with_square_double": [
+    390568896200
+   ]
+  },
+  {
+   "line": 17497,
+   "members_with_square_double": [
+    398978152328
+   ]
+  },
+  {
+   "line": 17507,
+   "members_with_square_double": [
+    399278352200
+   ]
+  },
+  {
+   "line": 17672,
+   "members_with_square_double": [
+    40832419329800
+   ]
+  },
+  {
+   "line": 17731,
+   "members_with_square_double": [
+    405306057800
+   ]
+  },
+  {
+   "line": 17779,
+   "members_with_square_double": [
+    406430460872
+   ]
+  },
+  {
+   "line": 17839,
+   "members_with_square_double": [
+    407773130888
+   ]
+  },
+  {
+   "line": 17981,
+   "members_with_square_double": [
+    411850728200
+   ]
+  },
+  {
+   "line": 18430,
+   "members_with_square_double": [
+    424227342728
+   ]
+  },
+  {
+   "line": 18591,
+   "members_with_square_double": [
+    428838013832
+   ]
+  },
+  {
+   "line": 18687,
+   "members_with_square_double": [
+    3797271936200
+   ]
+  },
+  {
+   "line": 18846,
+   "members_with_square_double": [
+    435599112200
+   ]
+  },
+  {
+   "line": 18850,
+   "members_with_square_double": [
+    70536077832200
+   ]
+  },
+  {
+   "line": 18911,
+   "members_with_square_double": [
+    814072688072
+   ]
+  },
+  {
+   "line": 19383,
+   "members_with_square_double": [
+    451155005000
+   ]
+  },
+  {
+   "line": 19417,
+   "members_with_square_double": [
+    452105405000
+   ]
+  },
+  {
+   "line": 19532,
+   "members_with_square_double": [
+    6002461097672
+   ]
+  },
+  {
+   "line": 19536,
+   "members_with_square_double": [
+    455420592200
+   ]
+  },
+  {
+   "line": 19730,
+   "members_with_square_double": [
+    460888324232
+   ]
+  },
+  {
+   "line": 19792,
+   "members_with_square_double": [
+    17146391424008
+   ]
+  },
+  {
+   "line": 19926,
+   "members_with_square_double": [
+    466929690248
+   ]
+  },
+  {
+   "line": 20004,
+   "members_with_square_double": [
+    469042614152
+   ]
+  },
+  {
+   "line": 20027,
+   "members_with_square_double": [
+    469693704200
+   ]
+  },
+  {
+   "line": 20252,
+   "members_with_square_double": [
+    14191980537800
+   ]
+  },
+  {
+   "line": 20261,
+   "members_with_square_double": [
+    476393413832
+   ]
+  },
+  {
+   "line": 20356,
+   "members_with_square_double": [
+    479482907912
+   ]
+  },
+  {
+   "line": 20476,
+   "members_with_square_double": [
+    483085521800
+   ]
+  },
+  {
+   "line": 20478,
+   "members_with_square_double": [
+    16281842865800
+   ]
+  },
+  {
+   "line": 20487,
+   "members_with_square_double": [
+    483297860168
+   ]
+  },
+  {
+   "line": 20623,
+   "members_with_square_double": [
+    486591125000
+   ]
+  },
+  {
+   "line": 20709,
+   "members_with_square_double": [
+    489222709448
+   ]
+  },
+  {
+   "line": 20711,
+   "members_with_square_double": [
+    710560741832
+   ]
+  },
+  {
+   "line": 20946,
+   "members_with_square_double": [
+    495510125000
+   ]
+  },
+  {
+   "line": 21069,
+   "members_with_square_double": [
+    499460145800
+   ]
+  },
+  {
+   "line": 21122,
+   "members_with_square_double": [
+    500804323208
+   ]
+  },
+  {
+   "line": 21227,
+   "members_with_square_double": [
+    503610494408
+   ]
+  },
+  {
+   "line": 21242,
+   "members_with_square_double": [
+    47743451313800
+   ]
+  },
+  {
+   "line": 21407,
+   "members_with_square_double": [
+    508955747528
+   ]
+  },
+  {
+   "line": 21518,
+   "members_with_square_double": [
+    511808913800
+   ]
+  },
+  {
+   "line": 22072,
+   "members_with_square_double": [
+    16958672649800
+   ]
+  },
+  {
+   "line": 22267,
+   "members_with_square_double": [
+    533028125000
+   ]
+  },
+  {
+   "line": 22287,
+   "members_with_square_double": [
+    533581688648
+   ]
+  },
+  {
+   "line": 22555,
+   "members_with_square_double": [
+    541386719048
+   ]
+  },
+  {
+   "line": 22601,
+   "members_with_square_double": [
+    1159417281992
+   ]
+  },
+  {
+   "line": 22869,
+   "members_with_square_double": [
+    550221480200
+   ]
+  },
+  {
+   "line": 22918,
+   "members_with_square_double": [
+    551985245000,
+    3036387245000
+   ]
+  },
+  {
+   "line": 23012,
+   "members_with_square_double": [
+    554535079688
+   ]
+  },
+  {
+   "line": 23219,
+   "members_with_square_double": [
+    560312745608
+   ]
+  },
+  {
+   "line": 23258,
+   "members_with_square_double": [
+    561320982152,
+    3087741721352
+   ]
+  },
+  {
+   "line": 23405,
+   "members_with_square_double": [
+    565303445000
+   ]
+  },
+  {
+   "line": 23432,
+   "members_with_square_double": [
+    566018208392,
+    3113580451592
+   ]
+  },
+  {
+   "line": 23760,
+   "members_with_square_double": [
+    575471376200,
+    3165580896200
+   ]
+  },
+  {
+   "line": 23768,
+   "members_with_square_double": [
+    575711712968
+   ]
+  },
+  {
+   "line": 23781,
+   "members_with_square_double": [
+    1271278905800
+   ]
+  },
+  {
+   "line": 23888,
+   "members_with_square_double": [
+    22035743970248
+   ]
+  },
+  {
+   "line": 23903,
+   "members_with_square_double": [
+    580227317768,
+    3191742610568
+   ]
+  },
+  {
+   "line": 24078,
+   "members_with_square_double": [
+    585426921800
+   ]
+  },
+  {
+   "line": 24119,
+   "members_with_square_double": [
+    586448832008
+   ]
+  },
+  {
+   "line": 24136,
+   "members_with_square_double": [
+    586908115592
+   ]
+  },
+  {
+   "line": 24235,
+   "members_with_square_double": [
+    589797916232,
+    3244389023432
+   ]
+  },
+  {
+   "line": 24236,
+   "members_with_square_double": [
+    589797916232
+   ]
+  },
+  {
+   "line": 24406,
+   "members_with_square_double": [
+    594612573128,
+    3270873721928
+   ]
+  },
+  {
+   "line": 24433,
+   "members_with_square_double": [
+    595502767112
+   ]
+  },
+  {
+   "line": 24532,
+   "members_with_square_double": [
+    598938857288
+   ]
+  },
+  {
+   "line": 24612,
+   "members_with_square_double": [
+    12965841121928
+   ]
+  },
+  {
+   "line": 24621,
+   "members_with_square_double": [
+    26987940830792
+   ]
+  },
+  {
+   "line": 24695,
+   "members_with_square_double": [
+    603439008200
+   ]
+  },
+  {
+   "line": 24717,
+   "members_with_square_double": [
+    604300602248,
+    3324166103048
+   ]
+  },
+  {
+   "line": 24892,
+   "members_with_square_double": [
+    609173974472,
+    3350973785672
+   ]
+  },
+  {
+   "line": 25146,
+   "members_with_square_double": [
+    59671213982408
+   ]
+  },
+  {
+   "line": 25187,
+   "members_with_square_double": [
+    618979434248,
+    3404912135048
+   ]
+  },
+  {
+   "line": 25359,
+   "members_with_square_double": [
+    623911521800,
+    3432042801800
+   ]
+  },
+  {
+   "line": 25502,
+   "members_with_square_double": [
+    26696796748232
+   ]
+  },
+  {
+   "line": 25585,
+   "members_with_square_double": [
+    629841495368
+   ]
+  },
+  {
+   "line": 25632,
+   "members_with_square_double": [
+    28304234649800
+   ]
+  },
+  {
+   "line": 25691,
+   "members_with_square_double": [
+    632790000200
+   ]
+  },
+  {
+   "line": 25728,
+   "members_with_square_double": [
+    633834412232,
+    3486627119432
+   ]
+  },
+  {
+   "line": 25914,
+   "members_with_square_double": [
+    638825215112,
+    3514080770312
+   ]
+  },
+  {
+   "line": 26098,
+   "members_with_square_double": [
+    644153360648
+   ]
+  },
+  {
+   "line": 26161,
+   "members_with_square_double": [
+    23948265707912
+   ]
+  },
+  {
+   "line": 26244,
+   "members_with_square_double": [
+    648865536200,
+    3569311056200
+   ]
+  },
+  {
+   "line": 26338,
+   "members_with_square_double": [
+    5971041827912
+   ]
+  },
+  {
+   "line": 26396,
+   "members_with_square_double": [
+    653915054408,
+    3597087691208
+   ]
+  },
+  {
+   "line": 26413,
+   "members_with_square_double": [
+    654546476168
+   ]
+  },
+  {
+   "line": 26553,
+   "members_with_square_double": [
+    21183670680200
+   ]
+  },
+  {
+   "line": 26615,
+   "members_with_square_double": [
+    661365005000
+   ]
+  },
+  {
+   "line": 26686,
+   "members_with_square_double": [
+    663694855688
+   ]
+  },
+  {
+   "line": 26703,
+   "members_with_square_double": [
+    664072806152,
+    3652963945352
+   ]
+  },
+  {
+   "line": 26870,
+   "members_with_square_double": [
+    669181039688,
+    3681063564488
+   ]
+  },
+  {
+   "line": 27201,
+   "members_with_square_double": [
+    679456222088,
+    3737585786888
+   ]
+  },
+  {
+   "line": 27252,
+   "members_with_square_double": [
+    8807186257352
+   ]
+  },
+  {
+   "line": 27373,
+   "members_with_square_double": [
+    684623170952,
+    3766008390152
+   ]
+  },
+  {
+   "line": 27432,
+   "members_with_square_double": [
+    6435078125000
+   ]
+  },
+  {
+   "line": 27499,
+   "members_with_square_double": [
+    34968579884168
+   ]
+  },
+  {
+   "line": 27574,
+   "members_with_square_double": [
+    31030843274888
+   ]
+  },
+  {
+   "line": 27595,
+   "members_with_square_double": [
+    692358513800
+   ]
+  },
+  {
+   "line": 27686,
+   "members_with_square_double": [
+    695015784008,
+    3823176580808
+   ]
+  },
+  {
+   "line": 27847,
+   "members_with_square_double": [
+    700241448200,
+    3851922168200
+   ]
+  },
+  {
+   "line": 27879,
+   "members_with_square_double": [
+    701179030472
+   ]
+  },
+  {
+   "line": 28168,
+   "members_with_square_double": [
+    710751491912,
+    3909736327112
+   ]
+  },
+  {
+   "line": 28216,
+   "members_with_square_double": [
+    712221125000
+   ]
+  },
+  {
+   "line": 28360,
+   "members_with_square_double": [
+    716035871432,
+    3938804898632
+   ]
+  },
+  {
+   "line": 28385,
+   "members_with_square_double": [
+    8629004542088
+   ]
+  },
+  {
+   "line": 28516,
+   "members_with_square_double": [
+    721272561800
+   ]
+  },
+  {
+   "line": 28584,
+   "members_with_square_double": [
+    32441158080968
+   ]
+  },
+  {
+   "line": 28620,
+   "members_with_square_double": [
+    27525617900552
+   ]
+  },
+  {
+   "line": 28640,
+   "members_with_square_double": [
+    16979784885128
+   ]
+  },
+  {
+   "line": 28700,
+   "members_with_square_double": [
+    726663345800,
+    3997265025800
+   ]
+  },
+  {
+   "line": 28855,
+   "members_with_square_double": [
+    732006440648,
+    4026656581448
+   ]
+  },
+  {
+   "line": 29150,
+   "members_with_square_double": [
+    740792788808
+   ]
+  },
+  {
+   "line": 29210,
+   "members_with_square_double": [
+    742751345672,
+    4085762676872
+   ]
+  },
+  {
+   "line": 29248,
+   "members_with_square_double": [
+    743863318088
+   ]
+  },
+  {
+   "line": 29261,
+   "members_with_square_double": [
+    744253680968
+   ]
+  },
+  {
+   "line": 29391,
+   "members_with_square_double": [
+    748153155848,
+    4115477216648
+   ]
+  },
+  {
+   "line": 29403,
+   "members_with_square_double": [
+    748378248200
+   ]
+  },
+  {
+   "line": 29492,
+   "members_with_square_double": [
+    16196085276872
+   ]
+  },
+  {
+   "line": 29520,
+   "members_with_square_double": [
+    751945087112
+   ]
+  },
+  {
+   "line": 29523,
+   "members_with_square_double": [
+    1701090125000
+   ]
+  },
+  {
+   "line": 29771,
+   "members_with_square_double": [
+    759054918728
+   ]
+  },
+  {
+   "line": 29837,
+   "members_with_square_double": [
+    8087839805000
+   ]
+  },
+  {
+   "line": 30367,
+   "members_with_square_double": [
+    10264563652232
+   ]
+  },
+  {
+   "line": 30650,
+   "members_with_square_double": [
+    787407083528
+   ]
+  },
+  {
+   "line": 30676,
+   "members_with_square_double": [
+    35355808680200
+   ]
+  },
+  {
+   "line": 30777,
+   "members_with_square_double": [
+    80031541886408
+   ]
+  },
+  {
+   "line": 30845,
+   "members_with_square_double": [
+    793553059208
+   ]
+  },
+  {
+   "line": 31040,
+   "members_with_square_double": [
+    800016362888
+   ]
+  },
+  {
+   "line": 31046,
+   "members_with_square_double": [
+    800228884232
+   ]
+  },
+  {
+   "line": 31056,
+   "members_with_square_double": [
+    3905062257800
+   ]
+  },
+  {
+   "line": 31213,
+   "members_with_square_double": [
+    51239386656200
+   ]
+  },
+  {
+   "line": 31214,
+   "members_with_square_double": [
+    806058887432
+   ]
+  },
+  {
+   "line": 31331,
+   "members_with_square_double": [
+    1545021826952
+   ]
+  },
+  {
+   "line": 31621,
+   "members_with_square_double": [
+    819584045000
+   ]
+  },
+  {
+   "line": 31670,
+   "members_with_square_double": [
+    36860144473352
+   ]
+  },
+  {
+   "line": 31692,
+   "members_with_square_double": [
+    55047117528200
+   ]
+  },
+  {
+   "line": 31764,
+   "members_with_square_double": [
+    55222356947912
+   ]
+  },
+  {
+   "line": 31805,
+   "members_with_square_double": [
+    55310081091272
+   ]
+  },
+  {
+   "line": 31894,
+   "members_with_square_double": [
+    55485738245000
+   ]
+  },
+  {
+   "line": 31899,
+   "members_with_square_double": [
+    829044439112
+   ]
+  },
+  {
+   "line": 31930,
+   "members_with_square_double": [
+    55573671255368
+   ]
+  },
+  {
+   "line": 31965,
+   "members_with_square_double": [
+    3978625569800
+   ]
+  },
+  {
+   "line": 31994,
+   "members_with_square_double": [
+    832013880392
+   ]
+  },
+  {
+   "line": 32016,
+   "members_with_square_double": [
+    55749746143112
+   ]
+  },
+  {
+   "line": 32044,
+   "members_with_square_double": [
+    2989941672200
+   ]
+  },
+  {
+   "line": 32045,
+   "members_with_square_double": [
+    833572896200
+   ]
+  },
+  {
+   "line": 32057,
+   "members_with_square_double": [
+    55837888020488
+   ]
+  },
+  {
+   "line": 32146,
+   "members_with_square_double": [
+    56014380642248
+   ]
+  },
+  {
+   "line": 32182,
+   "members_with_square_double": [
+    56102731386632
+   ]
+  },
+  {
+   "line": 32264,
+   "members_with_square_double": [
+    56279641742408
+   ]
+  },
+  {
+   "line": 32302,
+   "members_with_square_double": [
+    56368201353800
+   ]
+  },
+  {
+   "line": 32389,
+   "members_with_square_double": [
+    56545529443592
+   ]
+  },
+  {
+   "line": 32438,
+   "members_with_square_double": [
+    56634297921992
+   ]
+  },
+  {
+   "line": 32444,
+   "members_with_square_double": [
+    846003897992
+   ]
+  },
+  {
+   "line": 32525,
+   "members_with_square_double": [
+    56812043745800
+   ]
+  },
+  {
+   "line": 32563,
+   "members_with_square_double": [
+    56901021091208
+   ]
+  },
+  {
+   "line": 32584,
+   "members_with_square_double": [
+    22255043220872
+   ]
+  },
+  {
+   "line": 32640,
+   "members_with_square_double": [
+    57079184649032
+   ]
+  },
+  {
+   "line": 32689,
+   "members_with_square_double": [
+    57168370861448
+   ]
+  },
+  {
+   "line": 32754,
+   "members_with_square_double": [
+    57346952153288
+   ]
+  },
+  {
+   "line": 32805,
+   "members_with_square_double": [
+    57436347232712
+   ]
+  },
+  {
+   "line": 32891,
+   "members_with_square_double": [
+    57615346258568
+   ]
+  },
+  {
+   "line": 32931,
+   "members_with_square_double": [
+    57704950205000
+   ]
+  },
+  {
+   "line": 33010,
+   "members_with_square_double": [
+    57884366964872
+   ]
+  },
+  {
+   "line": 33024,
+   "members_with_square_double": [
+    864849216200
+   ]
+  },
+  {
+   "line": 33072,
+   "members_with_square_double": [
+    57974179778312
+   ]
+  },
+  {
+   "line": 33145,
+   "members_with_square_double": [
+    58154014272200
+   ]
+  },
+  {
+   "line": 33176,
+   "members_with_square_double": [
+    58244035952648
+   ]
+  },
+  {
+   "line": 33246,
+   "members_with_square_double": [
+    58424288180552
+   ]
+  },
+  {
+   "line": 33284,
+   "members_with_square_double": [
+    58514518728008
+   ]
+  },
+  {
+   "line": 33344,
+   "members_with_square_double": [
+    876090845000
+   ]
+  },
+  {
+   "line": 33364,
+   "members_with_square_double": [
+    58695188689928
+   ]
+  },
+  {
+   "line": 33414,
+   "members_with_square_double": [
+    58785628104392
+   ]
+  },
+  {
+   "line": 33490,
+   "members_with_square_double": [
+    58966715800328
+   ]
+  },
+  {
+   "line": 33520,
+   "members_with_square_double": [
+    59057364081800
+   ]
+  },
+  {
+   "line": 33593,
+   "members_with_square_double": [
+    59238869511752
+   ]
+  },
+  {
+   "line": 33633,
+   "members_with_square_double": [
+    59329726660232
+   ]
+  },
+  {
+   "line": 33714,
+   "members_with_square_double": [
+    59511649824200
+   ]
+  },
+  {
+   "line": 33758,
+   "members_with_square_double": [
+    59602715839688
+   ]
+  },
+  {
+   "line": 33783,
+   "members_with_square_double": [
+    39962837046728
+   ]
+  },
+  {
+   "line": 33826,
+   "members_with_square_double": [
+    2370317645000
+   ]
+  },
+  {
+   "line": 33857,
+   "members_with_square_double": [
+    59785056737672
+   ]
+  },
+  {
+   "line": 33903,
+   "members_with_square_double": [
+    59876331620168
+   ]
+  },
+  {
+   "line": 33990,
+   "members_with_square_double": [
+    60059090252168
+   ]
+  },
+  {
+   "line": 34019,
+   "members_with_square_double": [
+    897891122312
+   ]
+  },
+  {
+   "line": 34036,
+   "members_with_square_double": [
+    60150574001672
+   ]
+  },
+  {
+   "line": 34086,
+   "members_with_square_double": [
+    56035720752200
+   ]
+  },
+  {
+   "line": 34126,
+   "members_with_square_double": [
+    60333750367688
+   ]
+  },
+  {
+   "line": 34144,
+   "members_with_square_double": [
+    901647232712
+   ]
+  },
+  {
+   "line": 34177,
+   "members_with_square_double": [
+    60425442984200
+   ]
+  },
+  {
+   "line": 34268,
+   "members_with_square_double": [
+    60609037084232
+   ]
+  },
+  {
+   "line": 34307,
+   "members_with_square_double": [
+    60700938567752
+   ]
+  },
+  {
+   "line": 34389,
+   "members_with_square_double": [
+    60884950401800
+   ]
+  },
+  {
+   "line": 34422,
+   "members_with_square_double": [
+    60977060752328
+   ]
+  },
+  {
+   "line": 34459,
+   "members_with_square_double": [
+    911806284872
+   ]
+  },
+  {
+   "line": 34498,
+   "members_with_square_double": [
+    61161490320392
+   ]
+  },
+  {
+   "line": 34530,
+   "members_with_square_double": [
+    61253809537928
+   ]
+  },
+  {
+   "line": 34610,
+   "members_with_square_double": [
+    61438656840008
+   ]
+  },
+  {
+   "line": 34655,
+   "members_with_square_double": [
+    61531184924552
+   ]
+  },
+  {
+   "line": 34743,
+   "members_with_square_double": [
+    61716449960648
+   ]
+  },
+  {
+   "line": 34787,
+   "members_with_square_double": [
+    61809186912200
+   ]
+  },
+  {
+   "line": 34809,
+   "members_with_square_double": [
+    923869993928
+   ]
+  },
+  {
+   "line": 34885,
+   "members_with_square_double": [
+    61994869682312
+   ]
+  },
+  {
+   "line": 34892,
+   "members_with_square_double": [
+    41561193826952
+   ]
+  },
+  {
+   "line": 34922,
+   "members_with_square_double": [
+    62087815500872
+   ]
+  },
+  {
+   "line": 34996,
+   "members_with_square_double": [
+    62273916005000
+   ]
+  },
+  {
+   "line": 35036,
+   "members_with_square_double": [
+    62367070690568
+   ]
+  },
+  {
+   "line": 35143,
+   "members_with_square_double": [
+    62553588928712
+   ]
+  },
+  {
+   "line": 35185,
+   "members_with_square_double": [
+    62646952481288
+   ]
+  },
+  {
+   "line": 35273,
+   "members_with_square_double": [
+    62833888453448
+   ]
+  },
+  {
+   "line": 35301,
+   "members_with_square_double": [
+    939694372232
+   ]
+  },
+  {
+   "line": 35309,
+   "members_with_square_double": [
+    62927460873032
+   ]
+  },
+  {
+   "line": 35383,
+   "members_with_square_double": [
+    63114814579208
+   ]
+  },
+  {
+   "line": 35438,
+   "members_with_square_double": [
+    63208595865800
+   ]
+  },
+  {
+   "line": 35475,
+   "members_with_square_double": [
+    945450005000
+   ]
+  },
+  {
+   "line": 35508,
+   "members_with_square_double": [
+    63396367305992
+   ]
+  },
+  {
+   "line": 35550,
+   "members_with_square_double": [
+    63490357459592
+   ]
+  },
+  {
+   "line": 35643,
+   "members_with_square_double": [
+    63678546633800
+   ]
+  },
+  {
+   "line": 35685,
+   "members_with_square_double": [
+    63772745654408
+   ]
+  },
+  {
+   "line": 35764,
+   "members_with_square_double": [
+    63961352562632
+   ]
+  },
+  {
+   "line": 35804,
+   "members_with_square_double": [
+    64055760450248
+   ]
+  },
+  {
+   "line": 35855,
+   "members_with_square_double": [
+    958397973128
+   ]
+  },
+  {
+   "line": 35883,
+   "members_with_square_double": [
+    64244785092488
+   ]
+  },
+  {
+   "line": 35920,
+   "members_with_square_double": [
+    64339401847112
+   ]
+  },
+  {
+   "line": 35998,
+   "members_with_square_double": [
+    64528844223368
+   ]
+  },
+  {
+   "line": 36035,
+   "members_with_square_double": [
+    64623669845000
+   ]
+  },
+  {
+   "line": 36116,
+   "members_with_square_double": [
+    64813529955272
+   ]
+  },
+  {
+   "line": 36159,
+   "members_with_square_double": [
+    64908564443912
+   ]
+  },
+  {
+   "line": 36209,
+   "members_with_square_double": [
+    971199845000
+   ]
+  },
+  {
+   "line": 36241,
+   "members_with_square_double": [
+    65098842288200
+   ]
+  },
+  {
+   "line": 36255,
+   "members_with_square_double": [
+    972917642312
+   ]
+  },
+  {
+   "line": 36284,
+   "members_with_square_double": [
+    65194085643848
+   ]
+  },
+  {
+   "line": 36376,
+   "members_with_square_double": [
+    65384781222152
+   ]
+  },
+  {
+   "line": 36405,
+   "members_with_square_double": [
+    977543141768
+   ]
+  },
+  {
+   "line": 36417,
+   "members_with_square_double": [
+    65480233444808
+   ]
+  },
+  {
+   "line": 36499,
+   "members_with_square_double": [
+    65671346757128
+   ]
+  },
+  {
+   "line": 36544,
+   "members_with_square_double": [
+    65767007846792
+   ]
+  },
+  {
+   "line": 36614,
+   "members_with_square_double": [
+    65958538893128
+   ]
+  },
+  {
+   "line": 36662,
+   "members_with_square_double": [
+    66054408849800
+   ]
+  },
+  {
+   "line": 36750,
+   "members_with_square_double": [
+    66246357630152
+   ]
+  },
+  {
+   "line": 36759,
+   "members_with_square_double": [
+    989762592968
+   ]
+  },
+  {
+   "line": 36785,
+   "members_with_square_double": [
+    66342436453832
+   ]
+  },
+  {
+   "line": 36834,
+   "members_with_square_double": [
+    1817127101192
+   ]
+  },
+  {
+   "line": 36867,
+   "members_with_square_double": [
+    66534802968200
+   ]
+  },
+  {
+   "line": 36897,
+   "members_with_square_double": [
+    994755125000
+   ]
+  },
+  {
+   "line": 36898,
+   "members_with_square_double": [
+    994755125000
+   ]
+  },
+  {
+   "line": 36913,
+   "members_with_square_double": [
+    66631090658888
+   ]
+  },
+  {
+   "line": 36985,
+   "members_with_square_double": [
+    66823874907272
+   ]
+  },
+  {
+   "line": 37017,
+   "members_with_square_double": [
+    66920371464968
+   ]
+  },
+  {
+   "line": 37022,
+   "members_with_square_double": [
+    44851928374472
+   ]
+  },
+  {
+   "line": 37115,
+   "members_with_square_double": [
+    67113573447368
+   ]
+  },
+  {
+   "line": 37126,
+   "members_with_square_double": [
+    1002862203848
+   ]
+  },
+  {
+   "line": 37162,
+   "members_with_square_double": [
+    67210278872072
+   ]
+  },
+  {
+   "line": 37272,
+   "members_with_square_double": [
+    67403898588488
+   ]
+  },
+  {
+   "line": 37318,
+   "members_with_square_double": [
+    67500812880200
+   ]
+  },
+  {
+   "line": 37394,
+   "members_with_square_double": [
+    67694850330632
+   ]
+  },
+  {
+   "line": 37436,
+   "members_with_square_double": [
+    67791973489352
+   ]
+  },
+  {
+   "line": 37534,
+   "members_with_square_double": [
+    67986428673800
+   ]
+  },
+  {
+   "line": 37564,
+   "members_with_square_double": [
+    1016641034312
+   ]
+  },
+  {
+   "line": 37577,
+   "members_with_square_double": [
+    68083760699528
+   ]
+  },
+  {
+   "line": 37641,
+   "members_with_square_double": [
+    68278633617992
+   ]
+  },
+  {
+   "line": 37642,
+   "members_with_square_double": [
+    2442447816200
+   ]
+  },
+  {
+   "line": 37679,
+   "members_with_square_double": [
+    68376174510728
+   ]
+  },
+  {
+   "line": 37761,
+   "members_with_square_double": [
+    68571465163208
+   ]
+  },
+  {
+   "line": 37807,
+   "members_with_square_double": [
+    68669214922952
+   ]
+  },
+  {
+   "line": 37878,
+   "members_with_square_double": [
+    68864923309448
+   ]
+  },
+  {
+   "line": 37914,
+   "members_with_square_double": [
+    68962881936200
+   ]
+  },
+  {
+   "line": 38004,
+   "members_with_square_double": [
+    69159008056712
+   ]
+  },
+  {
+   "line": 38040,
+   "members_with_square_double": [
+    69257175550472
+   ]
+  },
+  {
+   "line": 38118,
+   "members_with_square_double": [
+    69453719405000
+   ]
+  },
+  {
+   "line": 38120,
+   "members_with_square_double": [
+    46544306141768
+   ]
+  },
+  {
+   "line": 38151,
+   "members_with_square_double": [
+    69552095765768
+   ]
+  },
+  {
+   "line": 38235,
+   "members_with_square_double": [
+    69749057354312
+   ]
+  },
+  {
+   "line": 38283,
+   "members_with_square_double": [
+    69847642582088
+   ]
+  },
+  {
+   "line": 38377,
+   "members_with_square_double": [
+    70045021904648
+   ]
+  },
+  {
+   "line": 38414,
+   "members_with_square_double": [
+    70143815999432
+   ]
+  },
+  {
+   "line": 38502,
+   "members_with_square_double": [
+    70341613056008
+   ]
+  },
+  {
+   "line": 38534,
+   "members_with_square_double": [
+    70440616017800
+   ]
+  },
+  {
+   "line": 38599,
+   "members_with_square_double": [
+    70638830808392
+   ]
+  },
+  {
+   "line": 38640,
+   "members_with_square_double": [
+    70738042637192
+   ]
+  },
+  {
+   "line": 38646,
+   "members_with_square_double": [
+    1056773035208
+   ]
+  },
+  {
+   "line": 38651,
+   "members_with_square_double": [
+    1056912605000
+   ]
+  },
+  {
+   "line": 38711,
+   "members_with_square_double": [
+    70936675161800
+   ]
+  },
+  {
+   "line": 38748,
+   "members_with_square_double": [
+    71036095857608
+   ]
+  },
+  {
+   "line": 38821,
+   "members_with_square_double": [
+    71235146116232
+   ]
+  },
+  {
+   "line": 38854,
+   "members_with_square_double": [
+    71334775679048
+   ]
+  },
+  {
+   "line": 38937,
+   "members_with_square_double": [
+    71534243671688
+   ]
+  },
+  {
+   "line": 38978,
+   "members_with_square_double": [
+    71634082101512
+   ]
+  },
+  {
+   "line": 39075,
+   "members_with_square_double": [
+    71833967828168
+   ]
+  },
+  {
+   "line": 39118,
+   "members_with_square_double": [
+    71934015125000
+   ]
+  },
+  {
+   "line": 39196,
+   "members_with_square_double": [
+    72134318585672
+   ]
+  },
+  {
+   "line": 39231,
+   "members_with_square_double": [
+    72234574749512
+   ]
+  },
+  {
+   "line": 39335,
+   "members_with_square_double": [
+    72435295944200
+   ]
+  },
+  {
+   "line": 39381,
+   "members_with_square_double": [
+    72535760975048
+   ]
+  },
+  {
+   "line": 39450,
+   "members_with_square_double": [
+    72736899903752
+   ]
+  },
+  {
+   "line": 39500,
+   "members_with_square_double": [
+    72837573801608
+   ]
+  },
+  {
+   "line": 39518,
+   "members_with_square_double": [
+    1088679972872
+   ]
+  },
+  {
+   "line": 39576,
+   "members_with_square_double": [
+    73039130464328
+   ]
+  },
+  {
+   "line": 39613,
+   "members_with_square_double": [
+    73140013229192
+   ]
+  },
+  {
+   "line": 39697,
+   "members_with_square_double": [
+    73341987625928
+   ]
+  },
+  {
+   "line": 39735,
+   "members_with_square_double": [
+    73443079257800
+   ]
+  },
+  {
+   "line": 39737,
+   "members_with_square_double": [
+    1097136695432
+   ]
+  },
+  {
+   "line": 39768,
+   "members_with_square_double": [
+    59300014026248
+   ]
+  },
+  {
+   "line": 39788,
+   "members_with_square_double": [
+    7877226689672
+   ]
+  },
+  {
+   "line": 39826,
+   "members_with_square_double": [
+    73645471388552
+   ]
+  },
+  {
+   "line": 39836,
+   "members_with_square_double": [
+    23733321638408
+   ]
+  },
+  {
+   "line": 39871,
+   "members_with_square_double": [
+    73746771887432
+   ]
+  },
+  {
+   "line": 39931,
+   "members_with_square_double": [
+    1103747331848
+   ]
+  },
+  {
+   "line": 39954,
+   "members_with_square_double": [
+    73949581752200
+   ]
+  },
+  {
+   "line": 39977,
+   "members_with_square_double": [
+    28200320360648
+   ]
+  },
+  {
+   "line": 40003,
+   "members_with_square_double": [
+    74051091118088
+   ]
+  },
+  {
+   "line": 40082,
+   "members_with_square_double": [
+    74254318716872
+   ]
+  },
+  {
+   "line": 40128,
+   "members_with_square_double": [
+    74356036949768
+   ]
+  },
+  {
+   "line": 40205,
+   "members_with_square_double": [
+    1113145394888
+   ]
+  },
+  {
+   "line": 40223,
+   "members_with_square_double": [
+    74559682282568
+   ]
+  },
+  {
+   "line": 40254,
+   "members_with_square_double": [
+    50023082663432
+   ]
+  },
+  {
+   "line": 40265,
+   "members_with_square_double": [
+    74661609382472
+   ]
+  },
+  {
+   "line": 40356,
+   "members_with_square_double": [
+    74865672449288
+   ]
+  },
+  {
+   "line": 40405,
+   "members_with_square_double": [
+    74967808416200
+   ]
+  },
+  {
+   "line": 40492,
+   "members_with_square_double": [
+    75172289217032
+   ]
+  },
+  {
+   "line": 40531,
+   "members_with_square_double": [
+    75274634050952
+   ]
+  },
+  {
+   "line": 40615,
+   "members_with_square_double": [
+    75479532585800
+   ]
+  },
+  {
+   "line": 40648,
+   "members_with_square_double": [
+    75582086286728
+   ]
+  },
+  {
+   "line": 40713,
+   "members_with_square_double": [
+    28266507548168
+   ]
+  },
+  {
+   "line": 40735,
+   "members_with_square_double": [
+    75787402555592
+   ]
+  },
+  {
+   "line": 40789,
+   "members_with_square_double": [
+    75890165123528
+   ]
+  },
+  {
+   "line": 40834,
+   "members_with_square_double": [
+    1578999554888
+   ]
+  },
+  {
+   "line": 40872,
+   "members_with_square_double": [
+    76095899126408
+   ]
+  },
+  {
+   "line": 40908,
+   "members_with_square_double": [
+    76198870561352
+   ]
+  },
+  {
+   "line": 40928,
+   "members_with_square_double": [
+    1138534464008
+   ]
+  },
+  {
+   "line": 41013,
+   "members_with_square_double": [
+    76405022298248
+   ]
+  },
+  {
+   "line": 41056,
+   "members_with_square_double": [
+    76508202600200
+   ]
+  },
+  {
+   "line": 41100,
+   "members_with_square_double": [
+    1144493721800
+   ]
+  },
+  {
+   "line": 41135,
+   "members_with_square_double": [
+    76714772071112
+   ]
+  },
+  {
+   "line": 41188,
+   "members_with_square_double": [
+    76818161240072
+   ]
+  },
+  {
+   "line": 41269,
+   "members_with_square_double": [
+    77025148445000
+   ]
+  },
+  {
+   "line": 41316,
+   "members_with_square_double": [
+    77128746480968
+   ]
+  },
+  {
+   "line": 41389,
+   "members_with_square_double": [
+    51809481417800
+   ]
+  },
+  {
+   "line": 41395,
+   "members_with_square_double": [
+    77336151419912
+   ]
+  },
+  {
+   "line": 41435,
+   "members_with_square_double": [
+    77439958322888
+   ]
+  },
+  {
+   "line": 41447,
+   "members_with_square_double": [
+    1157310723272
+   ]
+  },
+  {
+   "line": 41520,
+   "members_with_square_double": [
+    77647780995848
+   ]
+  },
+  {
+   "line": 41521,
+   "members_with_square_double": [
+    1159855881800
+   ]
+  },
+  {
+   "line": 41565,
+   "members_with_square_double": [
+    77751796765832
+   ]
+  },
+  {
+   "line": 41638,
+   "members_with_square_double": [
+    77960037172808
+   ]
+  },
+  {
+   "line": 41657,
+   "members_with_square_double": [
+    1165345377800
+   ]
+  },
+  {
+   "line": 41676,
+   "members_with_square_double": [
+    78064261809800
+   ]
+  },
+  {
+   "line": 41754,
+   "members_with_square_double": [
+    78272919950792
+   ]
+  },
+  {
+   "line": 41796,
+   "members_with_square_double": [
+    78377353454792
+   ]
+  },
+  {
+   "line": 41798,
+   "members_with_square_double": [
+    11983900079432
+   ]
+  },
+  {
+   "line": 41890,
+   "members_with_square_double": [
+    78586429329800
+   ]
+  },
+  {
+   "line": 41924,
+   "members_with_square_double": [
+    78691071700808
+   ]
+  },
+  {
+   "line": 42013,
+   "members_with_square_double": [
+    78900565309832
+   ]
+  },
+  {
+   "line": 42030,
+   "members_with_square_double": [
+    1179310104200
+   ]
+  },
+  {
+   "line": 42051,
+   "members_with_square_double": [
+    79005416547848
+   ]
+  },
+  {
+   "line": 42144,
+   "members_with_square_double": [
+    79215327890888
+   ]
+  },
+  {
+   "line": 42178,
+   "members_with_square_double": [
+    79320387995912
+   ]
+  },
+  {
+   "line": 42238,
+   "members_with_square_double": [
+    1186878245000
+   ]
+  },
+  {
+   "line": 42265,
+   "members_with_square_double": [
+    79530717072968
+   ]
+  },
+  {
+   "line": 42306,
+   "members_with_square_double": [
+    79635986045000
+   ]
+  },
+  {
+   "line": 42316,
+   "members_with_square_double": [
+    3625575148808
+   ]
+  },
+  {
+   "line": 42344,
+   "members_with_square_double": [
+    1190887445000
+   ]
+  },
+  {
+   "line": 42390,
+   "members_with_square_double": [
+    79846732856072
+   ]
+  },
+  {
+   "line": 42399,
+   "members_with_square_double": [
+    1193147907848
+   ]
+  },
+  {
+   "line": 42424,
+   "members_with_square_double": [
+    79952210695112
+   ]
+  },
+  {
+   "line": 42504,
+   "members_with_square_double": [
+    80163375240200
+   ]
+  },
+  {
+   "line": 42548,
+   "members_with_square_double": [
+    80269061946248
+   ]
+  },
+  {
+   "line": 42561,
+   "members_with_square_double": [
+    1199681912072
+   ]
+  },
+  {
+   "line": 42619,
+   "members_with_square_double": [
+    80480644225352
+   ]
+  },
+  {
+   "line": 42622,
+   "members_with_square_double": [
+    1202285623112
+   ]
+  },
+  {
+   "line": 42672,
+   "members_with_square_double": [
+    80586539798408
+   ]
+  },
+  {
+   "line": 42747,
+   "members_with_square_double": [
+    1206556848200
+   ]
+  },
+  {
+   "line": 42755,
+   "members_with_square_double": [
+    80798539811528
+   ]
+  },
+  {
+   "line": 42808,
+   "members_with_square_double": [
+    80904644251592
+   ]
+  },
+  {
+   "line": 42912,
+   "members_with_square_double": [
+    81117061998728
+   ]
+  },
+  {
+   "line": 42950,
+   "members_with_square_double": [
+    81223375305800
+   ]
+  },
+  {
+   "line": 43027,
+   "members_with_square_double": [
+    81436210786952
+   ]
+  },
+  {
+   "line": 43066,
+   "members_with_square_double": [
+    81542732961032
+   ]
+  },
+  {
+   "line": 43158,
+   "members_with_square_double": [
+    81755986176200
+   ]
+  },
+  {
+   "line": 43208,
+   "members_with_square_double": [
+    81862717217288
+   ]
+  },
+  {
+   "line": 43233,
+   "members_with_square_double": [
+    1223629877192
+   ]
+  },
+  {
+   "line": 43294,
+   "members_with_square_double": [
+    82076388166472
+   ]
+  },
+  {
+   "line": 43331,
+   "members_with_square_double": [
+    82183328074568
+   ]
+  },
+  {
+   "line": 43418,
+   "members_with_square_double": [
+    82397416757768
+   ]
+  },
+  {
+   "line": 43468,
+   "members_with_square_double": [
+    82504565532872
+   ]
+  },
+  {
+   "line": 43545,
+   "members_with_square_double": [
+    82719071950088
+   ]
+  },
+  {
+   "line": 43574,
+   "members_with_square_double": [
+    55476299913608
+   ]
+  },
+  {
+   "line": 43592,
+   "members_with_square_double": [
+    82826429592200
+   ]
+  },
+  {
+   "line": 43626,
+   "members_with_square_double": [
+    1238202897800
+   ]
+  },
+  {
+   "line": 43668,
+   "members_with_square_double": [
+    1240268400392
+   ]
+  },
+  {
+   "line": 43672,
+   "members_with_square_double": [
+    83041353743432
+   ]
+  },
+  {
+   "line": 43718,
+   "members_with_square_double": [
+    83148920252552
+   ]
+  },
+  {
+   "line": 43815,
+   "members_with_square_double": [
+    83364262137800
+   ]
+  },
+  {
+   "line": 43875,
+   "members_with_square_double": [
+    83472037513928
+   ]
+  },
+  {
+   "line": 43878,
+   "members_with_square_double": [
+    1246904736200
+   ]
+  },
+  {
+   "line": 43955,
+   "members_with_square_double": [
+    83687797133192
+   ]
+  },
+  {
+   "line": 44010,
+   "members_with_square_double": [
+    83795781376328
+   ]
+  },
+  {
+   "line": 44036,
+   "members_with_square_double": [
+    1252710226952
+   ]
+  },
+  {
+   "line": 44080,
+   "members_with_square_double": [
+    1254179544200
+   ]
+  },
+  {
+   "line": 44088,
+   "members_with_square_double": [
+    1254686405000
+   ]
+  },
+  {
+   "line": 44096,
+   "members_with_square_double": [
+    84011958729608
+   ]
+  },
+  {
+   "line": 44112,
+   "members_with_square_double": [
+    2894870345672
+   ]
+  },
+  {
+   "line": 44138,
+   "members_with_square_double": [
+    84120151839752
+   ]
+  },
+  {
+   "line": 44219,
+   "members_with_square_double": [
+    84336746927048
+   ]
+  },
+  {
+   "line": 44248,
+   "members_with_square_double": [
+    84445148904200
+   ]
+  },
+  {
+   "line": 44347,
+   "members_with_square_double": [
+    84662161725512
+   ]
+  },
+  {
+   "line": 44383,
+   "members_with_square_double": [
+    84770772569672
+   ]
+  },
+  {
+   "line": 44415,
+   "members_with_square_double": [
+    1267327521800
+   ]
+  },
+  {
+   "line": 44468,
+   "members_with_square_double": [
+    84988203125000
+   ]
+  },
+  {
+   "line": 44495,
+   "members_with_square_double": [
+    85097022836168
+   ]
+  },
+  {
+   "line": 44543,
+   "members_with_square_double": [
+    6362957337800
+   ]
+  },
+  {
+   "line": 44561,
+   "members_with_square_double": [
+    85314871125512
+   ]
+  },
+  {
+   "line": 44604,
+   "members_with_square_double": [
+    85423899703688
+   ]
+  },
+  {
+   "line": 44627,
+   "members_with_square_double": [
+    7897848192200
+   ]
+  },
+  {
+   "line": 44628,
+   "members_with_square_double": [
+    3303118233800
+   ]
+  },
+  {
+   "line": 44662,
+   "members_with_square_double": [
+    57356719655048
+   ]
+  },
+  {
+   "line": 44679,
+   "members_with_square_double": [
+    85642165727048
+   ]
+  },
+  {
+   "line": 44708,
+   "members_with_square_double": [
+    85751403172232
+   ]
+  },
+  {
+   "line": 44785,
+   "members_with_square_double": [
+    85970086929608
+   ]
+  },
+  {
+   "line": 44834,
+   "members_with_square_double": [
+    86079533241800
+   ]
+  },
+  {
+   "line": 44855,
+   "members_with_square_double": [
+    1286440080200
+   ]
+  },
+  {
+   "line": 44914,
+   "members_with_square_double": [
+    86298634733192
+   ]
+  },
+  {
+   "line": 44963,
+   "members_with_square_double": [
+    86408289912392
+   ]
+  },
+  {
+   "line": 45014,
+   "members_with_square_double": [
+    1292491126472
+   ]
+  },
+  {
+   "line": 45054,
+   "members_with_square_double": [
+    86627809137800
+   ]
+  },
+  {
+   "line": 45104,
+   "members_with_square_double": [
+    86737673184008
+   ]
+  },
+  {
+   "line": 45195,
+   "members_with_square_double": [
+    86957610143432
+   ]
+  },
+  {
+   "line": 45237,
+   "members_with_square_double": [
+    28040313845000
+   ]
+  },
+  {
+   "line": 45244,
+   "members_with_square_double": [
+    87067683056648
+   ]
+  },
+  {
+   "line": 45248,
+   "members_with_square_double": [
+    1300645786952
+   ]
+  },
+  {
+   "line": 45308,
+   "members_with_square_double": [
+    1302723969800
+   ]
+  },
+  {
+   "line": 45337,
+   "members_with_square_double": [
+    87288037750088
+   ]
+  },
+  {
+   "line": 45381,
+   "members_with_square_double": [
+    87398319530312
+   ]
+  },
+  {
+   "line": 45453,
+   "members_with_square_double": [
+    26192729664200
+   ]
+  },
+  {
+   "line": 45460,
+   "members_with_square_double": [
+    13834241843528
+   ]
+  },
+  {
+   "line": 45463,
+   "members_with_square_double": [
+    87619091957768
+   ]
+  },
+  {
+   "line": 45504,
+   "members_with_square_double": [
+    87729582605000
+   ]
+  },
+  {
+   "line": 45542,
+   "members_with_square_double": [
+    28650542391752
+   ]
+  },
+  {
+   "line": 45577,
+   "members_with_square_double": [
+    87950772766472
+   ]
+  },
+  {
+   "line": 45622,
+   "members_with_square_double": [
+    88061472280712
+   ]
+  },
+  {
+   "line": 45714,
+   "members_with_square_double": [
+    88283080176200
+   ]
+  },
+  {
+   "line": 45757,
+   "members_with_square_double": [
+    88393988557448
+   ]
+  },
+  {
+   "line": 45785,
+   "members_with_square_double": [
+    33695909199752
+   ]
+  },
+  {
+   "line": 45833,
+   "members_with_square_double": [
+    88616014186952
+   ]
+  },
+  {
+   "line": 45877,
+   "members_with_square_double": [
+    88727131435208
+   ]
+  },
+  {
+   "line": 45965,
+   "members_with_square_double": [
+    88949574798728
+   ]
+  },
+  {
+   "line": 45999,
+   "members_with_square_double": [
+    89060900913992
+   ]
+  },
+  {
+   "line": 46079,
+   "members_with_square_double": [
+    89283762011528
+   ]
+  },
+  {
+   "line": 46085,
+   "members_with_square_double": [
+    1333782179912
+   ]
+  },
+  {
+   "line": 46124,
+   "members_with_square_double": [
+    26727261393800
+   ]
+  },
+  {
+   "line": 46135,
+   "members_with_square_double": [
+    89395296993800
+   ]
+  },
+  {
+   "line": 46203,
+   "members_with_square_double": [
+    1338542496200
+   ]
+  },
+  {
+   "line": 46205,
+   "members_with_square_double": [
+    89618575825352
+   ]
+  },
+  {
+   "line": 46249,
+   "members_with_square_double": [
+    89730319674632
+   ]
+  },
+  {
+   "line": 46311,
+   "members_with_square_double": [
+    89954016240200
+   ]
+  },
+  {
+   "line": 46362,
+   "members_with_square_double": [
+    90065968956488
+   ]
+  },
+  {
+   "line": 46396,
+   "members_with_square_double": [
+    1346512704968
+   ]
+  },
+  {
+   "line": 46452,
+   "members_with_square_double": [
+    90290083256072
+   ]
+  },
+  {
+   "line": 46497,
+   "members_with_square_double": [
+    90402244839368
+   ]
+  },
+  {
+   "line": 46508,
+   "members_with_square_double": [
+    1350809097800
+   ]
+  },
+  {
+   "line": 46596,
+   "members_with_square_double": [
+    90626776872968
+   ]
+  },
+  {
+   "line": 46635,
+   "members_with_square_double": [
+    90739147323272
+   ]
+  },
+  {
+   "line": 46678,
+   "members_with_square_double": [
+    1357022687048
+   ]
+  },
+  {
+   "line": 46720,
+   "members_with_square_double": [
+    90964097090888
+   ]
+  },
+  {
+   "line": 46772,
+   "members_with_square_double": [
+    91076676408200
+   ]
+  },
+  {
+   "line": 46852,
+   "members_with_square_double": [
+    91302043909832
+   ]
+  },
+  {
+   "line": 46897,
+   "members_with_square_double": [
+    91414832094152
+   ]
+  },
+  {
+   "line": 46986,
+   "members_with_square_double": [
+    91640617329800
+   ]
+  },
+  {
+   "line": 47007,
+   "members_with_square_double": [
+    1369333765832
+   ]
+  },
+  {
+   "line": 47035,
+   "members_with_square_double": [
+    91753614381128
+   ]
+  },
+  {
+   "line": 47120,
+   "members_with_square_double": [
+    91979817350792
+   ]
+  },
+  {
+   "line": 47160,
+   "members_with_square_double": [
+    92093023269128
+   ]
+  },
+  {
+   "line": 47246,
+   "members_with_square_double": [
+    92319643972808
+   ]
+  },
+  {
+   "line": 47286,
+   "members_with_square_double": [
+    92433058758152
+   ]
+  },
+  {
+   "line": 47365,
+   "members_with_square_double": [
+    92660097195848
+   ]
+  },
+  {
+   "line": 47414,
+   "members_with_square_double": [
+    92773720848200
+   ]
+  },
+  {
+   "line": 47458,
+   "members_with_square_double": [
+    5150419449032
+   ]
+  },
+  {
+   "line": 47493,
+   "members_with_square_double": [
+    93001177019912
+   ]
+  },
+  {
+   "line": 47495,
+   "members_with_square_double": [
+    27812522784200
+   ]
+  },
+  {
+   "line": 47499,
+   "members_with_square_double": [
+    34708545791432
+   ]
+  },
+  {
+   "line": 47534,
+   "members_with_square_double": [
+    93115009539272
+   ]
+  },
+  {
+   "line": 47617,
+   "members_with_square_double": [
+    1393962402632
+   ]
+  },
+  {
+   "line": 47622,
+   "members_with_square_double": [
+    93342883445000
+   ]
+  },
+  {
+   "line": 47660,
+   "members_with_square_double": [
+    93456924831368
+   ]
+  },
+  {
+   "line": 47661,
+   "members_with_square_double": [
+    1395953405000
+   ]
+  },
+  {
+   "line": 47734,
+   "members_with_square_double": [
+    93685216471112
+   ]
+  },
+  {
+   "line": 47777,
+   "members_with_square_double": [
+    93799466724488
+   ]
+  },
+  {
+   "line": 47820,
+   "members_with_square_double": [
+    1403020207688
+   ]
+  },
+  {
+   "line": 47834,
+   "members_with_square_double": [
+    1403542895048
+   ]
+  },
+  {
+   "line": 47858,
+   "members_with_square_double": [
+    94028176098248
+   ]
+  },
+  {
+   "line": 47906,
+   "members_with_square_double": [
+    94142635218632
+   ]
+  },
+  {
+   "line": 47965,
+   "members_with_square_double": [
+    3698275257800
+   ]
+  },
+  {
+   "line": 47990,
+   "members_with_square_double": [
+    94371762326408
+   ]
+  },
+  {
+   "line": 48027,
+   "members_with_square_double": [
+    94486430313800
+   ]
+  },
+  {
+   "line": 48102,
+   "members_with_square_double": [
+    1413694221128
+   ]
+  },
+  {
+   "line": 48126,
+   "members_with_square_double": [
+    94715975155592
+   ]
+  },
+  {
+   "line": 48162,
+   "members_with_square_double": [
+    94830852009992
+   ]
+  },
+  {
+   "line": 48170,
+   "members_with_square_double": [
+    28363252445000
+   ]
+  },
+  {
+   "line": 48238,
+   "members_with_square_double": [
+    95060814585800
+   ]
+  },
+  {
+   "line": 48287,
+   "members_with_square_double": [
+    95175900307208
+   ]
+  },
+  {
+   "line": 48374,
+   "members_with_square_double": [
+    95406280617032
+   ]
+  },
+  {
+   "line": 48431,
+   "members_with_square_double": [
+    95521575205448
+   ]
+  },
+  {
+   "line": 48516,
+   "members_with_square_double": [
+    95752373249288
+   ]
+  },
+  {
+   "line": 48564,
+   "members_with_square_double": [
+    95867876704712
+   ]
+  },
+  {
+   "line": 48659,
+   "members_with_square_double": [
+    96099092482568
+   ]
+  },
+  {
+   "line": 48703,
+   "members_with_square_double": [
+    96214804805000
+   ]
+  },
+  {
+   "line": 48782,
+   "members_with_square_double": [
+    96446438316872
+   ]
+  },
+  {
+   "line": 48822,
+   "members_with_square_double": [
+    96562359506312
+   ]
+  },
+  {
+   "line": 48850,
+   "members_with_square_double": [
+    31513892256008
+   ]
+  },
+  {
+   "line": 48903,
+   "members_with_square_double": [
+    96794410752200
+   ]
+  },
+  {
+   "line": 48952,
+   "members_with_square_double": [
+    96910540808648
+   ]
+  },
+  {
+   "line": 49031,
+   "members_with_square_double": [
+    97143009788552
+   ]
+  },
+  {
+   "line": 49069,
+   "members_with_square_double": [
+    97259348712008
+   ]
+  },
+  {
+   "line": 49166,
+   "members_with_square_double": [
+    97492235425928
+   ]
+  },
+  {
+   "line": 49216,
+   "members_with_square_double": [
+    97608783216392
+   ]
+  },
+  {
+   "line": 49291,
+   "members_with_square_double": [
+    97842087664328
+   ]
+  },
+  {
+   "line": 49298,
+   "members_with_square_double": [
+    1461646467848
+   ]
+  },
+  {
+   "line": 49336,
+   "members_with_square_double": [
+    97958844321800
+   ]
+  },
+  {
+   "line": 49337,
+   "members_with_square_double": [
+    1463206188488
+   ]
+  },
+  {
+   "line": 49420,
+   "members_with_square_double": [
+    98192566503752
+   ]
+  },
+  {
+   "line": 49462,
+   "members_with_square_double": [
+    98309532028232
+   ]
+  },
+  {
+   "line": 49485,
+   "members_with_square_double": [
+    1469412245000
+   ]
+  },
+  {
+   "line": 49540,
+   "members_with_square_double": [
+    98543671944200
+   ]
+  },
+  {
+   "line": 49550,
+   "members_with_square_double": [
+    29480909697800
+   ]
+  },
+  {
+   "line": 49569,
+   "members_with_square_double": [
+    2450623471688
+   ]
+  },
+  {
+   "line": 49586,
+   "members_with_square_double": [
+    98660846335688
+   ]
+  },
+  {
+   "line": 49636,
+   "members_with_square_double": [
+    1475658921800
+   ]
+  },
+  {
+   "line": 49667,
+   "members_with_square_double": [
+    98895403985672
+   ]
+  },
+  {
+   "line": 49712,
+   "members_with_square_double": [
+    99012787244168
+   ]
+  },
+  {
+   "line": 49817,
+   "members_with_square_double": [
+    99247762628168
+   ]
+  },
+  {
+   "line": 49835,
+   "members_with_square_double": [
+    1483062197768
+   ]
+  },
+  {
+   "line": 49878,
+   "members_with_square_double": [
+    99365354753672
+   ]
+  },
+  {
+   "line": 49911,
+   "members_with_square_double": [
+    20128116624200
+   ]
+  },
+  {
+   "line": 49965,
+   "members_with_square_double": [
+    99600747871688
+   ]
+  },
+  {
+   "line": 50004,
+   "members_with_square_double": [
+    99718548864200
+   ]
+  },
+  {
+   "line": 50084,
+   "members_with_square_double": [
+    99954359716232
+   ]
+  },
+  {
+   "line": 50128,
+   "members_with_square_double": [
+    100072369575752
+   ]
+  },
+  {
+   "line": 50189,
+   "members_with_square_double": [
+    1497315125000
+   ]
+  },
+  {
+   "line": 50221,
+   "members_with_square_double": [
+    100308598161800
+   ]
+  },
+  {
+   "line": 50261,
+   "members_with_square_double": [
+    100426816888328
+   ]
+  },
+  {
+   "line": 50280,
+   "members_with_square_double": [
+    30047837289800
+   ]
+  },
+  {
+   "line": 50347,
+   "members_with_square_double": [
+    100663463208392
+   ]
+  },
+  {
+   "line": 50393,
+   "members_with_square_double": [
+    100781890801928
+   ]
+  },
+  {
+   "line": 50473,
+   "members_with_square_double": [
+    101018954856008
+   ]
+  },
+  {
+   "line": 50524,
+   "members_with_square_double": [
+    101137591316552
+   ]
+  },
+  {
+   "line": 50544,
+   "members_with_square_double": [
+    1511469297800
+   ]
+  },
+  {
+   "line": 50545,
+   "members_with_square_double": [
+    1511511025928
+   ]
+  },
+  {
+   "line": 50616,
+   "members_with_square_double": [
+    101375073104648
+   ]
+  },
+  {
+   "line": 50674,
+   "members_with_square_double": [
+    101493918432200
+   ]
+  },
+  {
+   "line": 50748,
+   "members_with_square_double": [
+    101731817954312
+   ]
+  },
+  {
+   "line": 50771,
+   "members_with_square_double": [
+    1520537800712
+   ]
+  },
+  {
+   "line": 50791,
+   "members_with_square_double": [
+    101850872148872
+   ]
+  },
+  {
+   "line": 50870,
+   "members_with_square_double": [
+    102089189405000
+   ]
+  },
+  {
+   "line": 50912,
+   "members_with_square_double": [
+    102208452466568
+   ]
+  },
+  {
+   "line": 50957,
+   "members_with_square_double": [
+    38177335614728
+   ]
+  },
+  {
+   "line": 50979,
+   "members_with_square_double": [
+    1529535480200
+   ]
+  },
+  {
+   "line": 50993,
+   "members_with_square_double": [
+    102447187456712
+   ]
+  },
+  {
+   "line": 51039,
+   "members_with_square_double": [
+    102566659385288
+   ]
+  },
+  {
+   "line": 51054,
+   "members_with_square_double": [
+    1532475245000
+   ]
+  },
+  {
+   "line": 51127,
+   "members_with_square_double": [
+    102805812109448
+   ]
+  },
+  {
+   "line": 51184,
+   "members_with_square_double": [
+    102925492905032
+   ]
+  },
+  {
+   "line": 51203,
+   "members_with_square_double": [
+    1538461470728
+   ]
+  },
+  {
+   "line": 51251,
+   "members_with_square_double": [
+    103165063363208
+   ]
+  },
+  {
+   "line": 51279,
+   "members_with_square_double": [
+    103284953025800
+   ]
+  },
+  {
+   "line": 51353,
+   "members_with_square_double": [
+    1545612521672
+   ]
+  },
+  {
+   "line": 51368,
+   "members_with_square_double": [
+    103524941217992
+   ]
+  },
+  {
+   "line": 51419,
+   "members_with_square_double": [
+    103645039747592
+   ]
+  },
+  {
+   "line": 51476,
+   "members_with_square_double": [
+    1550468929352
+   ]
+  },
+  {
+   "line": 51507,
+   "members_with_square_double": [
+    103885445673800
+   ]
+  },
+  {
+   "line": 51622,
+   "members_with_square_double": [
+    1556490162248
+   ]
+  },
+  {
+   "line": 51656,
+   "members_with_square_double": [
+    31197890405000
+   ]
+  },
+  {
+   "line": 51715,
+   "members_with_square_double": [
+    39810856805000
+   ]
+  },
+  {
+   "line": 51733,
+   "members_with_square_double": [
+    4710055704200
+   ]
+  },
+  {
+   "line": 51896,
+   "members_with_square_double": [
+    1568567635208
+   ]
+  },
+  {
+   "line": 52021,
+   "members_with_square_double": [
+    1574623875272
+   ]
+  },
+  {
+   "line": 52028,
+   "members_with_square_double": [
+    1575419001800
+   ]
+  },
+  {
+   "line": 52254,
+   "members_with_square_double": [
+    1585232568200
+   ]
+  },
+  {
+   "line": 52296,
+   "members_with_square_double": [
+    1586771362568
+   ]
+  },
+  {
+   "line": 52303,
+   "members_with_square_double": [
+    47098365125000
+   ]
+  },
+  {
+   "line": 52316,
+   "members_with_square_double": [
+    31781015928200
+   ]
+  },
+  {
+   "line": 52448,
+   "members_with_square_double": [
+    1592862609800
+   ]
+  },
+  {
+   "line": 52712,
+   "members_with_square_double": [
+    1605080111432
+   ]
+  },
+  {
+   "line": 52813,
+   "members_with_square_double": [
+    1611206365832
+   ]
+  },
+  {
+   "line": 52956,
+   "members_with_square_double": [
+    1616409192008
+   ]
+  },
+  {
+   "line": 53094,
+   "members_with_square_double": [
+    1621980605000
+   ]
+  },
+  {
+   "line": 53119,
+   "members_with_square_double": [
+    11370402443912
+   ]
+  },
+  {
+   "line": 53129,
+   "members_with_square_double": [
+    1623493881800
+   ]
+  },
+  {
+   "line": 53258,
+   "members_with_square_double": [
+    7798106116808
+   ]
+  },
+  {
+   "line": 53275,
+   "members_with_square_double": [
+    1629655143368
+   ]
+  },
+  {
+   "line": 53503,
+   "members_with_square_double": [
+    1639375187912
+   ]
+  },
+  {
+   "line": 53641,
+   "members_with_square_double": [
+    1644507191048
+   ]
+  },
+  {
+   "line": 53673,
+   "members_with_square_double": [
+    32963464905800
+   ]
+  },
+  {
+   "line": 53689,
+   "members_with_square_double": [
+    1646931005000
+   ]
+  },
+  {
+   "line": 53760,
+   "members_with_square_double": [
+    1649777997512
+   ]
+  },
+  {
+   "line": 53867,
+   "members_with_square_double": [
+    1653922143752
+   ]
+  },
+  {
+   "line": 54372,
+   "members_with_square_double": [
+    33562788360200
+   ]
+  },
+  {
+   "line": 54502,
+   "members_with_square_double": [
+    1681976077832
+   ]
+  },
+  {
+   "line": 54518,
+   "members_with_square_double": [
+    12843954084488
+   ]
+  },
+  {
+   "line": 54791,
+   "members_with_square_double": [
+    1695104463752
+   ]
+  },
+  {
+   "line": 54832,
+   "members_with_square_double": [
+    3107394865352
+   ]
+  },
+  {
+   "line": 54928,
+   "members_with_square_double": [
+    1701090125000
+   ]
+  },
+  {
+   "line": 55235,
+   "members_with_square_double": [
+    17560895130248
+   ]
+  },
+  {
+   "line": 55439,
+   "members_with_square_double": [
+    37649641965128
+   ]
+  },
+  {
+   "line": 55593,
+   "members_with_square_double": [
+    1731906160712
+   ]
+  },
+  {
+   "line": 55729,
+   "members_with_square_double": [
+    34777633200200
+   ]
+  },
+  {
+   "line": 55766,
+   "members_with_square_double": [
+    1739313925832
+   ]
+  },
+  {
+   "line": 56076,
+   "members_with_square_double": [
+    30194065080200
+   ]
+  },
+  {
+   "line": 56209,
+   "members_with_square_double": [
+    1759020207368
+   ]
+  },
+  {
+   "line": 56280,
+   "members_with_square_double": [
+    1761872341448
+   ]
+  },
+  {
+   "line": 56418,
+   "members_with_square_double": [
+    35393154585800
+   ]
+  },
+  {
+   "line": 56690,
+   "members_with_square_double": [
+    1781101632200
+   ]
+  },
+  {
+   "line": 56713,
+   "members_with_square_double": [
+    28828677221768
+   ]
+  },
+  {
+   "line": 57046,
+   "members_with_square_double": [
+    1798598885192
+   ]
+  },
+  {
+   "line": 57056,
+   "members_with_square_double": [
+    1799038929800
+   ]
+  },
+  {
+   "line": 57325,
+   "members_with_square_double": [
+    1811625669128
+   ]
+  },
+  {
+   "line": 57618,
+   "members_with_square_double": [
+    45610456664648
+   ]
+  },
+  {
+   "line": 57712,
+   "members_with_square_double": [
+    36640395288200
+   ]
+  },
+  {
+   "line": 58136,
+   "members_with_square_double": [
+    1851496033928
+   ]
+  },
+  {
+   "line": 58302,
+   "members_with_square_double": [
+    1859232151112
+   ]
+  },
+  {
+   "line": 58359,
+   "members_with_square_double": [
+    37272114605000
+   ]
+  },
+  {
+   "line": 58615,
+   "members_with_square_double": [
+    40922041809992
+   ]
+  },
+  {
+   "line": 58663,
+   "members_with_square_double": [
+    1876565645000
+   ]
+  },
+  {
+   "line": 59308,
+   "members_with_square_double": [
+    32818447377800
+   ]
+  },
+  {
+   "line": 59324,
+   "members_with_square_double": [
+    8010419390408
+   ]
+  },
+  {
+   "line": 59707,
+   "members_with_square_double": [
+    38551751169800
+   ]
+  },
+  {
+   "line": 59830,
+   "members_with_square_double": [
+    1931312103368
+   ]
+  },
+  {
+   "line": 59974,
+   "members_with_square_double": [
+    7193561048648
+   ]
+  },
+  {
+   "line": 60141,
+   "members_with_square_double": [
+    6439010625608
+   ]
+  },
+  {
+   "line": 60355,
+   "members_with_square_double": [
+    39199668417800
+   ]
+  },
+  {
+   "line": 60395,
+   "members_with_square_double": [
+    1959590207432
+   ]
+  },
+  {
+   "line": 60430,
+   "members_with_square_double": [
+    54038532752072
+   ]
+  },
+  {
+   "line": 60649,
+   "members_with_square_double": [
+    1971708763208
+   ]
+  },
+  {
+   "line": 60861,
+   "members_with_square_double": [
+    1982685636488
+   ]
+  },
+  {
+   "line": 60902,
+   "members_with_square_double": [
+    49574787891272
+   ]
+  },
+  {
+   "line": 61425,
+   "members_with_square_double": [
+    15344669860808
+   ]
+  },
+  {
+   "line": 61522,
+   "members_with_square_double": [
+    2014787232200
+   ]
+  },
+  {
+   "line": 61692,
+   "members_with_square_double": [
+    40511700845000
+   ]
+  },
+  {
+   "line": 61759,
+   "members_with_square_double": [
+    20747749445000
+   ]
+  },
+  {
+   "line": 61933,
+   "members_with_square_double": [
+    32942162675528
+   ]
+  },
+  {
+   "line": 62208,
+   "members_with_square_double": [
+    2049591663368
+   ]
+  },
+  {
+   "line": 62449,
+   "members_with_square_double": [
+    5419356264200
+   ]
+  },
+  {
+   "line": 63140,
+   "members_with_square_double": [
+    53569488916808
+   ]
+  },
+  {
+   "line": 63332,
+   "members_with_square_double": [
+    2111060424200
+   ]
+  },
+  {
+   "line": 63628,
+   "members_with_square_double": [
+    2127481157768
+   ]
+  },
+  {
+   "line": 63707,
+   "members_with_square_double": [
+    28757405578952
+   ]
+  },
+  {
+   "line": 63901,
+   "members_with_square_double": [
+    53814876137288
+   ]
+  },
+  {
+   "line": 64077,
+   "members_with_square_double": [
+    6426471005000
+   ]
+  },
+  {
+   "line": 64185,
+   "members_with_square_double": [
+    4767736128968
+   ]
+  },
+  {
+   "line": 64234,
+   "members_with_square_double": [
+    91585931405000
+   ]
+  },
+  {
+   "line": 64497,
+   "members_with_square_double": [
+    2171319605000
+   ]
+  },
+  {
+   "line": 64749,
+   "members_with_square_double": [
+    16678384941512
+   ]
+  },
+  {
+   "line": 64754,
+   "members_with_square_double": [
+    2184978058568
+   ]
+  },
+  {
+   "line": 64840,
+   "members_with_square_double": [
+    2188859645000
+   ]
+  },
+  {
+   "line": 64919,
+   "members_with_square_double": [
+    47875891480328
+   ]
+  },
+  {
+   "line": 64995,
+   "members_with_square_double": [
+    2197253615432
+   ]
+  },
+  {
+   "line": 65349,
+   "members_with_square_double": [
+    2216110360328
+   ]
+  },
+  {
+   "line": 65587,
+   "members_with_square_double": [
+    38395259760200
+   ]
+  },
+  {
+   "line": 65629,
+   "members_with_square_double": [
+    5691654587528
+   ]
+  },
+  {
+   "line": 65824,
+   "members_with_square_double": [
+    2242970472008
+   ]
+  },
+  {
+   "line": 66512,
+   "members_with_square_double": [
+    44165224435592
+   ]
+  },
+  {
+   "line": 67204,
+   "members_with_square_double": [
+    2319349683848
+   ]
+  },
+  {
+   "line": 67305,
+   "members_with_square_double": [
+    2324418102728
+   ]
+  },
+  {
+   "line": 67936,
+   "members_with_square_double": [
+    51557341305800
+   ]
+  },
+  {
+   "line": 67942,
+   "members_with_square_double": [
+    7763801649032
+   ]
+  },
+  {
+   "line": 68287,
+   "members_with_square_double": [
+    4720373928200
+   ]
+  },
+  {
+   "line": 68366,
+   "members_with_square_double": [
+    28083825081032
+   ]
+  },
+  {
+   "line": 68629,
+   "members_with_square_double": [
+    61213173423368
+   ]
+  },
+  {
+   "line": 68650,
+   "members_with_square_double": [
+    41347689845000
+   ]
+  },
+  {
+   "line": 68875,
+   "members_with_square_double": [
+    38577255003848
+   ]
+  },
+  {
+   "line": 69079,
+   "members_with_square_double": [
+    2425873159112
+   ]
+  },
+  {
+   "line": 69324,
+   "members_with_square_double": [
+    6402831125000
+   ]
+  },
+  {
+   "line": 69454,
+   "members_with_square_double": [
+    2446162329800
+   ]
+  },
+  {
+   "line": 69621,
+   "members_with_square_double": [
+    5980666461128
+   ]
+  },
+  {
+   "line": 70542,
+   "members_with_square_double": [
+    2512340448200
+   ]
+  },
+  {
+   "line": 70553,
+   "members_with_square_double": [
+    4969506432200
+   ]
+  },
+  {
+   "line": 70646,
+   "members_with_square_double": [
+    2518782390152
+   ]
+  },
+  {
+   "line": 70647,
+   "members_with_square_double": [
+    26934541138568
+   ]
+  },
+  {
+   "line": 71141,
+   "members_with_square_double": [
+    93317307499592
+   ]
+  },
+  {
+   "line": 71284,
+   "members_with_square_double": [
+    19512529488008
+   ]
+  },
+  {
+   "line": 71822,
+   "members_with_square_double": [
+    18555135456200
+   ]
+  },
+  {
+   "line": 71909,
+   "members_with_square_double": [
+    4806277284872
+   ]
+  },
+  {
+   "line": 71945,
+   "members_with_square_double": [
+    41991830673800
+   ]
+  },
+  {
+   "line": 72613,
+   "members_with_square_double": [
+    4706127921800
+   ]
+  },
+  {
+   "line": 72756,
+   "members_with_square_double": [
+    2647585831688
+   ]
+  },
+  {
+   "line": 72873,
+   "members_with_square_double": [
+    2654549002952
+   ]
+  },
+  {
+   "line": 73008,
+   "members_with_square_double": [
+    2662684260488
+   ]
+  },
+  {
+   "line": 73113,
+   "members_with_square_double": [
+    20869133493128
+   ]
+  },
+  {
+   "line": 73549,
+   "members_with_square_double": [
+    2700032515208
+   ]
+  },
+  {
+   "line": 73816,
+   "members_with_square_double": [
+    59329290937352
+   ]
+  },
+  {
+   "line": 73967,
+   "members_with_square_double": [
+    26073702385928
+   ]
+  },
+  {
+   "line": 73968,
+   "members_with_square_double": [
+    27918171653192
+   ]
+  },
+  {
+   "line": 74148,
+   "members_with_square_double": [
+    26173220243528
+   ]
+  },
+  {
+   "line": 74164,
+   "members_with_square_double": [
+    75475306075208
+   ]
+  },
+  {
+   "line": 74367,
+   "members_with_square_double": [
+    21012958953800
+   ]
+  },
+  {
+   "line": 74478,
+   "members_with_square_double": [
+    26372824632200
+   ]
+  },
+  {
+   "line": 74543,
+   "members_with_square_double": [
+    47580597801800
+   ]
+  },
+  {
+   "line": 74561,
+   "members_with_square_double": [
+    2764155363848
+   ]
+  },
+  {
+   "line": 74669,
+   "members_with_square_double": [
+    26472911163272
+   ]
+  },
+  {
+   "line": 75009,
+   "members_with_square_double": [
+    26673652898888
+   ]
+  },
+  {
+   "line": 75172,
+   "members_with_square_double": [
+    26774308103432
+   ]
+  },
+  {
+   "line": 75185,
+   "members_with_square_double": [
+    18312359485448
+   ]
+  },
+  {
+   "line": 75462,
+   "members_with_square_double": [
+    26976187185992
+   ]
+  },
+  {
+   "line": 75581,
+   "members_with_square_double": [
+    82103654817800
+   ]
+  },
+  {
+   "line": 75626,
+   "members_with_square_double": [
+    27077411064008
+   ]
+  },
+  {
+   "line": 75958,
+   "members_with_square_double": [
+    27280427493512
+   ]
+  },
+  {
+   "line": 76108,
+   "members_with_square_double": [
+    27382220045000
+   ]
+  },
+  {
+   "line": 76424,
+   "members_with_square_double": [
+    27586373821448
+   ]
+  },
+  {
+   "line": 76547,
+   "members_with_square_double": [
+    27688735046408
+   ]
+  },
+  {
+   "line": 76625,
+   "members_with_square_double": [
+    46928013218312
+   ]
+  },
+  {
+   "line": 76673,
+   "members_with_square_double": [
+    63419790743432
+   ]
+  },
+  {
+   "line": 76734,
+   "members_with_square_double": [
+    9560392571912
+   ]
+  },
+  {
+   "line": 76879,
+   "members_with_square_double": [
+    27894026169800
+   ]
+  },
+  {
+   "line": 76943,
+   "members_with_square_double": [
+    2921727660488
+   ]
+  },
+  {
+   "line": 77058,
+   "members_with_square_double": [
+    27996956068232
+   ]
+  },
+  {
+   "line": 77409,
+   "members_with_square_double": [
+    28203384538568
+   ]
+  },
+  {
+   "line": 77463,
+   "members_with_square_double": [
+    50861075673800
+   ]
+  },
+  {
+   "line": 77584,
+   "members_with_square_double": [
+    28306883110472
+   ]
+  },
+  {
+   "line": 77763,
+   "members_with_square_double": [
+    5896384041800
+   ]
+  },
+  {
+   "line": 77893,
+   "members_with_square_double": [
+    28514448927752
+   ]
+  },
+  {
+   "line": 78058,
+   "members_with_square_double": [
+    28618516173128
+   ]
+  },
+  {
+   "line": 78189,
+   "members_with_square_double": [
+    3003651480200
+   ]
+  },
+  {
+   "line": 78388,
+   "members_with_square_double": [
+    28827219337352
+   ]
+  },
+  {
+   "line": 78393,
+   "members_with_square_double": [
+    98313682611272
+   ]
+  },
+  {
+   "line": 78430,
+   "members_with_square_double": [
+    20969106672392
+   ]
+  },
+  {
+   "line": 78543,
+   "members_with_square_double": [
+    28931855256200
+   ]
+  },
+  {
+   "line": 78846,
+   "members_with_square_double": [
+    29141695767368
+   ]
+  },
+  {
+   "line": 78983,
+   "members_with_square_double": [
+    29246900359688
+   ]
+  },
+  {
+   "line": 79286,
+   "members_with_square_double": [
+    29457878217800
+   ]
+  },
+  {
+   "line": 79452,
+   "members_with_square_double": [
+    29563651483592
+   ]
+  },
+  {
+   "line": 79721,
+   "members_with_square_double": [
+    92312795645000
+   ]
+  },
+  {
+   "line": 79790,
+   "members_with_square_double": [
+    29775766688648
+   ]
+  },
+  {
+   "line": 79821,
+   "members_with_square_double": [
+    31901739546632
+   ]
+  },
+  {
+   "line": 79939,
+   "members_with_square_double": [
+    29882108627912
+   ]
+  },
+  {
+   "line": 80240,
+   "members_with_square_double": [
+    30095361179912
+   ]
+  },
+  {
+   "line": 80364,
+   "members_with_square_double": [
+    6986516377352
+   ]
+  },
+  {
+   "line": 80394,
+   "members_with_square_double": [
+    30202271792648
+   ]
+  },
+  {
+   "line": 80494,
+   "members_with_square_double": [
+    24180532270472
+   ]
+  },
+  {
+   "line": 80537,
+   "members_with_square_double": [
+    10419338601800
+   ]
+  },
+  {
+   "line": 80642,
+   "members_with_square_double": [
+    3176964245000
+   ]
+  },
+  {
+   "line": 80710,
+   "members_with_square_double": [
+    30416661691592
+   ]
+  },
+  {
+   "line": 80839,
+   "members_with_square_double": [
+    30524140977800
+   ]
+  },
+  {
+   "line": 80849,
+   "members_with_square_double": [
+    11926513104968
+   ]
+  },
+  {
+   "line": 80966,
+   "members_with_square_double": [
+    3203395597448
+   ]
+  },
+  {
+   "line": 81131,
+   "members_with_square_double": [
+    30739668223688
+   ]
+  },
+  {
+   "line": 81284,
+   "members_with_square_double": [
+    30847716183368
+   ]
+  },
+  {
+   "line": 81456,
+   "members_with_square_double": [
+    51895919678792
+   ]
+  },
+  {
+   "line": 81587,
+   "members_with_square_double": [
+    31064380776200
+   ]
+  },
+  {
+   "line": 81726,
+   "members_with_square_double": [
+    31172997409352
+   ]
+  },
+  {
+   "line": 82025,
+   "members_with_square_double": [
+    8615649561800
+   ]
+  },
+  {
+   "line": 82061,
+   "members_with_square_double": [
+    31390799349128
+   ]
+  },
+  {
+   "line": 82162,
+   "members_with_square_double": [
+    40691854674632
+   ]
+  },
+  {
+   "line": 82199,
+   "members_with_square_double": [
+    31499984655752
+   ]
+  },
+  {
+   "line": 82245,
+   "members_with_square_double": [
+    72009840336200
+   ]
+  },
+  {
+   "line": 82247,
+   "members_with_square_double": [
+    10843656848648
+   ]
+  },
+  {
+   "line": 82270,
+   "members_with_square_double": [
+    3299952432392
+   ]
+  },
+  {
+   "line": 82322,
+   "members_with_square_double": [
+    3303837945800
+   ]
+  },
+  {
+   "line": 82333,
+   "members_with_square_double": [
+    10862665584968
+   ]
+  },
+  {
+   "line": 82448,
+   "members_with_square_double": [
+    12301415047688
+   ]
+  },
+  {
+   "line": 82519,
+   "members_with_square_double": [
+    31718923942472
+   ]
+  },
+  {
+   "line": 82554,
+   "members_with_square_double": [
+    12403526863112
+   ]
+  },
+  {
+   "line": 82644,
+   "members_with_square_double": [
+    31828677922568
+   ]
+  },
+  {
+   "line": 82760,
+   "members_with_square_double": [
+    3338621024648
+   ]
+  },
+  {
+   "line": 82920,
+   "members_with_square_double": [
+    32048754556232
+   ]
+  },
+  {
+   "line": 82940,
+   "members_with_square_double": [
+    57750079205000
+   ]
+  },
+  {
+   "line": 83089,
+   "members_with_square_double": [
+    32159077209800
+   ]
+  },
+  {
+   "line": 83199,
+   "members_with_square_double": [
+    27405669213512
+   ]
+  },
+  {
+   "line": 83220,
+   "members_with_square_double": [
+    3375477513800
+   ]
+  },
+  {
+   "line": 83293,
+   "members_with_square_double": [
+    31274716896200
+   ]
+  },
+  {
+   "line": 83302,
+   "members_with_square_double": [
+    4840193407112
+   ]
+  },
+  {
+   "line": 83349,
+   "members_with_square_double": [
+    25847676121352
+   ]
+  },
+  {
+   "line": 83375,
+   "members_with_square_double": [
+    32380291190408
+   ]
+  },
+  {
+   "line": 83539,
+   "members_with_square_double": [
+    32491182517448
+   ]
+  },
+  {
+   "line": 83864,
+   "members_with_square_double": [
+    32713533845000
+   ]
+  },
+  {
+   "line": 84025,
+   "members_with_square_double": [
+    32824993845512
+   ]
+  },
+  {
+   "line": 84181,
+   "members_with_square_double": [
+    3444504047432
+   ]
+  },
+  {
+   "line": 84371,
+   "members_with_square_double": [
+    33048482520008
+   ]
+  },
+  {
+   "line": 84527,
+   "members_with_square_double": [
+    33160511193992
+   ]
+  },
+  {
+   "line": 84807,
+   "members_with_square_double": [
+    33385137215432
+   ]
+  },
+  {
+   "line": 84978,
+   "members_with_square_double": [
+    33497734562888
+   ]
+  },
+  {
+   "line": 84982,
+   "members_with_square_double": [
+    76509390122888
+   ]
+  },
+  {
+   "line": 85261,
+   "members_with_square_double": [
+    33723497931272
+   ]
+  },
+  {
+   "line": 85410,
+   "members_with_square_double": [
+    33836663952200
+   ]
+  },
+  {
+   "line": 85463,
+   "members_with_square_double": [
+    10509186888200
+   ]
+  },
+  {
+   "line": 85598,
+   "members_with_square_double": [
+    34487010801800
+   ]
+  },
+  {
+   "line": 85686,
+   "members_with_square_double": [
+    61358604864200
+   ]
+  },
+  {
+   "line": 85687,
+   "members_with_square_double": [
+    34063564667528
+   ]
+  },
+  {
+   "line": 85839,
+   "members_with_square_double": [
+    34177299361928
+   ]
+  },
+  {
+   "line": 85929,
+   "members_with_square_double": [
+    11777027487752
+   ]
+  },
+  {
+   "line": 85949,
+   "members_with_square_double": [
+    13385614012232
+   ]
+  },
+  {
+   "line": 86120,
+   "members_with_square_double": [
+    34405337424200
+   ]
+  },
+  {
+   "line": 86260,
+   "members_with_square_double": [
+    34519640792072
+   ]
+  },
+  {
+   "line": 86429,
+   "members_with_square_double": [
+    3625704404168
+   ]
+  },
+  {
+   "line": 86431,
+   "members_with_square_double": [
+    58157034005000
+   ]
+  },
+  {
+   "line": 86538,
+   "members_with_square_double": [
+    34748816201288
+   ]
+  },
+  {
+   "line": 86567,
+   "members_with_square_double": [
+    6051539593352
+   ]
+  },
+  {
+   "line": 86679,
+   "members_with_square_double": [
+    34863688242632
+   ]
+  },
+  {
+   "line": 86968,
+   "members_with_square_double": [
+    35094000998792
+   ]
+  },
+  {
+   "line": 87044,
+   "members_with_square_double": [
+    3678068664200
+   ]
+  },
+  {
+   "line": 87114,
+   "members_with_square_double": [
+    35209441713608
+   ]
+  },
+  {
+   "line": 87409,
+   "members_with_square_double": [
+    3705763548872
+   ]
+  },
+  {
+   "line": 87427,
+   "members_with_square_double": [
+    35440891816712
+   ]
+  },
+  {
+   "line": 87556,
+   "members_with_square_double": [
+    35556901205000
+   ]
+  },
+  {
+   "line": 87559,
+   "members_with_square_double": [
+    13890687403208
+   ]
+  },
+  {
+   "line": 87652,
+   "members_with_square_double": [
+    12248062407368
+   ]
+  },
+  {
+   "line": 87699,
+   "members_with_square_double": [
+    15771367914632
+   ]
+  },
+  {
+   "line": 87711,
+   "members_with_square_double": [
+    8254390805000
+   ]
+  },
+  {
+   "line": 87855,
+   "members_with_square_double": [
+    6088835540552
+   ]
+  },
+  {
+   "line": 87891,
+   "members_with_square_double": [
+    35789488655048
+   ]
+  },
+  {
+   "line": 88022,
+   "members_with_square_double": [
+    86180961727112
+   ]
+  },
+  {
+   "line": 88035,
+   "members_with_square_double": [
+    35906066716808
+   ]
+  },
+  {
+   "line": 88309,
+   "members_with_square_double": [
+    36139791513800
+   ]
+  },
+  {
+   "line": 88348,
+   "members_with_square_double": [
+    20445531315272
+   ]
+  },
+  {
+   "line": 88387,
+   "members_with_square_double": [
+    10010002397192
+   ]
+  },
+  {
+   "line": 88429,
+   "members_with_square_double": [
+    3790550712200
+   ]
+  },
+  {
+   "line": 88453,
+   "members_with_square_double": [
+    36256938249032
+   ]
+  },
+  {
+   "line": 88678,
+   "members_with_square_double": [
+    35713385231048
+   ]
+  },
+  {
+   "line": 88738,
+   "members_with_square_double": [
+    36491800392968
+   ]
+  },
+  {
+   "line": 88879,
+   "members_with_square_double": [
+    36609515801672
+   ]
+  },
+  {
+   "line": 89063,
+   "members_with_square_double": [
+    29348678208200
+   ]
+  },
+  {
+   "line": 89164,
+   "members_with_square_double": [
+    36845515292552
+   ]
+  },
+  {
+   "line": 89173,
+   "members_with_square_double": [
+    31316109529352
+   ]
+  },
+  {
+   "line": 89302,
+   "members_with_square_double": [
+    36963799374728
+   ]
+  },
+  {
+   "line": 89317,
+   "members_with_square_double": [
+    4699577083208
+   ]
+  },
+  {
+   "line": 89573,
+   "members_with_square_double": [
+    37200936212552
+   ]
+  },
+  {
+   "line": 89610,
+   "members_with_square_double": [
+    3894271156808
+   ]
+  },
+  {
+   "line": 89634,
+   "members_with_square_double": [
+    3896727444488
+   ]
+  },
+  {
+   "line": 89663,
+   "members_with_square_double": [
+    75525147111752
+   ]
+  },
+  {
+   "line": 89680,
+   "members_with_square_double": [
+    3900770839688
+   ]
+  },
+  {
+   "line": 89716,
+   "members_with_square_double": [
+    37319788968200
+   ]
+  },
+  {
+   "line": 89804,
+   "members_with_square_double": [
+    9274693805000
+   ]
+  },
+  {
+   "line": 90001,
+   "members_with_square_double": [
+    37558063152968
+   ]
+  },
+  {
+   "line": 90061,
+   "members_with_square_double": [
+    85917539676872
+   ]
+  },
+  {
+   "line": 90062,
+   "members_with_square_double": [
+    10059783357128
+   ]
+  },
+  {
+   "line": 90121,
+   "members_with_square_double": [
+    37677484582088
+   ]
+  },
+  {
+   "line": 90130,
+   "members_with_square_double": [
+    6289682313800
+   ]
+  },
+  {
+   "line": 90398,
+   "members_with_square_double": [
+    37916896113800
+   ]
+  },
+  {
+   "line": 90402,
+   "members_with_square_double": [
+    3966786777800
+   ]
+  },
+  {
+   "line": 90552,
+   "members_with_square_double": [
+    38036886216392
+   ]
+  },
+  {
+   "line": 90763,
+   "members_with_square_double": [
+    14928893817992
+   ]
+  },
+  {
+   "line": 90810,
+   "members_with_square_double": [
+    68903703969800
+   ]
+  },
+  {
+   "line": 90849,
+   "members_with_square_double": [
+    38277435095048
+   ]
+  },
+  {
+   "line": 90884,
+   "members_with_square_double": [
+    4007110641800
+   ]
+  },
+  {
+   "line": 91014,
+   "members_with_square_double": [
+    38397993871112
+   ]
+  },
+  {
+   "line": 91068,
+   "members_with_square_double": [
+    13217840183048
+   ]
+  },
+  {
+   "line": 91223,
+   "members_with_square_double": [
+    29997314592200
+   ]
+  },
+  {
+   "line": 91263,
+   "members_with_square_double": [
+    4036742883272
+   ]
+  },
+  {
+   "line": 91315,
+   "members_with_square_double": [
+    38639680096712
+   ]
+  },
+  {
+   "line": 91476,
+   "members_with_square_double": [
+    38760807546248
+   ]
+  },
+  {
+   "line": 91771,
+   "members_with_square_double": [
+    39003631118792
+   ]
+  },
+  {
+   "line": 91829,
+   "members_with_square_double": [
+    31182536444168
+   ]
+  },
+  {
+   "line": 91914,
+   "members_with_square_double": [
+    39125327241800
+   ]
+  },
+  {
+   "line": 91979,
+   "members_with_square_double": [
+    57307376582792
+   ]
+  },
+  {
+   "line": 92204,
+   "members_with_square_double": [
+    39369288161288
+   ]
+  },
+  {
+   "line": 92318,
+   "members_with_square_double": [
+    39491552957768
+   ]
+  },
+  {
+   "line": 92412,
+   "members_with_square_double": [
+    15462026841800
+   ]
+  },
+  {
+   "line": 92499,
+   "members_with_square_double": [
+    6405322003208
+   ]
+  },
+  {
+   "line": 92575,
+   "members_with_square_double": [
+    39736651224200
+   ]
+  },
+  {
+   "line": 92607,
+   "members_with_square_double": [
+    90826139444168
+   ]
+  },
+  {
+   "line": 92724,
+   "members_with_square_double": [
+    39859484694152
+   ]
+  },
+  {
+   "line": 92761,
+   "members_with_square_double": [
+    13716583039112
+   ]
+  },
+  {
+   "line": 92995,
+   "members_with_square_double": [
+    40105720307528
+   ]
+  },
+  {
+   "line": 93120,
+   "members_with_square_double": [
+    40229122450952
+   ]
+  },
+  {
+   "line": 93403,
+   "members_with_square_double": [
+    40476495411272
+   ]
+  },
+  {
+   "line": 93527,
+   "members_with_square_double": [
+    40600466228168
+   ]
+  },
+  {
+   "line": 93629,
+   "members_with_square_double": [
+    4255786425800
+   ]
+  },
+  {
+   "line": 93803,
+   "members_with_square_double": [
+    40848976535432
+   ]
+  },
+  {
+   "line": 93942,
+   "members_with_square_double": [
+    40973516025800
+   ]
+  },
+  {
+   "line": 94122,
+   "members_with_square_double": [
+    4305785982152
+   ]
+  },
+  {
+   "line": 94185,
+   "members_with_square_double": [
+    41223163680008
+   ]
+  },
+  {
+   "line": 94321,
+   "members_with_square_double": [
+    41348271843848
+   ]
+  },
+  {
+   "line": 94376,
+   "members_with_square_double": [
+    34852867104008
+   ]
+  },
+  {
+   "line": 94494,
+   "members_with_square_double": [
+    11225932977800
+   ]
+  },
+  {
+   "line": 94568,
+   "members_with_square_double": [
+    41599056845000
+   ]
+  },
+  {
+   "line": 94606,
+   "members_with_square_double": [
+    8640407640200
+   ]
+  },
+  {
+   "line": 94695,
+   "members_with_square_double": [
+    41724733682312
+   ]
+  },
+  {
+   "line": 94923,
+   "members_with_square_double": [
+    41976656030408
+   ]
+  },
+  {
+   "line": 95074,
+   "members_with_square_double": [
+    42102901541192
+   ]
+  },
+  {
+   "line": 95100,
+   "members_with_square_double": [
+    14427365577800
+   ]
+  },
+  {
+   "line": 95369,
+   "members_with_square_double": [
+    42355961236232
+   ]
+  },
+  {
+   "line": 95404,
+   "members_with_square_double": [
+    16556352522248
+   ]
+  },
+  {
+   "line": 95498,
+   "members_with_square_double": [
+    42482775420488
+   ]
+  },
+  {
+   "line": 95615,
+   "members_with_square_double": [
+    4458277161800
+   ]
+  },
+  {
+   "line": 95712,
+   "members_with_square_double": [
+    6897863673800
+   ]
+  },
+  {
+   "line": 95731,
+   "members_with_square_double": [
+    42736972462472
+   ]
+  },
+  {
+   "line": 95868,
+   "members_with_square_double": [
+    42864355320200
+   ]
+  },
+  {
+   "line": 95878,
+   "members_with_square_double": [
+    14741776687688
+   ]
+  },
+  {
+   "line": 95963,
+   "members_with_square_double": [
+    4494469700168
+   ]
+  },
+  {
+   "line": 96060,
+   "members_with_square_double": [
+    26469243990728
+   ]
+  },
+  {
+   "line": 96101,
+   "members_with_square_double": [
+    43119689709128
+   ]
+  },
+  {
+   "line": 96153,
+   "members_with_square_double": [
+    4515793833800
+   ]
+  },
+  {
+   "line": 96222,
+   "members_with_square_double": [
+    43247641240328
+   ]
+  },
+  {
+   "line": 96471,
+   "members_with_square_double": [
+    43504112976200
+   ]
+  },
+  {
+   "line": 96607,
+   "members_with_square_double": [
+    43632633180872
+   ]
+  },
+  {
+   "line": 96812,
+   "members_with_square_double": [
+    17117545178888
+   ]
+  },
+  {
+   "line": 96861,
+   "members_with_square_double": [
+    43890242263688
+   ]
+  },
+  {
+   "line": 96995,
+   "members_with_square_double": [
+    44019331141832
+   ]
+  },
+  {
+   "line": 97207,
+   "members_with_square_double": [
+    103910931648392
+   ]
+  },
+  {
+   "line": 97216,
+   "members_with_square_double": [
+    44278077571592
+   ]
+  },
+  {
+   "line": 97254,
+   "members_with_square_double": [
+    4635513133448
+   ]
+  },
+  {
+   "line": 97346,
+   "members_with_square_double": [
+    15268227480200
+   ]
+  },
+  {
+   "line": 97350,
+   "members_with_square_double": [
+    44407735123208
+   ]
+  },
+  {
+   "line": 97591,
+   "members_with_square_double": [
+    44667618899912
+   ]
+  },
+  {
+   "line": 97610,
+   "members_with_square_double": [
+    4675571912648
+   ]
+  },
+  {
+   "line": 97690,
+   "members_with_square_double": [
+    44797845125000
+   ]
+  },
+  {
+   "line": 97739,
+   "members_with_square_double": [
+    4692883752200
+   ]
+  },
+  {
+   "line": 97909,
+   "members_with_square_double": [
+    45058866248648
+   ]
+  },
+  {
+   "line": 98045,
+   "members_with_square_double": [
+    45189661147208
+   ]
+  },
+  {
+   "line": 98308,
+   "members_with_square_double": [
+    45451819617800
+   ]
+  },
+  {
+   "line": 98322,
+   "members_with_square_double": [
+    4756058462792
+   ]
+  },
+  {
+   "line": 98442,
+   "members_with_square_double": [
+    45583183189832
+   ]
+  },
+  {
+   "line": 98690,
+   "members_with_square_double": [
+    45846479007368
+   ]
+  },
+  {
+   "line": 98696,
+   "members_with_square_double": [
+    4796608866632
+   ]
+  },
+  {
+   "line": 98718,
+   "members_with_square_double": [
+    9058283199368
+   ]
+  },
+  {
+   "line": 98829,
+   "members_with_square_double": [
+    45978411252872
+   ]
+  },
+  {
+   "line": 99060,
+   "members_with_square_double": [
+    4835664367688
+   ]
+  },
+  {
+   "line": 99072,
+   "members_with_square_double": [
+    46242844417352
+   ]
+  },
+  {
+   "line": 99208,
+   "members_with_square_double": [
+    46375345336328
+   ]
+  },
+  {
+   "line": 99360,
+   "members_with_square_double": [
+    94341100717448
+   ]
+  },
+  {
+   "line": 99440,
+   "members_with_square_double": [
+    46640915847752
+   ]
+  },
+  {
+   "line": 99555,
+   "members_with_square_double": [
+    18267990125000
+   ]
+  },
+  {
+   "line": 99567,
+   "members_with_square_double": [
+    46773985440200
+   ]
+  },
+  {
+   "line": 99751,
+   "members_with_square_double": [
+    39919078224200
+   ]
+  },
+  {
+   "line": 99803,
+   "members_with_square_double": [
+    47040693298568
+   ]
+  },
+  {
+   "line": 99938,
+   "members_with_square_double": [
+    47174331564488
+   ]
+  },
+  {
+   "line": 99966,
+   "members_with_square_double": [
+    17291551473800
+   ]
+  },
+  {
+   "line": 99969,
+   "members_with_square_double": [
+    55307304476552
+   ]
+  },
+  {
+   "line": 100054,
+   "members_with_square_double": [
+    4950810097928
+   ]
+  },
+  {
+   "line": 100062,
+   "members_with_square_double": [
+    47495883581192
+   ]
+  },
+  {
+   "line": 100169,
+   "members_with_square_double": [
+    47442176769800
+   ]
+  },
+  {
+   "line": 100267,
+   "members_with_square_double": [
+    16348837001672
+   ]
+  },
+  {
+   "line": 100291,
+   "members_with_square_double": [
+    47576383709192
+   ]
+  },
+  {
+   "line": 100540,
+   "members_with_square_double": [
+    47845366261448
+   ]
+  },
+  {
+   "line": 100602,
+   "members_with_square_double": [
+    5014399790792
+   ]
+  },
+  {
+   "line": 100654,
+   "members_with_square_double": [
+    47980141874312
+   ]
+  },
+  {
+   "line": 100655,
+   "members_with_square_double": [
+    11107108267208
+   ]
+  },
+  {
+   "line": 100866,
+   "members_with_square_double": [
+    48250261773512
+   ]
+  },
+  {
+   "line": 100884,
+   "members_with_square_double": [
+    18857242414472
+   ]
+  },
+  {
+   "line": 100934,
+   "members_with_square_double": [
+    28318140450632
+   ]
+  },
+  {
+   "line": 100978,
+   "members_with_square_double": [
+    48385606059848
+   ]
+  },
+  {
+   "line": 100990,
+   "members_with_square_double": [
+    5064000366152
+   ]
+  },
+  {
+   "line": 101215,
+   "members_with_square_double": [
+    48656863305992
+   ]
+  },
+  {
+   "line": 101332,
+   "members_with_square_double": [
+    48792776265800
+   ]
+  },
+  {
+   "line": 101544,
+   "members_with_square_double": [
+    49065170858888
+   ]
+  },
+  {
+   "line": 101622,
+   "members_with_square_double": [
+    16902995730632
+   ]
+  },
+  {
+   "line": 101623,
+   "members_with_square_double": [
+    7937673867272
+   ]
+  },
+  {
+   "line": 101661,
+   "members_with_square_double": [
+    49201652492168
+   ]
+  },
+  {
+   "line": 101909,
+   "members_with_square_double": [
+    49475184432200
+   ]
+  },
+  {
+   "line": 101911,
+   "members_with_square_double": [
+    5175818510408
+   ]
+  },
+  {
+   "line": 101944,
+   "members_with_square_double": [
+    5180143593800
+   ]
+  },
+  {
+   "line": 102027,
+   "members_with_square_double": [
+    49612234738952
+   ]
+  },
+  {
+   "line": 102259,
+   "members_with_square_double": [
+    49886904025928
+   ]
+  },
+  {
+   "line": 102370,
+   "members_with_square_double": [
+    50024523006152
+   ]
+  },
+  {
+   "line": 102550,
+   "members_with_square_double": [
+    31270541178632
+   ]
+  },
+  {
+   "line": 102581,
+   "members_with_square_double": [
+    50300329640072
+   ]
+  },
+  {
+   "line": 102699,
+   "members_with_square_double": [
+    50438517293768
+   ]
+  },
+  {
+   "line": 102903,
+   "members_with_square_double": [
+    21738017850248
+   ]
+  },
+  {
+   "line": 102926,
+   "members_with_square_double": [
+    50715461274632
+   ]
+  },
+  {
+   "line": 103012,
+   "members_with_square_double": [
+    42012947783048
+   ]
+  },
+  {
+   "line": 103040,
+   "members_with_square_double": [
+    50854217601800
+   ]
+  },
+  {
+   "line": 103075,
+   "members_with_square_double": [
+    14838151089608
+   ]
+  },
+  {
+   "line": 103193,
+   "members_with_square_double": [
+    23430270833288
+   ]
+  },
+  {
+   "line": 103402,
+   "members_with_square_double": [
+    20063806626248
+   ]
+  },
+  {
+   "line": 103594,
+   "members_with_square_double": [
+    12834711125000
+   ]
+  },
+  {
+   "line": 103690,
+   "members_with_square_double": [
+    5410931457800
+   ]
+  },
+  {
+   "line": 103850,
+   "members_with_square_double": [
+    5432796845000
+   ]
+  },
+  {
+   "line": 104253,
+   "members_with_square_double": [
+    18039021125000
+   ]
+  },
+  {
+   "line": 104284,
+   "members_with_square_double": [
+    44611606603208
+   ]
+  },
+  {
+   "line": 104329,
+   "members_with_square_double": [
+    8484942390152
+   ]
+  },
+  {
+   "line": 104600,
+   "members_with_square_double": [
+    20681118548552
+   ]
+  },
+  {
+   "line": 104894,
+   "members_with_square_double": [
+    7704618105800
+   ]
+  },
+  {
+   "line": 105073,
+   "members_with_square_double": [
+    15618974692232
+   ]
+  },
+  {
+   "line": 105220,
+   "members_with_square_double": [
+    5625932592200
+   ]
+  },
+  {
+   "line": 105307,
+   "members_with_square_double": [
+    5638095432008
+   ]
+  },
+  {
+   "line": 105327,
+   "members_with_square_double": [
+    5640835896200
+   ]
+  },
+  {
+   "line": 105514,
+   "members_with_square_double": [
+    18620887790408
+   ]
+  },
+  {
+   "line": 105716,
+   "members_with_square_double": [
+    5693625125000
+   ]
+  },
+  {
+   "line": 105769,
+   "members_with_square_double": [
+    5701483670792
+   ]
+  },
+  {
+   "line": 105850,
+   "members_with_square_double": [
+    5713214045000
+   ]
+  },
+  {
+   "line": 105997,
+   "members_with_square_double": [
+    12691951301768
+   ]
+  },
+  {
+   "line": 106025,
+   "members_with_square_double": [
+    49146989503112
+   ]
+  },
+  {
+   "line": 106380,
+   "members_with_square_double": [
+    5790381457352
+   ]
+  },
+  {
+   "line": 106640,
+   "members_with_square_double": [
+    13597382409800
+   ]
+  },
+  {
+   "line": 106711,
+   "members_with_square_double": [
+    5839981209608
+   ]
+  },
+  {
+   "line": 106949,
+   "members_with_square_double": [
+    21943802025992
+   ]
+  },
+  {
+   "line": 106980,
+   "members_with_square_double": [
+    5880844869512
+   ]
+  },
+  {
+   "line": 107261,
+   "members_with_square_double": [
+    7684689672200
+   ]
+  },
+  {
+   "line": 107468,
+   "members_with_square_double": [
+    5956150008200
+   ]
+  },
+  {
+   "line": 107706,
+   "members_with_square_double": [
+    13858111872200
+   ]
+  },
+  {
+   "line": 107960,
+   "members_with_square_double": [
+    19812329057672
+   ]
+  },
+  {
+   "line": 108089,
+   "members_with_square_double": [
+    22589173581128
+   ]
+  },
+  {
+   "line": 108548,
+   "members_with_square_double": [
+    9250590845000
+   ]
+  },
+  {
+   "line": 108714,
+   "members_with_square_double": [
+    26220124583048
+   ]
+  },
+  {
+   "line": 108969,
+   "members_with_square_double": [
+    59328768072008
+   ]
+  },
+  {
+   "line": 108980,
+   "members_with_square_double": [
+    17240685251528
+   ]
+  },
+  {
+   "line": 109140,
+   "members_with_square_double": [
+    20421903659528
+   ]
+  },
+  {
+   "line": 109208,
+   "members_with_square_double": [
+    36979484001800
+   ]
+  },
+  {
+   "line": 109230,
+   "members_with_square_double": [
+    6226849920200
+   ]
+  },
+  {
+   "line": 109333,
+   "members_with_square_double": [
+    9634206288200
+   ]
+  },
+  {
+   "line": 109476,
+   "members_with_square_double": [
+    6263662022408
+   ]
+  },
+  {
+   "line": 109663,
+   "members_with_square_double": [
+    36969439953992
+   ]
+  },
+  {
+   "line": 110084,
+   "members_with_square_double": [
+    6359961125000
+   ]
+  },
+  {
+   "line": 110188,
+   "members_with_square_double": [
+    6375863376968
+   ]
+  },
+  {
+   "line": 110339,
+   "members_with_square_double": [
+    20755170946952
+   ]
+  },
+  {
+   "line": 110368,
+   "members_with_square_double": [
+    23907976324232
+   ]
+  },
+  {
+   "line": 110866,
+   "members_with_square_double": [
+    18081572208200
+   ]
+  },
+  {
+   "line": 111419,
+   "members_with_square_double": [
+    24581407512200
+   ]
+  },
+  {
+   "line": 111483,
+   "members_with_square_double": [
+    21668760799688
+   ]
+  },
+  {
+   "line": 111487,
+   "members_with_square_double": [
+    14205324133448
+   ]
+  },
+  {
+   "line": 111562,
+   "members_with_square_double": [
+    6609622622792
+   ]
+  },
+  {
+   "line": 111684,
+   "members_with_square_double": [
+    6630872911112
+   ]
+  },
+  {
+   "line": 111694,
+   "members_with_square_double": [
+    10236201663368
+   ]
+  },
+  {
+   "line": 112327,
+   "members_with_square_double": [
+    54778751424392
+   ]
+  },
+  {
+   "line": 112550,
+   "members_with_square_double": [
+    6786296405000
+   ]
+  },
+  {
+   "line": 112554,
+   "members_with_square_double": [
+    22306043337992
+   ]
+  },
+  {
+   "line": 113103,
+   "members_with_square_double": [
+    90791962847432
+   ]
+  },
+  {
+   "line": 113284,
+   "members_with_square_double": [
+    6911092776200
+   ]
+  },
+  {
+   "line": 113474,
+   "members_with_square_double": [
+    13061344496648
+   ]
+  },
+  {
+   "line": 113499,
+   "members_with_square_double": [
+    25956329520968
+   ]
+  },
+  {
+   "line": 113586,
+   "members_with_square_double": [
+    67594541171528
+   ]
+  },
+  {
+   "line": 114113,
+   "members_with_square_double": [
+    7075042977800
+   ]
+  },
+  {
+   "line": 114143,
+   "members_with_square_double": [
+    29203597425800
+   ]
+  },
+  {
+   "line": 114305,
+   "members_with_square_double": [
+    7112106125000
+   ]
+  },
+  {
+   "line": 114312,
+   "members_with_square_double": [
+    19823409475592
+   ]
+  },
+  {
+   "line": 114461,
+   "members_with_square_double": [
+    26657820341768
+   ]
+  },
+  {
+   "line": 114547,
+   "members_with_square_double": [
+    7155892540232
+   ]
+  },
+  {
+   "line": 114565,
+   "members_with_square_double": [
+    7159555041800
+   ]
+  },
+  {
+   "line": 114619,
+   "members_with_square_double": [
+    61391222182088
+   ]
+  },
+  {
+   "line": 114707,
+   "members_with_square_double": [
+    23608316351048
+   ]
+  },
+  {
+   "line": 115058,
+   "members_with_square_double": [
+    7250020741832
+   ]
+  },
+  {
+   "line": 115381,
+   "members_with_square_double": [
+    16178605977800
+   ]
+  },
+  {
+   "line": 115575,
+   "members_with_square_double": [
+    37923723696968
+   ]
+  },
+  {
+   "line": 115744,
+   "members_with_square_double": [
+    24273306825800
+   ]
+  },
+  {
+   "line": 115780,
+   "members_with_square_double": [
+    32411329383752
+   ]
+  },
+  {
+   "line": 115941,
+   "members_with_square_double": [
+    7425902635208
+   ]
+  },
+  {
+   "line": 115961,
+   "members_with_square_double": [
+    7432285905800
+   ]
+  },
+  {
+   "line": 115986,
+   "members_with_square_double": [
+    20724359786312
+   ]
+  },
+  {
+   "line": 116360,
+   "members_with_square_double": [
+    28088861616200
+   ]
+  },
+  {
+   "line": 117085,
+   "members_with_square_double": [
+    7670582784200
+   ]
+  },
+  {
+   "line": 117305,
+   "members_with_square_double": [
+    28818412069832
+   ]
+  },
+  {
+   "line": 117314,
+   "members_with_square_double": [
+    7720013592200
+   ]
+  },
+  {
+   "line": 117661,
+   "members_with_square_double": [
+    10760995536200
+   ]
+  },
+  {
+   "line": 117685,
+   "members_with_square_double": [
+    25630995711752
+   ]
+  },
+  {
+   "line": 118434,
+   "members_with_square_double": [
+    7977376017800
+   ]
+  },
+  {
+   "line": 118445,
+   "members_with_square_double": [
+    7980923385992
+   ]
+  },
+  {
+   "line": 118559,
+   "members_with_square_double": [
+    26323694122952
+   ]
+  },
+  {
+   "line": 118792,
+   "members_with_square_double": [
+    36688006680200
+   ]
+  },
+  {
+   "line": 118938,
+   "members_with_square_double": [
+    22586323761800
+   ]
+  },
+  {
+   "line": 118987,
+   "members_with_square_double": [
+    30305572609928
+   ]
+  },
+  {
+   "line": 119361,
+   "members_with_square_double": [
+    15490200264008
+   ]
+  },
+  {
+   "line": 119600,
+   "members_with_square_double": [
+    8265934041800
+   ]
+  },
+  {
+   "line": 119791,
+   "members_with_square_double": [
+    31063182696392
+   ]
+  },
+  {
+   "line": 119992,
+   "members_with_square_double": [
+    8374605528200
+   ]
+  },
+  {
+   "line": 120240,
+   "members_with_square_double": [
+    27736798881800
+   ]
+  },
+  {
+   "line": 120287,
+   "members_with_square_double": [
+    23547337426568
+   ]
+  },
+  {
+   "line": 120746,
+   "members_with_square_double": [
+    46031820600200
+   ]
+  },
+  {
+   "line": 120777,
+   "members_with_square_double": [
+    36621496318472
+   ]
+  },
+  {
+   "line": 120860,
+   "members_with_square_double": [
+    54070224441800
+   ]
+  },
+  {
+   "line": 120873,
+   "members_with_square_double": [
+    8609009145800
+   ]
+  },
+  {
+   "line": 121058,
+   "members_with_square_double": [
+    28457205229448
+   ]
+  },
+  {
+   "line": 121334,
+   "members_with_square_double": [
+    32606462502152
+   ]
+  },
+  {
+   "line": 121913,
+   "members_with_square_double": [
+    8893923047048
+   ]
+  },
+  {
+   "line": 122043,
+   "members_with_square_double": [
+    8933849040200
+   ]
+  },
+  {
+   "line": 122065,
+   "members_with_square_double": [
+    62946668424200
+   ]
+  },
+  {
+   "line": 122075,
+   "members_with_square_double": [
+    33392132221448
+   ]
+  },
+  {
+   "line": 122498,
+   "members_with_square_double": [
+    86938831883912
+   ]
+  },
+  {
+   "line": 122815,
+   "members_with_square_double": [
+    25529428110152
+   ]
+  },
+  {
+   "line": 122863,
+   "members_with_square_double": [
+    9178607229512
+   ]
+  },
+  {
+   "line": 123473,
+   "members_with_square_double": [
+    34991531292872
+   ]
+  },
+  {
+   "line": 123755,
+   "members_with_square_double": [
+    9466035605000
+   ]
+  },
+  {
+   "line": 123974,
+   "members_with_square_double": [
+    26550505128968
+   ]
+  },
+  {
+   "line": 124183,
+   "members_with_square_double": [
+    35805260645000
+   ]
+  },
+  {
+   "line": 124216,
+   "members_with_square_double": [
+    9601575489800
+   ]
+  },
+  {
+   "line": 124302,
+   "members_with_square_double": [
+    11811569106248
+   ]
+  },
+  {
+   "line": 125231,
+   "members_with_square_double": [
+    9944462045000
+   ]
+  },
+  {
+   "line": 125970,
+   "members_with_square_double": [
+    20212717805000
+   ]
+  },
+  {
+   "line": 126090,
+   "members_with_square_double": [
+    19349350502792
+   ]
+  },
+  {
+   "line": 126178,
+   "members_with_square_double": [
+    28652722520648
+   ]
+  },
+  {
+   "line": 126261,
+   "members_with_square_double": [
+    10312247808200
+   ]
+  },
+  {
+   "line": 126758,
+   "members_with_square_double": [
+    34374021802568
+   ]
+  },
+  {
+   "line": 126789,
+   "members_with_square_double": [
+    89961098433032
+   ]
+  },
+  {
+   "line": 127235,
+   "members_with_square_double": [
+    29733862893512
+   ]
+  },
+  {
+   "line": 127328,
+   "members_with_square_double": [
+    102716011205000
+   ]
+  },
+  {
+   "line": 127331,
+   "members_with_square_double": [
+    69541905912200
+   ]
+  },
+  {
+   "line": 128145,
+   "members_with_square_double": [
+    11046297238088
+   ]
+  },
+  {
+   "line": 128156,
+   "members_with_square_double": [
+    28952488629512
+   ]
+  },
+  {
+   "line": 128450,
+   "members_with_square_double": [
+    38101386768200
+   ]
+  },
+  {
+   "line": 128681,
+   "members_with_square_double": [
+    11306819472200
+   ]
+  },
+  {
+   "line": 129024,
+   "members_with_square_double": [
+    31956206993288
+   ]
+  },
+  {
+   "line": 129201,
+   "members_with_square_double": [
+    79977098645000
+   ]
+  },
+  {
+   "line": 129519,
+   "members_with_square_double": [
+    45659982298952
+   ]
+  },
+  {
+   "line": 130923,
+   "members_with_square_double": [
+    12465523805000
+   ]
+  },
+  {
+   "line": 131750,
+   "members_with_square_double": [
+    12967470714248
+   ]
+  },
+  {
+   "line": 131770,
+   "members_with_square_double": [
+    77219091481928
+   ]
+  },
+  {
+   "line": 131951,
+   "members_with_square_double": [
+    42937791940232
+   ]
+  },
+  {
+   "line": 132120,
+   "members_with_square_double": [
+    13234668733448
+   ]
+  },
+  {
+   "line": 132140,
+   "members_with_square_double": [
+    40751850321800
+   ]
+  },
+  {
+   "line": 132256,
+   "members_with_square_double": [
+    18401939112200
+   ]
+  },
+  {
+   "line": 135462,
+   "members_with_square_double": [
+    21429326204552
+   ]
+  },
+  {
+   "line": 135681,
+   "members_with_square_double": [
+    16440639504200
+   ]
+  },
+  {
+   "line": 136059,
+   "members_with_square_double": [
+    37775536304072
+   ]
+  },
+  {
+   "line": 136308,
+   "members_with_square_double": [
+    38630749090952
+   ]
+  },
+  {
+   "line": 136644,
+   "members_with_square_double": [
+    17813883605000
+   ]
+  },
+  {
+   "line": 137415,
+   "members_with_square_double": [
+    62919922261448
+   ]
+  },
+  {
+   "line": 137703,
+   "members_with_square_double": [
+    33435164347592
+   ]
+  },
+  {
+   "line": 137846,
+   "members_with_square_double": [
+    20206512775688
+   ]
+  }
+ ],
+ "divisor_cross_check": true,
+ "positive_control_cases": 5,
+ "exit_code": 0
+}

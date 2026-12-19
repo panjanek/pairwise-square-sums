@@ -1,0 +1,91 @@
+{
+ "ceiling": 104000000000000,
+ "bands": [
+  {
+   "low": 0,
+   "high": 13000000000000,
+   "fives": 42832
+  },
+  {
+   "low": 13000000000000,
+   "high": 15000000000000,
+   "fives": 27693
+  },
+  {
+   "low": 15000000000000,
+   "high": 16000000000000,
+   "fives": 14429
+  },
+  {
+   "low": 16000000000000,
+   "high": 17000000000000,
+   "fives": 14880
+  },
+  {
+   "low": 17000000000000,
+   "high": 18000000000000,
+   "fives": 14586
+  },
+  {
+   "low": 18000000000000,
+   "high": 19000000000000,
+   "fives": 14496
+  },
+  {
+   "low": 19000000000000,
+   "high": 20000000000000,
+   "fives": 14290
+  },
+  {
+   "low": 20000000000000,
+   "high": 21000000000000,
+   "fives": 13985
+  },
+  {
+   "low": 21000000000000,
+   "high": 22000000000000,
+   "fives": 13768
+  },
+  {
+   "low": 22000000000000,
+   "high": 23000000000000,
+   "fives": 13514
+  },
+  {
+   "low": 23000000000000,
+   "high": 24000000000000,
+   "fives": 13365
+  },
+  {
+   "low": 24000000000000,
+   "high": 25000000000000,
+   "fives": 13213
+  },
+  {
+   "low": 25000000000000,
+   "high": 26000000000000,
+   "fives": 12958
+  }
+ ],
+ "blocks_read": 19400,
+ "band_fives": 224009,
+ "every_block_output_hash_equals_the_replayed_hash": true,
+ "replay_summary_sha256": "716a46d6f1cd19de4feedd9d6e1a7fe52c00d341e6f4d37c3fd2cb987b8330a2",
+ "replay_blocks_identical": 19400,
+ "fives_with_u3_above_6500G_by_ceiling": {
+  "58T": 4670,
+  "70T": 11116,
+  "80T": 18188,
+  "104T": 39033
+ },
+ "quarter_engine_58T": {
+  "homogeneous_fives_above_floor": 4670,
+  "band_fives_same_region": 4670,
+  "identical": true
+ },
+ "band_fives_sha256": "397d00a90ba638dd081dc0bde180f5a724e2a5f62a2a189ecb36492b2050b0e8",
+ "selected": 39033,
+ "selected_sha256": "de07187b61059d6010497d06970bdbdc40141e9544db492fdc2ba6d6905df5ba",
+ "max_u4": 25999703724818,
+ "min_u3": 6500716851650
+}

@@ -1,0 +1,8 @@
+== top layer: 23T < u4 <= 26T
+sampling one in 15: 237 of 3555 shell fives
+inventory fives 95093, shell fives (E<u3, G<u4<=F) 237
+controls: 237 fives, 711 bases in 711 windows; obliged bases found 661, other bases found 0 / skipped 50, fives without obliged base 0, failures 0
+== low shell (19T,23T]
+sampling one in 15: 113 of 1683 shell fives
+inventory fives 95093, shell fives (E<u3, G<u4<=F) 113
+controls: 113 fives, 339 bases in 339 windows; obliged bases found 317, other bases found 0 / skipped 22, fives without obliged base 0, failures 0

@@ -1,0 +1,11 @@
+{
+ "about": "sha256_as_compiled is the hash of the source file as it was compiled; the files LOW-HIGH.builds.txt name it (source_sha256=), and it gives each file here its name. The file published here differs from it in two comment lines that referred to files that are not part of this package. Compiled with the same options, both texts give the same program.",
+ "sources": [
+  {"file": "regular-floor-90838c7f.c", "sha256": "2e28ffb98704013fd3c96d8c650dd32e5a42b7bf1b3e17898a7f0aa1f45b59b0", "sha256_as_compiled": "90838c7f4713c27eba3fd898a35a0fe82b5bca4ba89dd4117152e0676a657dd2", "comment_lines_changed": 2},
+  {"file": "regular-interval-49f32e34.c", "sha256": "7a6b8ef5e3414f7b3db25d83fb13c18a716fe43583523748337fdafc0a02da93", "sha256_as_compiled": "49f32e34dba306fa8dbf3b7d61705cb18454f94294728812915cb97811422320", "comment_lines_changed": 2},
+  {"file": "regular-interval-633b498c.c", "sha256": "f53b3d281bc32b3ccd6161445aaec065c5c32f0196ad1586c61e2cdc6e83c5ea", "sha256_as_compiled": "633b498c80790f551c51f6bd5c27703b47f3680ce5f189832159191bc3eedf29", "comment_lines_changed": 2},
+  {"file": "regular-lazy-6242ffb9.c", "sha256": "795c26219dad00a50c55d0a5afe5420a6aa9a0fc03137e3d7b275997f4510b35", "sha256_as_compiled": "6242ffb91f99d61fa695e30833dae94799baef4e4aed09eb712e36b9bc0f89d5", "comment_lines_changed": 2},
+  {"file": "regular-odd-d8e1ccf6.c", "sha256": "89587facd5e0e587c414fbe5e534e76c7dbdb31790bea7ecb312ddb4780fd1d7", "sha256_as_compiled": "d8e1ccf690af33dd03232da00e34aa7758bf9ba79374bcd6e38baee58a685f6d", "comment_lines_changed": 2},
+  {"file": "regular-packed-91363712.c", "sha256": "4e8385cbd7d0cd7b53a7c5fdb70315ff2ddf501f790c87e879b74bd636a43d70", "sha256_as_compiled": "9136371258a54be471866a35dbbc121b343af5a7826f7af0e768689f015605fb", "comment_lines_changed": 2}
+ ]
+}

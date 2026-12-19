@@ -1,0 +1,44 @@
+{
+  "ordinary_sum_floor": 20000000000000,
+  "second_largest_cap": 20000000000000,
+  "prior_cap": 12000000000000,
+  "prior_sha256": "4c699d41280fb7aa0d484447fba3775aef9b4c68fb93014d5d5147684fb6381f",
+  "lean_source_sha256": "fd11c5a02e2e9d5395a5357f97f30626ce92b889237138cbca8b891de447b82a",
+  "ordinary_manifest_sha256": "aa6662b4f2cdecf16c145adc0c0a096d78b8d53289d0fc0d07842145e8f5ded7",
+  "cohorts": {
+    "2": {
+      "scale": 4,
+      "previous_rows": 381096,
+      "additional": {
+        "rows": 1435397,
+        "sha256": "480b20554075f8f4342a16b1d55eb926809fa063b564203762a951adad01bf56"
+      },
+      "total_rows": 1816493,
+      "independent_closures": 2,
+      "positive_controls_per_closure": 5,
+      "positive_sextuples": []
+    },
+    "3": {
+      "scale": 9,
+      "previous_rows": 228814,
+      "additional": {
+        "rows": 868184,
+        "sha256": "495cdea81cc2a696fbad38c418c8b50e7af911c39a61ded0e0307508fb9c639a"
+      },
+      "total_rows": 1096998,
+      "independent_closures": 2,
+      "positive_controls_per_closure": 5,
+      "positive_sextuples": []
+    }
+  },
+  "allowed_four_smallest_sum_mod_48": [
+    4,
+    5,
+    8,
+    13,
+    20,
+    29,
+    37,
+    40
+  ]
+}

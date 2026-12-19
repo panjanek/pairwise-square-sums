@@ -1,0 +1,31 @@
+{
+ "low": 6500000000000,
+ "high": 11555555555555,
+ "census_fives": 744984,
+ "census_fives_with_largest_member_up_to_high": 28290,
+ "A_scaled_copies": {
+  "corpus_fives": 8153650,
+  "expected": 468373,
+  "found": 468373,
+  "missing": 0,
+  "expected_from_a_multiplier_above_1": 466770
+ },
+ "B_band_censuses": {
+  "band_fives_in_region": 25489,
+  "found_in_census": 25489,
+  "homogeneous_census_fives": 25489,
+  "of_those_band_fives": 25489
+ },
+ "C_quarter_shell": {
+  "quarter_fives_in_region": 17350,
+  "found_in_census": 17350,
+  "census_fives_of_quarter_patterns_up_to_26T": 17350,
+  "of_those_in_quarter_list": 17350
+ },
+ "census_by_pattern": {
+  "H": 25489,
+  "X": 18204,
+  "None": 701291
+ },
+ "problems": []
+}

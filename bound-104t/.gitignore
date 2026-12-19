@@ -1,0 +1,7 @@
+__pycache__/
+/verification.local.json
+# compiled Lean files (lean/check.sh)
+/lean/build/
+# the lists that are attached to the release instead of being committed, and working files
+/release/
+/work/

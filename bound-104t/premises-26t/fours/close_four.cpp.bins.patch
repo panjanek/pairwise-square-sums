@@ -1,0 +1,36 @@
+--- a/close_four.cpp
++++ b/close_four.cpp
+@@ -8,6 +8,7 @@
+ #include <set>
+ #include <string>
+ #include <vector>
++#include "four_bins.h"
+ using I=std::int64_t;
+ static I root(I n) {
+     assert(n>=0); I u=static_cast<I>(std::sqrt(static_cast<double>(n)));
+@@ -16,9 +17,12 @@
+     return u;
+ }
+ int main(int argc,char** argv) {
+-    if(argc!=3) return 2;
++    if(argc!=5) return 2;
+     I floor=std::stoll(argv[1]),cap=std::stoll(argv[2]);
+     if(floor<=2*cap || floor>=4*cap || cap>6000000000000LL) return 2;
++    I width=std::stoll(argv[4]);
++    if(width<=0 || (cap-floor/4)/width>1000) return 2;
++    FourBins bins(argv[3],floor,cap,width);
+     I low=root(floor-2*cap),high=root(2*cap);
+     std::set<std::array<I,4>> fours;
+     I triples=0,reps=0;
+@@ -51,7 +55,9 @@
+                 fours.insert(f);
+             }
+         }
++        for(const auto& f:fours) bins.add(f);
++        fours.clear();
+     }
+-    for(auto f:fours) std::cout<<"four "<<f[0]<<" "<<f[1]<<" "<<f[2]<<" "<<f[3]<<"\n";
+-    std::cout<<"representations "<<reps<<" triples "<<triples<<" fours "<<fours.size()<<"\n";
++    bins.finish();
++    std::cout<<"representations "<<reps<<" triples "<<triples<<" fours "<<bins.count<<"\n";
+ }

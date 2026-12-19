@@ -1,0 +1,48 @@
+{
+ "tool": "close_fives.py",
+ "tool_version": "1.0",
+ "tool_sha256": "c2261b1ac2934260b2efaa898aecce759f4d00c8878c7cfa909465c469cf3b28",
+ "python": "3.14.4",
+ "status": "ok",
+ "statement": "for every input row, the listed extensions are all positive integers y, not a member, with y + x a perfect square for every member x = multiplier * entry; rows not listed have none, at any height of y",
+ "input": "sixteenth-104T.csv",
+ "input_sha256": "a7d250665ddde4ea4b433f3c5019de9d7f19b63c83fee141eaf13a10e2a57409",
+ "input_bytes": 67486236,
+ "input_gzip": false,
+ "data_sha256": "a7d250665ddde4ea4b433f3c5019de9d7f19b63c83fee141eaf13a10e2a57409",
+ "multiplier": 16,
+ "members_per_row": 5,
+ "rows": 1000689,
+ "distinct_rows": 1000689,
+ "largest_member": 103999905894528,
+ "candidates_examined": {
+  "method_a": 602337569,
+  "method_b": 783473281
+ },
+ "method_a": {
+  "pair": "two smallest members",
+  "factoring": "Miller-Rabin and Pollard rho, divisors from the prime factorisation",
+  "factor_pairs_examined": 775613212,
+  "candidates_examined": 602337569,
+  "positive_candidates_tested": 539946392,
+  "rows_with_extension": 0,
+  "extensions": 0
+ },
+ "method_b": {
+  "pair": "two largest members",
+  "factoring": "square link through the third largest member, trial division of the two cofactors",
+  "factor_pairs_examined": 999797565,
+  "candidates_examined": 783473281,
+  "positive_candidates_tested": 646606141,
+  "rows_with_extension": 0,
+  "extensions": 0
+ },
+ "methods_agree": true,
+ "disagreements": [],
+ "rows_with_extension_count": 0,
+ "rows_with_extension": [],
+ "divisor_cross_check": true,
+ "positive_control_cases": 5,
+ "exit_code": 0,
+ "member_hits_excluded_count": 35029
+}

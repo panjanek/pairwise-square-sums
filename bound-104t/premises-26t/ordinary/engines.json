@@ -1,0 +1,41 @@
+{
+ "about": "The engine source of each run of the ordinary census from 12T to 20T, as it was compiled. Both are later versions of s4.c in the folder exhaustive of this repository.",
+ "runs": [
+  {
+   "four_smallest_sum": [
+    12000000000000,
+    12378500000000
+   ],
+   "blocks": 82,
+   "engine": "s4-24a3d52c.c",
+   "engine_sha256": "24a3d52c15fa09294804be2ed152ae3fb9ac4167573dc1f71ed5aa11cdf6ec26"
+  },
+  {
+   "four_smallest_sum": [
+    12378500000000,
+    16129200000000
+   ],
+   "blocks": 751,
+   "engine": "s4-01fb0eb3.c",
+   "engine_sha256": "01fb0eb3a002c8ce35f18c75e678c3a4369bab1093f6743dd49501ce6a725185"
+  },
+  {
+   "four_smallest_sum": [
+    16129200000000,
+    16329200000000
+   ],
+   "blocks": 40,
+   "engine": "s4-01fb0eb3.c",
+   "engine_sha256": "01fb0eb3a002c8ce35f18c75e678c3a4369bab1093f6743dd49501ce6a725185"
+  },
+  {
+   "four_smallest_sum": [
+    16329200000000,
+    20000000000000
+   ],
+   "blocks": 184,
+   "engine": "s4-01fb0eb3.c",
+   "engine_sha256": "01fb0eb3a002c8ce35f18c75e678c3a4369bab1093f6743dd49501ce6a725185"
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+== sources (sha256)
+a0d2792a9d3276fa97e8b7060a2df0b6bc3a2a3f27e7b0abc39df9f246e71543  AllPartitions.lean
+eedf0e360f1add7710a674f31f5576a3b851f3dcbc0b47380b26612913269722  Axioms.lean
+3dae708cb63fc0e44566edd2d4385e17a7d9ce81f7e33a25c56b1bde2927ce85  ClusteredTop.lean
+77a8aeeb26cfdb54c567828f822e5f1b3644424f07717b4fe799d97d9932385c  ExactPartitionCertificates.lean
+28e2f4e88f96a8cc37751fcd0d8054f9f2b8a3a0cb91091b5e55de69ce997ec0  ExactSix.lean
+7a0069c1bb9998be2d49cd4162d109c7e13c1dff0e5b514999d6d04489c4f208  MiddlePartitionCertificates.lean
+a7bc5e1629b85134df9085b10e9fbb62b46a5d6817790fcf4af0c5586b8fac55  MiddlePartitions.lean
+476e56295a758b0be45ab5bc262d9df9e41465a509d117b82141be63f4d3932f  MinorBounds.lean
+57f9f160c3877031064cc0491cb6cd700f45f0c32e13adcfbdd4ef446f7a6091  MinorParity.lean
+b7ccc044ec9b48d19449bbd929c9bfab4262c1df8f56911a9e471ca114cfb299  ParityGaps.lean
+d1dc28cd1ce551766dc8ae4225b884a201050624f1396c4d744b6ae76d2bf943  PartitionAMGM.lean
+08a8a8a3aa67d0d4c1fad847a631f997fec13a9a87b322e20f1fecaaf17f87c5  PrimitiveCensus.lean
+98151911df6936d89459c49a0063b01f3fea8b5790246682e585a3d1ba1ab221  QuotientTail.lean
+fd11c5a02e2e9d5395a5357f97f30626ce92b889237138cbca8b891de447b82a  QuotientTwenty.lean
+08f2aa76e96a09d7f7b6b311eba98a03e5df40fb3b6a9e10980c21d6f4f7d192  RectangleGaps.lean
+ab7b69ba4a5151470805139b61d76bcc6f54cca1a9e07545acbc027b98bf39fb  RegularBand.lean
+10bcb098da918f7686c6c0b81b579f7d8dc679eac41143c7b9101f98ab773b9b  RegularBeyondTwentyFour.lean
+d82f8939bb7abccca0fa5d2de68912759b8339b3f7db616777555df6fe1414e7  RegularFive.lean
+2911df7021d04985df703edd95399993122464b2eca8a5771412ece3f68a28e7  RegularShell.lean
+2dcb82bd6202282778c48883f6062f9a36637ca426aeb5724d84d93e7f10fd2c  RootMinor.lean
+e69fefa00bcf1da094e928e6c40bf460a2c032842ff108fe4d1d0e3065091906  RootPatterns.lean
+0a6d94357086a064c6886341e310b268bb1c4c83a0a708981f40ef43e7d0dd8c  SecondBand.lean
+1906bddb9813b8e26c3260881da9526838ef0c6fadf24ea3a7ee0ad16964d6e7  SharpKernel.lean
+f8274a359b0ae0ceaf5ffc4a723fb5304e2b4a1e8461980112be66122cafa851  ShellLargest.lean
+9a6cba33e0691d61e9b71751cb79b2548a7bdcd26476cdc62d4f2831216f5a3f  SixMinor.lean
+6d185709c160b1128bf0a1d4da1df47bf97e16f8afcc24c1184ccd5284920681  SquareGaps.lean
+1710d85ec5766124b87602ea9b72d1789ac64a8ea34c6c30c052b5608ae572cb  StepParity.lean
+fe3a74dc446956828d93045dd94a180d4d34495557de39600a9c58b128e6456f  ThirdBand.lean
+7a844c2c4c661dfe9bd3c1307b85813dbf1adb5ecebbed9048c6a598f4b92fc9  nanoda.json
+bdff78e2e4377fa2a25b57a082b621d0392bceaa014c8f6010103e8be7373032  check.sh
+== lines with sorry, native_decide, axiom, unsafe or implemented_by: 0
+== compile, in the order of the imports
+compiled PartitionAMGM
+compiled SquareGaps
+compiled RectangleGaps
+compiled MinorBounds
+compiled ParityGaps
+compiled MinorParity
+compiled RootMinor
+compiled SixMinor
+compiled AllPartitions
+compiled ExactPartitionCertificates
+compiled MiddlePartitions
+compiled MiddlePartitionCertificates
+SharpKernel.lean:160:46: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+compiled SharpKernel
+'PairwiseSquares.ExactSix.largest_gt_of_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ExactSix.ten_trillion_sum_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ExactSix.three_cap_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiled ExactSix
+compiled ClusteredTop
+compiled PrimitiveCensus
+compiled SecondBand
+compiled QuotientTwenty
+compiled RegularFive
+compiled RegularBand
+compiled QuotientTail
+compiled RootPatterns
+compiled StepParity
+compiled ThirdBand
+compiled RegularBeyondTwentyFour
+compiled RegularShell
+compiled ShellLargest
+== kernel replay (Nanoda)
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 4831 declarations with no errors
+== axioms and statements
+'PairwiseSquares.ShellLargest.largest_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_of_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_28T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_30T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_31T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_32T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_33T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_34T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_35T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_40T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_45T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_50T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_55T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_58T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_58_5T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_60T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_70T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_80T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.largest_gt_104T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.sixteenth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.ninth_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.sixteenth_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.ninth_fourth_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.quarter_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.base_mod_three' depends on axioms: [propext, Quot.sound]
+'PairwiseSquares.ShellLargest.base_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.exception_sums' depends on axioms: [propext, Quot.sound]
+'PairwiseSquares.ShellLargest.quarter_parity' depends on axioms: [propext, Quot.sound]
+'PairwiseSquares.ShellLargest.quarter_height' depends on axioms: [propext, Quot.sound]
+'PairwiseSquares.ShellLargest.regular_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.two_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.exception_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.inhomogeneous_three' does not depend on any axioms
+'PairwiseSquares.ShellLargest.inhomogeneous_five' does not depend on any axioms
+'PairwiseSquares.ShellLargest.quarter_pair' depends on axioms: [propext, Quot.sound]
+'PairwiseSquares.ShellLargest.quarter_six' depends on axioms: [propext, Quot.sound]
+'PairwiseSquares.ShellLargest.quarter_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.scaled_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.quotients_26t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.quarter_slabs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseSquares.ShellLargest.quarter_of_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PairwiseSquares.ShellLargest.largest_gt : ∀ {F : ℤ},
+  F ≤ 104000000000000 →
+    (∀ (w : Fin 6 → ℤ), PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+      PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+        PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+            PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+              PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+                PairwiseSquares.RegularFive.Clear 25000000000000 →
+                  PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                    PairwiseSquares.RegularFive.ShellClear 26000000000000 F →
+                      PairwiseSquares.ShellLargest.QuarterShellClear 26000000000000 F →
+                        PairwiseSquares.ShellLargest.QuarterExceptionClear 26000000000000 F →
+                          PairwiseSquares.ShellLargest.ScaledClear 26000000000000 F 4 →
+                            PairwiseSquares.ShellLargest.ScaledClear 26000000000000 F 3 →
+                              ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → F < v 5
+@PairwiseSquares.ShellLargest.largest_gt_of_two : ∀ {F : ℤ},
+  F ≤ 104000000000000 →
+    (∀ (w : Fin 6 → ℤ), PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+      PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+        PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+            PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+              PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+                PairwiseSquares.RegularFive.Clear 25000000000000 →
+                  PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                    PairwiseSquares.RegularFive.ShellClear 26000000000000 F →
+                      PairwiseSquares.ShellLargest.QuarterTwoClear 26000000000000 F →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 F 4 →
+                          PairwiseSquares.ShellLargest.ScaledClear 26000000000000 F 3 →
+                            ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → F < v 5
+@PairwiseSquares.ShellLargest.largest_gt_of_census : ∀ {F : ℤ},
+  F ≤ 104000000000000 →
+    (∀ (w : Fin 6 → ℤ), PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+      PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+        PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+            PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+              PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+                PairwiseSquares.RegularFive.Clear 25000000000000 →
+                  PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                    PairwiseSquares.RegularFive.ShellClear 26000000000000 F →
+                      PairwiseSquares.QuotientTwenty.Clear F 2 →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 F 3 →
+                          ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → F < v 5
+PairwiseSquares.ShellLargest.largest_gt_30T : (∀ (w : Fin 6 → ℤ),
+    PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+  PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+    PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+      PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+        PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+            PairwiseSquares.RegularFive.Clear 25000000000000 →
+              PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                PairwiseSquares.RegularFive.ShellClear 26000000000000 30000000000000 →
+                  PairwiseSquares.ShellLargest.QuarterShellClear 26000000000000 30000000000000 →
+                    PairwiseSquares.ShellLargest.QuarterExceptionClear 26000000000000 30000000000000 →
+                      PairwiseSquares.ShellLargest.ScaledClear 26000000000000 30000000000000 4 →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 30000000000000 3 →
+                          ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → 30000000000000 < v 5
+PairwiseSquares.ShellLargest.largest_gt_35T : (∀ (w : Fin 6 → ℤ),
+    PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+  PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+    PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+      PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+        PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+            PairwiseSquares.RegularFive.Clear 25000000000000 →
+              PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                PairwiseSquares.RegularFive.ShellClear 26000000000000 35000000000000 →
+                  PairwiseSquares.ShellLargest.QuarterShellClear 26000000000000 35000000000000 →
+                    PairwiseSquares.ShellLargest.QuarterExceptionClear 26000000000000 35000000000000 →
+                      PairwiseSquares.ShellLargest.ScaledClear 26000000000000 35000000000000 4 →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 35000000000000 3 →
+                          ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → 35000000000000 < v 5
+PairwiseSquares.ShellLargest.largest_gt_40T : (∀ (w : Fin 6 → ℤ),
+    PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+  PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+    PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+      PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+        PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+            PairwiseSquares.RegularFive.Clear 25000000000000 →
+              PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                PairwiseSquares.RegularFive.ShellClear 26000000000000 40000000000000 →
+                  PairwiseSquares.ShellLargest.QuarterShellClear 26000000000000 40000000000000 →
+                    PairwiseSquares.ShellLargest.QuarterExceptionClear 26000000000000 40000000000000 →
+                      PairwiseSquares.ShellLargest.ScaledClear 26000000000000 40000000000000 4 →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 40000000000000 3 →
+                          ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → 40000000000000 < v 5
+PairwiseSquares.ShellLargest.largest_gt_58T : (∀ (w : Fin 6 → ℤ),
+    PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+  PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+    PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+      PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+        PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+            PairwiseSquares.RegularFive.Clear 25000000000000 →
+              PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                PairwiseSquares.RegularFive.ShellClear 26000000000000 58000000000000 →
+                  PairwiseSquares.ShellLargest.QuarterShellClear 26000000000000 58000000000000 →
+                    PairwiseSquares.ShellLargest.QuarterExceptionClear 26000000000000 58000000000000 →
+                      PairwiseSquares.ShellLargest.ScaledClear 26000000000000 58000000000000 4 →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 58000000000000 3 →
+                          ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → 58000000000000 < v 5
+PairwiseSquares.ShellLargest.largest_gt_58_5T : (∀ (w : Fin 6 → ℤ),
+    PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+  PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+    PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+      PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+        PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+            PairwiseSquares.RegularFive.Clear 25000000000000 →
+              PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                PairwiseSquares.RegularFive.ShellClear 26000000000000 58500000000000 →
+                  PairwiseSquares.ShellLargest.QuarterShellClear 26000000000000 58500000000000 →
+                    PairwiseSquares.ShellLargest.QuarterExceptionClear 26000000000000 58500000000000 →
+                      PairwiseSquares.ShellLargest.ScaledClear 26000000000000 58500000000000 4 →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 58500000000000 3 →
+                          ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → 58500000000000 < v 5
+@PairwiseSquares.ShellLargest.sixteenth_sum : ∀ {F : ℤ},
+  F ≤ 80000000000000 → ∀ (u : Fin 5 → ℤ), StrictMono u → 4 * 4 * u 4 ≤ F → u 0 + u 1 + u 2 + u 3 < 20000000000000
+@PairwiseSquares.ShellLargest.ninth_fourth : ∀ {F : ℤ},
+  F ≤ 58500000000000 → ∀ (u : Fin 5 → ℤ), StrictMono u → 3 * 3 * u 4 ≤ F → u 3 < 6500000000000 ∧ u 4 ≤ 6500000000000
+PairwiseSquares.ShellLargest.largest_gt_104T : (∀ (w : Fin 6 → ℤ),
+    PairwiseSquares.PositiveSix w → 20000000000000 ≤ w 0 + w 1 + w 2 + w 3) →
+  PairwiseSquares.QuotientTwenty.Clear 25000000000000 2 →
+    PairwiseSquares.QuotientTwenty.Clear 25000000000000 3 →
+      PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 true →
+        PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 2 6500000000000 false →
+          PairwiseSquares.QuotientTwenty.SlabClear 25000000000000 3 6500000000000 true →
+            PairwiseSquares.RegularFive.Clear 25000000000000 →
+              PairwiseSquares.RegularFive.BandClear 25000000000000 26000000000000 →
+                PairwiseSquares.RegularFive.ShellClear 26000000000000 104000000000000 →
+                  PairwiseSquares.ShellLargest.QuarterShellClear 26000000000000 104000000000000 →
+                    PairwiseSquares.ShellLargest.QuarterExceptionClear 26000000000000 104000000000000 →
+                      PairwiseSquares.ShellLargest.ScaledClear 26000000000000 104000000000000 4 →
+                        PairwiseSquares.ShellLargest.ScaledClear 26000000000000 104000000000000 3 →
+                          ∀ (v : Fin 6 → ℤ), PairwiseSquares.PositiveSix v → 104000000000000 < v 5
+@PairwiseSquares.ShellLargest.sixteenth_fourth : ∀ {F : ℤ},
+  F ≤ 104000000000000 → ∀ (u : Fin 5 → ℤ), StrictMono u → 4 * 4 * u 4 ≤ F → u 3 < 6500000000000 ∧ u 4 ≤ 6500000000000
+@PairwiseSquares.ShellLargest.ninth_fourth_wide : ∀ {F : ℤ},
+  F ≤ 104000000000000 → ∀ (u : Fin 5 → ℤ), StrictMono u → 3 * 3 * u 4 ≤ F → u 3 < 11555555555555 ∧ u 4 ≤ 11555555555555
+@PairwiseSquares.ShellLargest.quarter_fourth : ∀ {F : ℤ},
+  F ≤ 104000000000000 → ∀ (u : Fin 5 → ℤ), StrictMono u → 4 * u 4 ≤ F → u 3 < 26000000000000 ∧ u 4 ≤ 26000000000000
+PairwiseSquares.ShellLargest.base_mod_three : ∀ (u : Fin 5 → ℤ),
+  (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+    (∀ (i : Fin 5), u i % 3 ≠ 0) →
+      (∀ (i j : Fin 5), i ≠ j → u i % 3 = 1 → u j % 3 = 2) ∧
+        ∃ i j,
+          i < j ∧ j < 3 ∧ u i % 3 = 2 ∧ u j % 3 = 2 ∧ (u i + u j) % 3 = 1 ∧ ∀ (r : ℤ), r * r = u i + u j → r % 3 ≠ 0
+@PairwiseSquares.ShellLargest.base_sum : ∀ {E G F : ℤ} (u : Fin 5 → ℤ),
+  (∀ (i : Fin 5), 0 < u i) →
+    StrictMono u →
+      E < u 3 →
+        G < u 4 →
+          u 4 ≤ F → ∀ {i j : Fin 5}, i < j → j < 3 → E + G < u i + u j + u 3 + u 4 ∧ u i + u j + u 3 + u 4 < 4 * F
+PairwiseSquares.ShellLargest.exception_sums : ∀ (u : Fin 5 → ℤ) {R : ℤ},
+  R = 2 ∨ R = 18 →
+    ∀ {e : Fin 5},
+      u e % 16 = 14 →
+        (∀ (i : Fin 5), i ≠ e → u i % 32 = R) →
+          (∀ (i j : Fin 5), i ≠ e → j ≠ e → (u i + u j) % 32 = 4) ∧
+            (∀ (i : Fin 5), i ≠ e → (u i + u e) % 16 = 0) ∧
+              ∀ (i j k : Fin 5), i ≠ e → j ≠ e → k ≠ e → (u i + u j + u k + u e) % 16 = 4
+PairwiseSquares.ShellLargest.two_classes : ∀ (u : Fin 5 → ℤ),
+  (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+    (∀ (i : Fin 5), u i % 4 = 2) →
+      ∃ R, (R = 2 ∨ R = 18) ∧ ((∀ (i : Fin 5), u i % 32 = R) ∨ ∃ e, u e % 16 = 14 ∧ ∀ (i : Fin 5), i ≠ e → u i % 32 = R)
+def PairwiseSquares.ShellLargest.ScaledClear : ℤ → ℤ → ℤ → Prop :=
+fun lo F q =>
+  ∀ (u : Fin 5 → ℤ) (y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          lo < q * q * u 3 →
+            q * q * u 4 ≤ F →
+              0 < y → (∀ (i : Fin 5), y ≠ q * q * u i ∧ PairwiseSquares.IsSquare (y + q * q * u i)) → False
+def PairwiseSquares.ShellLargest.QuarterShellClear : ℤ → ℤ → Prop :=
+fun lo F =>
+  ∀ (u : Fin 5 → ℤ) (R y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          R = 2 ∨ R = 18 →
+            (∀ (i : Fin 5), u i % 32 = R ∧ u i % 3 ≠ 0) →
+              lo < 4 * u 3 →
+                4 * u 4 ≤ F → 0 < y → (∀ (i : Fin 5), y ≠ 4 * u i ∧ PairwiseSquares.IsSquare (y + 4 * u i)) → False
+def PairwiseSquares.ShellLargest.QuarterExceptionClear : ℤ → ℤ → Prop :=
+fun lo F =>
+  ∀ (u : Fin 5 → ℤ) (R y : ℤ) (e : Fin 5),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          R = 2 ∨ R = 18 →
+            u e % 16 = 14 →
+              (∀ (i : Fin 5), i ≠ e → u i % 32 = R) →
+                (∀ (i : Fin 5), u i % 3 ≠ 0) →
+                  lo < 4 * u 3 →
+                    4 * u 4 ≤ F → 0 < y → (∀ (i : Fin 5), y ≠ 4 * u i ∧ PairwiseSquares.IsSquare (y + 4 * u i)) → False
+def PairwiseSquares.ShellLargest.QuarterTwoClear : ℤ → ℤ → Prop :=
+fun lo F =>
+  ∀ (u : Fin 5 → ℤ) (y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          (∀ (i : Fin 5), u i % 4 = 2 ∧ u i % 3 ≠ 0) →
+            lo < 4 * u 3 →
+              4 * u 4 ≤ F → 0 < y → (∀ (i : Fin 5), y ≠ 4 * u i ∧ PairwiseSquares.IsSquare (y + 4 * u i)) → False
+def PairwiseSquares.RegularFive.ShellClear : ℤ → ℤ → Prop :=
+fun low high =>
+  ∀ (u : Fin 5 → ℤ) (R y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          R = 2 ∨ R = 18 →
+            (∀ (i : Fin 5), u i % 32 = R ∧ u i % 3 ≠ 0) →
+              low < u 3 →
+                u 4 ≤ high →
+                  20000000000000 ≤ u 0 + u 1 + u 2 + u 3 →
+                    0 < y → (∀ (i : Fin 5), y ≠ u i ∧ PairwiseSquares.IsSquare (y + u i)) → False
+def PairwiseSquares.RegularFive.Clear : ℤ → Prop :=
+fun cap =>
+  ∀ (u : Fin 5 → ℤ) (R y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          R = 2 ∨ R = 18 →
+            (∀ (i : Fin 5), u i % 32 = R ∧ u i % 3 ≠ 0) →
+              u 3 ≤ cap →
+                20000000000000 ≤ u 0 + u 1 + u 2 + u 3 →
+                  0 < y → (∀ (i : Fin 5), y ≠ u i ∧ PairwiseSquares.IsSquare (y + u i)) → False
+def PairwiseSquares.RegularFive.BandClear : ℤ → ℤ → Prop :=
+fun low cap =>
+  ∀ (u : Fin 5 → ℤ) (R y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          R = 2 ∨ R = 18 →
+            (∀ (i : Fin 5), u i % 32 = R ∧ u i % 3 ≠ 0) →
+              low < u 3 →
+                u 3 ≤ cap →
+                  20000000000000 ≤ u 0 + u 1 + u 2 + u 3 →
+                    0 < y → (∀ (i : Fin 5), y ≠ u i ∧ PairwiseSquares.IsSquare (y + u i)) → False
+def PairwiseSquares.QuotientTwenty.Clear : ℤ → ℤ → Prop :=
+fun cap q =>
+  ∀ (u : Fin 5 → ℤ) (y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          q * q * u 3 ≤ cap →
+            20000000000000 ≤ q * q * (u 0 + u 1 + u 2 + u 3) →
+              0 < y → (∀ (i : Fin 5), y ≠ q * q * u i ∧ PairwiseSquares.IsSquare (y + q * q * u i)) → False
+def PairwiseSquares.QuotientTwenty.SlabClear : ℤ → ℤ → ℤ → Bool → Prop :=
+fun lo q D ordinary =>
+  ∀ (u : Fin 5 → ℤ) (y : ℤ),
+    (∀ (i : Fin 5), 0 < u i) →
+      StrictMono u →
+        (∀ (i j : Fin 5), i < j → PairwiseSquares.IsSquare (u i + u j)) →
+          lo < q * q * u 3 →
+            q * q * u 3 ≤ 4 * D →
+              20000000000000 ≤ q * q * (u 0 + u 1 + u 2 + u 3) →
+                (if ordinary = true then u 0 + u 1 + u 2 + u 3 < 20000000000000
+                  else q = 2 ∧ u 3 ≤ D ∧ 20000000000000 ≤ u 0 + u 1 + u 2 + u 3) →
+                  0 < y → (∀ (i : Fin 5), y ≠ q * q * u i ∧ PairwiseSquares.IsSquare (y + q * q * u i)) → False
+def PairwiseSquares.PositiveSix : (Fin 6 → ℤ) → Prop :=
+fun v =>
+  (∀ (i : Fin 6), 0 < v i) ∧
+    (∀ (i j : Fin 6), i < j → v i < v j) ∧ ∀ (i j : Fin 6), i < j → PairwiseSquares.IsSquare (v i + v j)
+def PairwiseSquares.IsSquare : ℤ → Prop :=
+fun n => ∃ r, 0 ≤ r ∧ r * r = n
+== CHECK OK

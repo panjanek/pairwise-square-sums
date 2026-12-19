@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "frontier": 20000000000000,
+  "new_interval_lo": 16329200000000,
+  "new_interval_hi": 20000000000000,
+  "baseline_primitive_near_misses": 1079,
+  "cumulative_primitive_near_misses": 1133,
+  "cumulative_square_total_near_misses": 720,
+  "cumulative_unique_five_sets": 9368396,
+  "completed_blocks": 184,
+  "attempted_blocks": 184,
+  "raw_counts_including_frontier_preflight": {
+    "five": 1111766,
+    "multi": 1932,
+    "six": 0
+  },
+  "unique_five_sets": 1111766,
+  "duplicate_five_lines": 0,
+  "positive_sextuples": [],
+  "primitive_near_misses_in_interval": 542,
+  "new_primitive_near_misses_vs_S_lt_1e12": 180,
+  "new_primitive_near_misses": 54,
+  "new_square_total_near_misses": 33,
+  "new_near_miss_euler_histogram": {
+    "2": 11,
+    "0": 21,
+    "1": 22
+  },
+  "capacity_high_water": {
+    "representations": 320,
+    "divisors": 6480,
+    "extensions": 3
+  },
+  "historical_data_sha256": "1dca944413520b5cf1596c4c5820b454e1037c13177ff479d39435e5ee4d5301"
+}

@@ -1,0 +1,394 @@
+{
+ "bands": [
+  {
+   "low": 0,
+   "high": 13000000000000,
+   "blocks": 800,
+   "sum_end_exclusive": 51999999999995,
+   "variants": {
+    "regular-packed": 54,
+    "regular-odd": 746
+   },
+   "binary_sha256": {
+    "regular-odd": [
+     "81a360031bdbdf11891ad30b44d2d6498e6064a2427f5653885c2501289f2627"
+    ]
+   },
+   "totals": {
+    "S_done": 31999999999995,
+    "pairs": 285890350074,
+    "S_ge3": 27077011016,
+    "triples": 1184697231333,
+    "4-sets": 135123081558,
+    "5-sets": 42832,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 4894553971715,
+    "ext_sqrt": 138357000
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "2027d41e5b2e2af24acee4ab97c4bdd0d92a1a719b560b5dfa5b23b617dca2ac"
+  },
+  {
+   "low": 13000000000000,
+   "high": 15000000000000,
+   "blocks": 1000,
+   "sum_end_exclusive": 59999999999995,
+   "variants": {
+    "regular-odd": 1000
+   },
+   "binary_sha256": {
+    "regular-odd": [
+     "fbc2b9c8196c474f4686d49c1de8ab13dec5551a4413d488ddde82dab3e1f3a4"
+    ]
+   },
+   "totals": {
+    "S_done": 39999999999995,
+    "pairs": 397000886146,
+    "S_ge3": 38888421270,
+    "triples": 1856870790535,
+    "4-sets": 89614562329,
+    "5-sets": 27693,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 2420273110224,
+    "ext_sqrt": 73811343
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "655086f53d16afa312d90554bc27b6f70bcba3268628c91600d99896e61235f5"
+  },
+  {
+   "low": 15000000000000,
+   "high": 16000000000000,
+   "blocks": 1100,
+   "sum_end_exclusive": 63999999999995,
+   "variants": {
+    "regular-lazy": 1100
+   },
+   "binary_sha256": {
+    "regular-lazy": [
+     "e4915b3941ef53122cf43aac9cabc574d6c14eb9f3b26c62de9894faa11b4f63"
+    ]
+   },
+   "totals": {
+    "S_done": 43999999999995,
+    "pairs": 421897153335,
+    "S_ge3": 42458548270,
+    "triples": 1654531583378,
+    "4-sets": 49361107344,
+    "5-sets": 14429,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1338950268319,
+    "ext_sqrt": 40615903
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "99c750232b2ea3e78fdeff7394e2a172a021f7e8168277758c0b2430853c8cc5"
+  },
+  {
+   "low": 16000000000000,
+   "high": 17000000000000,
+   "blocks": 1200,
+   "sum_end_exclusive": 67999999999995,
+   "variants": {
+    "regular-floor": 1200
+   },
+   "binary_sha256": {
+    "regular-floor": [
+     "131299bfca5db00c12cc84bce9ef0506bcaa7036c24dffa6ba4f3bb210b10bda"
+    ]
+   },
+   "totals": {
+    "S_done": 47999999999995,
+    "pairs": 464640186363,
+    "S_ge3": 46933046554,
+    "triples": 1799934702658,
+    "4-sets": 51687434975,
+    "5-sets": 14880,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1404204400386,
+    "ext_sqrt": 42321805
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "b0d2bf25bd5dc6b2edea713eb29304591479e5c1067fdf6f25e45cdc62658644"
+  },
+  {
+   "low": 17000000000000,
+   "high": 18000000000000,
+   "blocks": 1300,
+   "sum_end_exclusive": 71999999999995,
+   "variants": {
+    "regular-interval": 1300
+   },
+   "binary_sha256": {
+    "regular-interval": [
+     "e47416a469ebd6db9cb5354594b63a6421a1fef20f89290805fe1d0abda86c49"
+    ]
+   },
+   "totals": {
+    "S_done": 51999999999995,
+    "pairs": 563667923505,
+    "S_ge3": 56624668597,
+    "triples": 2880944370087,
+    "4-sets": 53479736881,
+    "5-sets": 14586,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1455788673479,
+    "ext_sqrt": 43535627
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "09bfb7d57adaab8195406fc04f582779725e89f085d2f2fd2884e3099aedd548"
+  },
+  {
+   "low": 18000000000000,
+   "high": 19000000000000,
+   "blocks": 1400,
+   "sum_end_exclusive": 75999999999995,
+   "variants": {
+    "regular-odd": 1400
+   },
+   "binary_sha256": {
+    "regular-odd": [
+     "4b31a841b446d002f1f7edc14540debc4c5681002ca0845e9e6ca490774c2764"
+    ]
+   },
+   "totals": {
+    "S_done": 55999999999995,
+    "pairs": 619224347914,
+    "S_ge3": 62541298684,
+    "triples": 3226055326612,
+    "4-sets": 54767849341,
+    "5-sets": 14496,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1494825899541,
+    "ext_sqrt": 44288093
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "ecc674a080ea5eee489d1f4a2ab2349eed464084bc5fad7ae4780fe43c06b8a3"
+  },
+  {
+   "low": 19000000000000,
+   "high": 20000000000000,
+   "blocks": 1500,
+   "sum_end_exclusive": 79999999999995,
+   "variants": {
+    "regular-interval": 1500
+   },
+   "binary_sha256": {
+    "regular-interval": [
+     "7a2fea4c2715e4ac0f554e5cff6306167229df73906e74f5a06b87c78a4bcdfb"
+    ]
+   },
+   "totals": {
+    "S_done": 59999999999995,
+    "pairs": 674779476154,
+    "S_ge3": 68459780609,
+    "triples": 3572874275266,
+    "4-sets": 55611728804,
+    "5-sets": 14290,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1522080576635,
+    "ext_sqrt": 44570301
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "8057fe351f72b7456f046112d72c72e044a637f4b29d9a8ec29a266b5f88e4d8"
+  },
+  {
+   "low": 20000000000000,
+   "high": 21000000000000,
+   "blocks": 1600,
+   "sum_end_exclusive": 83999999999995,
+   "variants": {
+    "regular-interval": 1600
+   },
+   "binary_sha256": {
+    "regular-interval": [
+     "c39c6cca16ebc93ef8a93a8efa20bc7bf2326a90379afed0d52c5200bc23f4d4"
+    ]
+   },
+   "totals": {
+    "S_done": 63999999999995,
+    "pairs": 730334198757,
+    "S_ge3": 74380025249,
+    "triples": 3921325440153,
+    "4-sets": 56012034936,
+    "5-sets": 13985,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1537927900207,
+    "ext_sqrt": 44302756
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "58ab6c00c9efd243c8a68af1b2c0bdaf2f101ed0b02df790ebe2d0703698a41a"
+  },
+  {
+   "low": 21000000000000,
+   "high": 22000000000000,
+   "blocks": 1700,
+   "sum_end_exclusive": 87999999999995,
+   "variants": {
+    "regular-odd": 1700
+   },
+   "binary_sha256": {
+    "regular-odd": [
+     "c4398643077a8030e66acf9b0aadd9365579a83411dd4918b7fea42be24581a7"
+    ]
+   },
+   "totals": {
+    "S_done": 67999999999995,
+    "pairs": 785889431727,
+    "S_ge3": 80302141016,
+    "triples": 4271340446569,
+    "4-sets": 56287100095,
+    "5-sets": 13768,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1550639907768,
+    "ext_sqrt": 43899087
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "0e93f8f7f0608bde4db1a64cd936e73c7f005bc43ac963b171ce4eb7625cf7f3"
+  },
+  {
+   "low": 22000000000000,
+   "high": 23000000000000,
+   "blocks": 1800,
+   "sum_end_exclusive": 91999999999995,
+   "variants": {
+    "regular-interval": 1800
+   },
+   "binary_sha256": {
+    "regular-interval": [
+     "02545e16bd9b1709a28f4d4fe1f4c72876176e19585696991ab3714ccb4d6d6d"
+    ]
+   },
+   "totals": {
+    "S_done": 71999999999995,
+    "pairs": 841445019243,
+    "S_ge3": 86225914214,
+    "triples": 4622854139546,
+    "4-sets": 56550400046,
+    "5-sets": 13514,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1562842914336,
+    "ext_sqrt": 43516898
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "2ea029cfd3c329d2fd1d7d2b86e4caa4a2dc66fb048aff13e133d001e5b4f99a"
+  },
+  {
+   "low": 23000000000000,
+   "high": 24000000000000,
+   "blocks": 1900,
+   "sum_end_exclusive": 95999999999995,
+   "variants": {
+    "regular-odd": 1900
+   },
+   "binary_sha256": {
+    "regular-odd": [
+     "9f89cf22448bb670978412f96b1545b1e71114c00820a00d8d891ed47305103d"
+    ]
+   },
+   "totals": {
+    "S_done": 75999999999995,
+    "pairs": 897001822906,
+    "S_ge3": 92151432853,
+    "triples": 4975808155324,
+    "4-sets": 56802861784,
+    "5-sets": 13365,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1574595666200,
+    "ext_sqrt": 43152551
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "33ce631bc1ae99b7efed45645d5926e5a8cefdb35a876c6d4127c88b7beb2111"
+  },
+  {
+   "low": 24000000000000,
+   "high": 25000000000000,
+   "blocks": 2000,
+   "sum_end_exclusive": 99999999999995,
+   "variants": {
+    "regular-interval": 2000
+   },
+   "binary_sha256": {
+    "regular-interval": [
+     "e1c2bf3cf489179dce35e5afbba113e1242f229fa4afdd40d114d4904647524a"
+    ]
+   },
+   "totals": {
+    "S_done": 79999999999995,
+    "pairs": 952556779137,
+    "S_ge3": 98078385231,
+    "triples": 5330127354594,
+    "4-sets": 57045575010,
+    "5-sets": 13213,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1585917320231,
+    "ext_sqrt": 42825403
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "3b990d246e250c70e90dceef095872850663a8716cbc65fab61eae487a5e426d"
+  },
+  {
+   "low": 25000000000000,
+   "high": 26000000000000,
+   "blocks": 2100,
+   "sum_end_exclusive": 103999999999995,
+   "variants": {
+    "regular-interval": 2100
+   },
+   "binary_sha256": {
+    "regular-interval": [
+     "1bbece4efc8a0a5cf583b1d88d58ae1cd1f8c311d22427531f4f09e9c3ea1b3c"
+    ]
+   },
+   "totals": {
+    "S_done": 83999999999995,
+    "pairs": 1008113249706,
+    "S_ge3": 104006879772,
+    "triples": 5685781660950,
+    "4-sets": 57279122860,
+    "5-sets": 12958,
+    "6-sets": 0,
+    "multi-ext-4sets": 0,
+    "ext_cand": 1596855491771,
+    "ext_sqrt": 42501709
+   },
+   "blocks_with_a_resume": 0,
+   "block_list_sha256": "46656b76dfb3536152a9f0eef24627e4308333096675bb9dcfa63fc55a6e8c32"
+  }
+ ],
+ "keys": [
+  "S_done",
+  "pairs",
+  "S_ge3",
+  "triples",
+  "4-sets",
+  "5-sets",
+  "6-sets",
+  "multi-ext-4sets",
+  "ext_cand",
+  "ext_sqrt"
+ ],
+ "blocks": 19400,
+ "totals": {
+  "S_done": 775999999999935,
+  "pairs": 8642440824967,
+  "S_ge3": 878127553335,
+  "triples": 44983145477005,
+  "4-sets": 829622595963,
+  "5-sets": 224009,
+  "6-sets": 0,
+  "multi-ext-4sets": 0,
+  "ext_cand": 23939456100812,
+  "ext_sqrt": 687698476
+ }
+}

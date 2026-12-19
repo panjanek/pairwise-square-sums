@@ -1,0 +1,23 @@
+# The second execution of every block, per layer: blocks of the layer, blocks executed a second time,
+# blocks equal to the first execution in every counter and in the set of fives, blocks that differ.
+A26-30 blocks=340 compared=340 same=340 different=0
+M30-31 blocks=340 compared=340 same=340 different=0
+M31-33 blocks=375 compared=375 same=375 different=0
+M33-34 blocks=385 compared=385 same=385 different=0
+M34-45 blocks=600 compared=600 same=600 different=0
+M45-58 blocks=805 compared=805 same=805 different=0
+M58-104 blocks=1660 compared=1660 same=1659 different=1
+QH-A blocks=50 compared=50 same=50 different=0
+QH30-31 blocks=55 compared=55 same=55 different=0
+QH31-33 blocks=65 compared=65 same=65 different=0
+QH33-34 blocks=70 compared=70 same=70 different=0
+QH34-45 blocks=125 compared=125 same=125 different=0
+QH45-58 blocks=190 compared=190 same=190 different=0
+QX-A blocks=50 compared=50 same=50 different=0
+QX30-31 blocks=55 compared=55 same=55 different=0
+QX31-33 blocks=65 compared=65 same=65 different=0
+QX33-34 blocks=70 compared=70 same=70 different=0
+QX34-45 blocks=125 compared=125 same=125 different=0
+QX45-58 blocks=190 compared=190 same=190 different=0
+QX58-104 blocks=420 compared=420 same=420 different=0
+N58-104 blocks=656 compared=656 same=656 different=0

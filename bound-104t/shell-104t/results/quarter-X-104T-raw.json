@@ -1,0 +1,115 @@
+{
+ "E": 6500000000000,
+ "F": 26000000000000,
+ "mode": "exception",
+ "mod3_rule": false,
+ "layers": [
+  {
+   "dir": "QX-A",
+   "G": 6500000000000,
+   "F": 7500000000000,
+   "S": [
+    20000000000000,
+    30000000000000
+   ],
+   "flags": "-DS4_SHELL_EXC -DS4_SHELL_MOD3=0",
+   "binary_sha256": "c173522442da7f4204b9b90cfe0a02051cf8219f48b83d882c7b4947be3c0a41",
+   "source_sha256": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223"
+  },
+  {
+   "dir": "QX30-31",
+   "G": 7500000000000,
+   "F": 7750000000000,
+   "S": [
+    20000000000000,
+    31000000000000
+   ],
+   "flags": "-DS4_SHELL_EXC -DS4_SHELL_MOD3=0",
+   "binary_sha256": "cece2936d63c1be9d45ee5279cc7523f7161a6b99c11f51c0ce4061984349df3",
+   "source_sha256": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223"
+  },
+  {
+   "dir": "QX31-33",
+   "G": 7750000000000,
+   "F": 8250000000000,
+   "S": [
+    20000000000000,
+    33000000000000
+   ],
+   "flags": "-DS4_SHELL_EXC -DS4_SHELL_MOD3=0",
+   "binary_sha256": "6615de7d758ea06b56367750441adeba4093808fa8045af38b0c9c7360629173",
+   "source_sha256": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223"
+  },
+  {
+   "dir": "QX33-34",
+   "G": 8250000000000,
+   "F": 8500000000000,
+   "S": [
+    20000000000000,
+    34000000000000
+   ],
+   "flags": "-DS4_SHELL_EXC -DS4_SHELL_MOD3=0",
+   "binary_sha256": "4f4f1b18638254c4098075e90ffafdbc92c951c3b7d94ddcbf12682e3ce8ade8",
+   "source_sha256": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223"
+  },
+  {
+   "dir": "QX34-45",
+   "G": 8500000000000,
+   "F": 11250000000000,
+   "S": [
+    20000000000000,
+    45000000000000
+   ],
+   "flags": "-DS4_SHELL_EXC -DS4_SHELL_MOD3=0",
+   "binary_sha256": "cf3544bf1a96ab2c25ab73d9b6340e40e4ffa902a54a23f434343a339f618ec4",
+   "source_sha256": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223"
+  },
+  {
+   "dir": "QX45-58",
+   "G": 11250000000000,
+   "F": 14500000000000,
+   "S": [
+    20000000000000,
+    58000000000000
+   ],
+   "flags": "-DS4_SHELL_EXC -DS4_SHELL_MOD3=0",
+   "binary_sha256": "149e54a545862c49a7232db85f0f245fc2946e32bb1d0d22856a39660e6c31a4",
+   "source_sha256": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223"
+  },
+  {
+   "dir": "QX58-104",
+   "G": 14500000000000,
+   "F": 26000000000000,
+   "S": [
+    20000000000000,
+    104000000000000
+   ],
+   "flags": "-DS4_SHELL_EXC -DS4_SHELL_MOD3=0",
+   "binary_sha256": "45627ce6737d33c1d1a61d1f5f81a4aebca36f91fe783e1d50a49cb8d7a3afc7",
+   "source_sha256": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223"
+  }
+ ],
+ "five_lines": 155935,
+ "distinct_fives": 56237,
+ "multi_extension_lines": 0,
+ "six_sets": [],
+ "missing_base_reports": 0,
+ "bad_fives": 0,
+ "outside_shell": 0,
+ "min_base_sum_required": 20000000000000,
+ "engine_totals": {
+  "S_done": 195000000000000,
+  "pairs": 3346617744718,
+  "S_ge3": 317650516515,
+  "triples": 15172002046281,
+  "4-sets": 685598510146,
+  "5-sets": 155935,
+  "6-sets": 0,
+  "multi-ext-4sets": 0,
+  "ext_cand": 24996086562224,
+  "ext_sqrt": 695768648
+ },
+ "fives_csv_sha256": "546c15e6760062e979fbd18435fb533989f26dfd3bfcc9ace00163a5f2e931d2",
+ "problems": [],
+ "problem_count": 0
+}

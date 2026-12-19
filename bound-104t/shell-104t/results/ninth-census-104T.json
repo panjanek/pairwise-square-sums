@@ -1,0 +1,35 @@
+{
+ "low": 6500000000000,
+ "high": 11555555555555,
+ "S": [
+  20000000000000,
+  46222222222215
+ ],
+ "block": 40000000000,
+ "blocks": 656,
+ "engine": "third",
+ "binary_sha256": "c0adb001bfdaade6723c98736cf99f91fa32f7c10ce79dddcf6ca76ea02d3fdd",
+ "source_sha256": "63fd5f81a0dbd016049a3a0f7c12b07c05f2d9bf9fbbaa88a25d118a09eb4f28",
+ "layer": "N58-104 LOW=6500000000000 HIGH=11555555555555 S=[20000000000000,46222222222215) block=40000000000 engine=third c0adb001bfdaade6723c98736cf99f91fa32f7c10ce79dddcf6ca76ea02d3fdd src=63fd5f81a0dbd016049a3a0f7c12b07c05f2d9bf9fbbaa88a25d118a09eb4f28 sparse=fb3b1151d50d3a270a97765cac7a2b89fbafcf989ef1a4135bfa9e2971b609c6 sparse_src=b2e616209f6e20eef4e31fe57bade239a7c7c624406b826ba2590cfa2ca71ef2",
+ "five_lines": 744984,
+ "distinct_fives": 744984,
+ "fives_with_largest_member_up_to_high": 28290,
+ "multi_extension_lines": 35,
+ "six_sets": [],
+ "engine_totals": {
+  "S_done": 26222222222215,
+  "pairs": 2776179361343,
+  "S_ge3": 253652953528,
+  "triples": 10644487333944,
+  "4-sets": 1060958135594,
+  "5-sets": 744984,
+  "6-sets": 0,
+  "multi-ext-4sets": 35,
+  "ext_cand": 31006611834799,
+  "ext_sqrt": 1183066520
+ },
+ "fives_csv_sha256": "da052233bafb333dbc46c9a56a355401a0f95018ae496458423d60e1841b33b4",
+ "inside_csv_sha256": "86171b704aabf2c5d9acc80964f628474118fc75324cd3fcf6408f7380026a4d",
+ "problems": [],
+ "problem_count": 0
+}

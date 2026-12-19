@@ -1,0 +1,108 @@
+{
+  "second_largest_cap": 22400000000000,
+  "prior_cap": 20000000000000,
+  "prior_sha256": "0be2f6b336ffbeedf2e6af03d7177fe198c8bd92e19f7628b900083ad8f7d09e",
+  "ordinary_sum_floor": 20000000000000,
+  "ordinary_manifest_sha256": "aa6662b4f2cdecf16c145adc0c0a096d78b8d53289d0fc0d07842145e8f5ded7",
+  "cohorts": {
+    "2": {
+      "scale": 4,
+      "previous_rows": 1816493,
+      "ordinary_rows": 423999,
+      "ordinary_sha256": "386f6a898062927f034ac8a16881995a7edc04a303222a96adbebe833158d0b4",
+      "closure_sha256": [
+        "36c5287a6dd56848714b2e70a8764586a0dbf44f1abe3b02c89b3cc2c185d4e4",
+        "36c5287a6dd56848714b2e70a8764586a0dbf44f1abe3b02c89b3cc2c185d4e4"
+      ],
+      "tail_fives": [
+        [
+          4211857169424,
+          4942809676800,
+          5389043385600,
+          5503563770425,
+          46131424920576
+        ],
+        [
+          4252331669128,
+          5108110677128,
+          5252434011272,
+          5508668878472,
+          16042837491128
+        ],
+        [
+          4558076240200,
+          5101712080200,
+          5338327440825,
+          5446492759800,
+          11056276009800
+        ],
+        [
+          4561266162978,
+          5254585753698,
+          5446124431938,
+          5543617714146,
+          25301887585983
+        ],
+        [
+          4581250584194,
+          4702099181687,
+          5234851976162,
+          5483975201282,
+          8170690428002
+        ],
+        [
+          4582249330178,
+          4847133402722,
+          5124346392503,
+          5472573102178,
+          10830205926722
+        ],
+        [
+          4592822330450,
+          4766065862450,
+          5287393114511,
+          5567780174450,
+          52254404553650
+        ],
+        [
+          4632227824562,
+          5041346371607,
+          5208403147922,
+          5289805980914,
+          35912548255922
+        ]
+      ],
+      "total_rows": 2240500,
+      "independent_closures": 2,
+      "positive_controls_per_closure": 5,
+      "positive_sextuples": []
+    },
+    "3": {
+      "scale": 9,
+      "previous_rows": 1096998,
+      "ordinary_rows": 257974,
+      "ordinary_sha256": "c9de53072b78c5f7a8a3b34a66c8a311a5c95ca9d54c6d1b54b7ea11931d5406",
+      "closure_sha256": [
+        "59920f1e7deb9f2aef8a3c3d2fff84bc3e065167aabb0dbc11ffb32d8bb4895b",
+        "59920f1e7deb9f2aef8a3c3d2fff84bc3e065167aabb0dbc11ffb32d8bb4895b"
+      ],
+      "tail_fives": [],
+      "total_rows": 1354972,
+      "independent_closures": 2,
+      "positive_controls_per_closure": 5,
+      "positive_sextuples": []
+    }
+  },
+  "tail_certificate_sha256": "708c4c9d4f67a3d736d384fa1ab4fe9074a1f0c74f99bf97177126e61ada277a",
+  "lean_source_sha256": "98151911df6936d89459c49a0063b01f3fea8b5790246682e585a3d1ba1ab221",
+  "allowed_four_smallest_sum_mod_48": [
+    4,
+    5,
+    8,
+    13,
+    20,
+    29,
+    37,
+    40
+  ]
+}

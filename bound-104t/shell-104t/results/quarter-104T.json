@@ -1,0 +1,38 @@
+{
+ "E4": 6500000000000,
+ "F4": 26000000000000,
+ "H_engine_top": 14500000000000,
+ "archive_rows_in_shell": 73719,
+ "archive_by_pattern": {
+  "H": 43391,
+  "X": 30328
+ },
+ "engine_rows_above_cut_ignored": 0,
+ "engine_fives": 77677,
+ "engine_by_mode": {
+  "H": 21440,
+  "X": 56237
+ },
+ "engine_below_floor": 45668,
+ "engine_at_or_above_floor": 32009,
+ "band_fives_in_shell": 39033,
+ "band_fives_up_to_H_top": 4670,
+ "H_engine_fives_above_floor": 4670,
+ "H_engine_equals_band_up_to_H_top": true,
+ "archive_rows_engine_must_find": 45668,
+ "archive_rows_engine_found": 45668,
+ "union_rows": 140091,
+ "union_by_pattern": {
+  "H": 82424,
+  "X": 57667
+ },
+ "union_csv_sha256": "3c1fcb826fd0a14bf1eeac7e3b6ad34a8c97f3413f8c613290f828eb3d8efe99",
+ "inputs_sha256": {
+  "archive": "23904d2f886445a36762a2e758ed020717764f7a621be8bfb874ba31dd9e9ed5",
+  "H_engine": "59843d6146d74c613f2d8624a4d3eec48261cc0964a643cc1db04b157577c6bf",
+  "band_H": "de07187b61059d6010497d06970bdbdc40141e9544db492fdc2ba6d6905df5ba",
+  "X": "546c15e6760062e979fbd18435fb533989f26dfd3bfcc9ace00163a5f2e931d2"
+ },
+ "problem_count": 0,
+ "problems": []
+}

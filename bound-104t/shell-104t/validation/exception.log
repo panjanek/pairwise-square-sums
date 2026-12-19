@@ -1,0 +1,10 @@
+== exception mode, shell (10T,12T]
+inventory fives 209, shell fives (E<u3, G<u4<=F) 209
+controls: 209 fives, 627 bases in 627 windows; obliged bases found 499, other bases found 0 / skipped 128, fives without obliged base 0, failures 0
+== exception mode, top layer 11T < u4 <= 12T
+inventory fives 209, shell fives (E<u3, G<u4<=F) 183
+controls: 183 fives, 549 bases in 549 windows; obliged bases found 436, other bases found 0 / skipped 113, fives without obliged base 0, failures 0
+== homogeneous mode from shellx.c, shell (10T,12T] (same source, mod-3 rule on), one in 4
+sampling one in 4: 80 of 317 shell fives
+inventory fives 317, shell fives (E<u3, G<u4<=F) 80
+controls: 80 fives, 240 bases in 240 windows; obliged bases found 214, other bases found 0 / skipped 26, fives without obliged base 0, failures 0

@@ -1,0 +1,119 @@
+{
+  "ceiling": 104000000000000,
+  "two_routes_identical": [
+    "3",
+    "4",
+    "slab2",
+    "slab3",
+    "regular",
+    "quarter",
+    "regular_u4_le_5T",
+    "derived_regular",
+    "derived_quarter"
+  ],
+  "lists": {
+    "3": {
+      "rows": 1400765,
+      "sha256": "89f6be618ff1fe9d78ef2ebd51b511152d50887dc24161b09e90c30a9643ffe1",
+      "min_four_smallest_sum": 2910063312416,
+      "max_four_smallest_sum": 19999871036041,
+      "rows_with_S_at_least_12T": 294305,
+      "min_u3": 2888889007088,
+      "max_u4": 11555548969202,
+      "cut_58_5T": {
+        "rows": 410236,
+        "sha256": "6354208dbe8f83a71f68a3934ea9f382d8323bdf00ff122abd737b170b70c49b"
+      }
+    },
+    "4": {
+      "rows": 1000686,
+      "sha256": "d57f180f552eb8452de6d980de12b3b3b243e8660c15d4d8382a1b5058383658",
+      "min_four_smallest_sum": 1655715701000,
+      "max_four_smallest_sum": 19793072189000,
+      "rows_with_S_at_least_12T": 11808,
+      "min_u3": 1625000066487,
+      "max_u4": 6499994118408,
+      "cut_58_5T": {
+        "rows": 285594,
+        "sha256": "16166417812264ed237fc9c3e220710a2838d4271d89eb82ae871ae6847db690"
+      }
+    },
+    "quarter": {
+      "rows": 73719,
+      "sha256": "d5fcea6c1a30df3bd35df4591a4062482591e53b194e6debd2b26e9a8d462895",
+      "min_four_smallest_sum": 6616825069700,
+      "max_four_smallest_sum": 19999966058696,
+      "rows_with_S_at_least_12T": 58998,
+      "min_u3": 6500015010962,
+      "max_u4": 25999688630098,
+      "cut_58_5T": {
+        "rows": 32717,
+        "sha256": "857cfc27c715894a5f0ca854ea1f0f4319bafe44686556670f39d2dced17aeba"
+      }
+    }
+  },
+  "sixteenth": {
+    "archive_rows": 1000686,
+    "census_fives_with_fifth_member_inside": 3,
+    "rows": 1000689,
+    "sha256": "a7d250665ddde4ea4b433f3c5019de9d7f19b63c83fee141eaf13a10e2a57409",
+    "census_part_sha256": "5291a4900c10343e2cf963a36a44193f39173c3da396e8700d1936a251a08093",
+    "max_u4": 6499994118408,
+    "max_four_smallest_sum_archive": 19793072189000
+  },
+  "ninth": {
+    "archive_rows": 1400765,
+    "old_census_fives_fourth_member_up_to_6500G": 1074,
+    "old_census_fives_with_fifth_member_inside": 179,
+    "old_census_part_sha256": "0bca78cb762bf4a9b284cdcad5ee04b5597fad864c598f7ed93af359b41ab4e9",
+    "largest_quotient_allowed": 11555555555555,
+    "census_sources": {
+      "four-native-5600000000000.json": {
+        "rows": 8,
+        "fourth_member_range": [
+          5000000000000,
+          5600000000000
+        ],
+        "sha256": "708c4c9d4f67a3d736d384fa1ab4fe9074a1f0c74f99bf97177126e61ada277a"
+      },
+      "third-band-6000000000000.json": {
+        "rows": 114,
+        "fourth_member_range": [
+          5600000000000,
+          6000000000000
+        ],
+        "sha256": "6c760afe88cb144fa3f3960983e1413100bf1ce5cfeaf9f7d92f0cf88ade7e79"
+      },
+      "third-band-6500000000000.json": {
+        "rows": 952,
+        "fourth_member_range": [
+          6000000000000,
+          6500000000000
+        ],
+        "sha256": "99a4567f1ef965c45e0aafc99d361be6b4199784fb9f36036ab0596c11c3f580"
+      },
+      "four-native-5800000000000.json": {
+        "rows": 39,
+        "all_present": true
+      }
+    },
+    "rows_without_new_census": 1400944,
+    "sha256_without_new_census": "1311a8728f2f7bd29df141af2a8312d2e37182fd9e8c05dc28c4fc08eb81b974",
+    "new_census_fives": 28290,
+    "new_census_file_sha256": "86171b704aabf2c5d9acc80964f628474118fc75324cd3fcf6408f7380026a4d",
+    "rows": 1429234,
+    "sha256": "d51504b35b98652c53b5b6bae3fc2565f3fe01a5d0be3d18fc5a875d57a5c213",
+    "complete": true,
+    "max_u4": 11555548969202
+  },
+  "quarter": {
+    "rows": 73719,
+    "sha256": "23904d2f886445a36762a2e758ed020717764f7a621be8bfb874ba31dd9e9ed5",
+    "patterns": {
+      "H": 43391,
+      "X": 30328
+    },
+    "rows_up_to_58_5T": 32717,
+    "max_u4": 25999688630098
+  }
+}

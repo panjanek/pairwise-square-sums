@@ -1,0 +1,14 @@
+{
+ "about": "sha256_in_certificates is the hash by which the certificates four-native-*.json name the file. One file differs from it: build-bins.sh, in which the folder of the two .cpp files is this folder.",
+ "sources": [
+  {"file": "close_four.cpp", "sha256": "0d5ac51534f449f598acd75b98477231bb41f5c41c0aec62ca580acce1d95817", "sha256_in_certificates": "0d5ac51534f449f598acd75b98477231bb41f5c41c0aec62ca580acce1d95817"},
+  {"file": "four_factors.cpp", "sha256": "1da0829ec8d92cb68d5705ac0df5b3d43d2b08baa444d1b6856cd081a437e990", "sha256_in_certificates": "1da0829ec8d92cb68d5705ac0df5b3d43d2b08baa444d1b6856cd081a437e990"},
+  {"file": "close_four.cpp.bins.patch", "sha256": "20f2e4802f869370bc7fcc428e4711cbd9b4fe652956fbb173c116ce411090fe", "sha256_in_certificates": "20f2e4802f869370bc7fcc428e4711cbd9b4fe652956fbb173c116ce411090fe"},
+  {"file": "four_factors.cpp.bins.patch", "sha256": "19dbf65ea5a3f8cc3bf7053a0da2aad7c3d0de8e0cff326fd0a62a1539432481", "sha256_in_certificates": "19dbf65ea5a3f8cc3bf7053a0da2aad7c3d0de8e0cff326fd0a62a1539432481"},
+  {"file": "four_bins.h", "sha256": "2517459a920d5f69292a9cd315e8da68ffc4233fa6aaa6b881a808ae9bae9490", "sha256_in_certificates": "2517459a920d5f69292a9cd315e8da68ffc4233fa6aaa6b881a808ae9bae9490"},
+  {"file": "close_bucket.cpp", "sha256": "298a87284a5cc81c4a7365a1671910dad81bb8f8489821cc753cb751afd97661", "sha256_in_certificates": "298a87284a5cc81c4a7365a1671910dad81bb8f8489821cc753cb751afd97661"},
+  {"file": "build-bins.sh", "sha256": "384e1536ff776254c989e3ece5cdc753aea632aa69cd559046d290bc704d1316", "sha256_in_certificates": "7142a83c134e9b885c10fcaeb48f9e0e1498f1aed679de5ad8c2647a46a3d15c"},
+  {"file": "build-tail.sh", "sha256": "ec70fdae5db0b857cc72139fe3f63bac214428e61fc82cd9ad420df8418b6d54", "sha256_in_certificates": "ec70fdae5db0b857cc72139fe3f63bac214428e61fc82cd9ad420df8418b6d54"},
+  {"file": "build-close.sh", "sha256": "357f99b44dbe31c827c83f858faa1349c0ea470a8d947ca26f5236d19b2ba5af", "sha256_in_certificates": "357f99b44dbe31c827c83f858faa1349c0ea470a8d947ca26f5236d19b2ba5af"}
+ ]
+}

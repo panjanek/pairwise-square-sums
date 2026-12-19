@@ -1,0 +1,115 @@
+{
+ "ceiling": 104000000000000,
+ "shell": {
+  "fives": 186689,
+  "layers": [
+   "A26-30",
+   "M30-31",
+   "M31-33",
+   "M33-34",
+   "M34-45",
+   "M45-58",
+   "M58-104"
+  ],
+  "scaled_copies_expected": 51177,
+  "scaled_copies_found": 51177,
+  "closure": {
+   "receipt": "main-104T.closure.json",
+   "ok": true,
+   "rows": 186689,
+   "multiplier": 1,
+   "input_sha256": "7f716570ed59be51192f85e5fd3b428781d6a7644a0e9038b2a6c0c83f54f5d5",
+   "rows_with_extension": 0
+  },
+  "ok": true
+ },
+ "quarterShell_and_quarterException": {
+  "fives": 140091,
+  "by_pattern": {
+   "H": 82424,
+   "X": 57667
+  },
+  "archive_rows": 73719,
+  "band_fives": 39033,
+  "exception_layers": [
+   "QX-A",
+   "QX30-31",
+   "QX31-33",
+   "QX33-34",
+   "QX34-45",
+   "QX45-58",
+   "QX58-104"
+  ],
+  "scaled_copies_expected": 93546,
+  "scaled_copies_found": 93546,
+  "closure": {
+   "receipt": "quarter-104T.closure.json",
+   "ok": true,
+   "rows": 140091,
+   "multiplier": 4,
+   "input_sha256": "3c1fcb826fd0a14bf1eeac7e3b6ad34a8c97f3413f8c613290f828eb3d8efe99",
+   "rows_with_extension": 0
+  },
+  "ok": true
+ },
+ "sixteenth": {
+  "rows": 1000689,
+  "archive_rows": 1000686,
+  "census_fives": 3,
+  "closure": {
+   "receipt": "closure-sixteenth.json",
+   "ok": true,
+   "rows": 1000689,
+   "multiplier": 16,
+   "input_sha256": "a7d250665ddde4ea4b433f3c5019de9d7f19b63c83fee141eaf13a10e2a57409",
+   "rows_with_extension": 0
+  }
+ },
+ "ninthShell": {
+  "rows": 1429234,
+  "archive_rows": 1400765,
+  "old_census_fives": 179,
+  "new_census_fives": 28290,
+  "new_census_all_fives": 744984,
+  "controls": {
+   "A_scaled_copies": {
+    "corpus_fives": 8153650,
+    "expected": 468373,
+    "found": 468373,
+    "missing": 0,
+    "expected_from_a_multiplier_above_1": 466770
+   },
+   "B_band_censuses": {
+    "band_fives_in_region": 25489,
+    "found_in_census": 25489,
+    "homogeneous_census_fives": 25489,
+    "of_those_band_fives": 25489
+   },
+   "C_quarter_shell": {
+    "quarter_fives_in_region": 17350,
+    "found_in_census": 17350,
+    "census_fives_of_quarter_patterns_up_to_26T": 17350,
+    "of_those_in_quarter_list": 17350
+   }
+  },
+  "closure_archive_and_old_census_part": {
+   "receipt": "closure-ninth-archive-part.json",
+   "ok": true,
+   "rows": 1400944,
+   "multiplier": 9,
+   "input_sha256": "1311a8728f2f7bd29df141af2a8312d2e37182fd9e8c05dc28c4fc08eb81b974",
+   "rows_with_extension": 0
+  },
+  "closure_new_census_part": {
+   "receipt": "closure-ninth-new-census-part.json",
+   "ok": true,
+   "rows": 28290,
+   "multiplier": 9,
+   "input_sha256": "86171b704aabf2c5d9acc80964f628474118fc75324cd3fcf6408f7380026a4d",
+   "rows_with_extension": 0
+  },
+  "ok": true
+ },
+ "problems": [],
+ "verdict": "all hypotheses of largest_gt for F = 104T are backed by a list and its closure"
+}

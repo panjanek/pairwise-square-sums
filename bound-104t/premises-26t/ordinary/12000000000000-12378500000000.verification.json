@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "verification_script_sha256": "026a59c23db7a93963208d551d1baf11fe867c597bcfc3daedac06458d8e0c13",
+  "frontier": 12378500000000,
+  "third_largest_strict_lower_bound": 3094625000000,
+  "bound_improvement_percent_vs_previous": 3.154166666666658,
+  "completed_blocks": 82,
+  "attempted_blocks": 82,
+  "baseline_primitive_near_misses": 983,
+  "unique_five_sets_in_added_interval": 133789,
+  "cumulative_unique_five_sets": 6941643,
+  "primitive_near_misses_in_added_interval": 148,
+  "new_primitive_near_misses": 8,
+  "new_square_total_near_misses": 5,
+  "cumulative_primitive_near_misses": 991,
+  "cumulative_square_total_near_misses": 633,
+  "new_euler_square_histogram": {
+    "2": 1,
+    "0": 3,
+    "1": 4
+  },
+  "positive_sextuples": [],
+  "capacity_high_water": {
+    "representations": 288,
+    "divisors": 5760,
+    "extensions": 2
+  },
+  "total_quadruples": 135601095966,
+  "smallest_new_near_misses_by_largest_member": [
+    [
+      333633744738,
+      520352940258,
+      1495801039618,
+      1700635188546,
+      3594159097218,
+      6616607396823
+    ],
+    [
+      113595033438,
+      625871174238,
+      655344546226,
+      1978466355378,
+      2528603200818,
+      6980935531698
+    ],
+    [
+      43864649928,
+      787315829553,
+      1882623830472,
+      2591497974472,
+      3398125017672,
+      9475705094472
+    ],
+    [
+      11783135800,
+      68124846600,
+      113504545800,
+      376086739464,
+      514733992425,
+      11728050070536
+    ],
+    [
+      4133266425,
+      92659276800,
+      1103170454800,
+      4121985484800,
+      6955728537600,
+      58879190294784
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "about": "sha256_as_compiled is the hash of the source file as it was compiled; the block records name it (src=). The file published here differs from it in comment lines only: references to files that are not part of this package were reworded. Compiled with the same options, both texts give the same program.",
+ "sources": [
+  {"file": "shell.c", "sha256": "ee7c320c03aee994d2dd2fe7d277eabcb7c0bcdfa1700abead79461228cf476b", "sha256_as_compiled": "0fd2212ba9b81fac65e477db07e3e0b2db458faf3016e1ff672bf1281b04d70f", "comment_lines_changed": 4},
+  {"file": "shell49.c", "sha256": "c395c6816231585c34509125bca6e52474f546329038407f44e4aae121146f57", "sha256_as_compiled": "30936e02ad470a78ffe1d2b2f9f7ba9aaae7087bff748a6b294d368bee1d384a", "comment_lines_changed": 5},
+  {"file": "shellx.c", "sha256": "96b657626feb57408bf4253f8614989f37245d718a387d3399d80eaf4ba659fa", "sha256_as_compiled": "ed649f4c60243f54c32455c8239d218e5fddde01bb0dee2b1a4df4e841b96223", "comment_lines_changed": 5},
+  {"file": "shellx49.c", "sha256": "46731f8e1e9cc1f6e12b754f4cf6ac5c1820f31a352f14c7e0d6a214edb584dc", "sha256_as_compiled": "bdc39271ff3fd5904587f966dd1b67df9d44deaad70216e38479561237b2cbbd", "comment_lines_changed": 6},
+  {"file": "census.c", "sha256": "2e99860926cc0dd62026dcd5f9ad70192510154c6b3f25ab282f47d68c079616", "sha256_as_compiled": "63fd5f81a0dbd016049a3a0f7c12b07c05f2d9bf9fbbaa88a25d118a09eb4f28", "comment_lines_changed": 2},
+  {"file": "census-sparse.c", "sha256": "7f19ab86cb37ac6c5d5aa61ea63b5242d54f6c156cd42ed6b28f5f55c162d887", "sha256_as_compiled": "b2e616209f6e20eef4e31fe57bade239a7c7c624406b826ba2590cfa2ca71ef2", "comment_lines_changed": 2}
+ ]
+}

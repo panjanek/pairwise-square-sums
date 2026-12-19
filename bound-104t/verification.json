@@ -1,0 +1,233 @@
+{
+ "tool": "verify.py",
+ "tool_sha256": "23f7be3c93238ff17fd1ff9719889ceef179c320ac571fb3b0a4ffdd2ae47120",
+ "sha256sums_sha256": "b89eb25c8ace2d4e2938f3ad7bdc7457c5884dc92ec48b52bec8688c800567d4",
+ "python": "3.12.3",
+ "options": [
+  "--closure",
+  "--release"
+ ],
+ "passed": true,
+ "checks": [
+  {
+   "check": "integrity: 220 files equal their lines in SHA256SUMS",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Lean: 27 files, every import is one of them or Mathlib/Std, all are used by ShellLargest",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Lean: no sorry, native_decide, axiom, unsafe or implemented_by in any file",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Lean: largest_gt_104T has the thirteen hypotheses named in README.md and concludes 104T < v 5",
+   "passed": true,
+   "detail": "['ordinaryAll', 'quarter', 'ninth', 'a', 'b', 'c', 'prior', 'band', 'shell', 'quarterShell', 'quarterException', 'sixteenth', 'ninthShell', 'v', 'six']"
+  },
+  {
+   "check": "Lean: check.out records the compile of these 27 files, by hash, and ends with CHECK OK",
+   "passed": true,
+   "detail": "hashes equal True, compiled 27"
+  },
+  {
+   "check": "Lean: the kernel replay passed and no theorem uses an axiom beyond propext, Classical.choice, Quot.sound",
+   "passed": true,
+   "detail": "4831 declarations"
+  },
+  {
+   "check": "fives/main-104T.csv: 186,689 distinct fives, the file its receipt names",
+   "passed": true,
+   "detail": "sha256 7f716570ed59be51"
+  },
+  {
+   "check": "fives/quarter-104T.csv: 140,091 distinct fives, the file its receipt names",
+   "passed": true,
+   "detail": "sha256 3c1fcb826fd0a14b"
+  },
+  {
+   "check": "fives/ninth-census-104T.csv: 744,984 distinct fives, the file its receipt names",
+   "passed": true,
+   "detail": "sha256 da052233bafb333d"
+  },
+  {
+   "check": "fives/band-fives-26T.csv: 224,009 distinct fives, the file its receipt names",
+   "passed": true,
+   "detail": "sha256 397d00a90ba638dd"
+  },
+  {
+   "check": "main shell list: all members in one class 2 or 18 mod 32, none divisible by 3, 26T < u3, u4 <= 104T",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "quarter shell list: every row is of the homogeneous or the exception pattern, 26T < 4 u3, 4 u4 <= 104T",
+   "passed": true,
+   "detail": "homogeneous 82,424, exception 57,667"
+  },
+  {
+   "check": "ninth-scale census list: fourth member in (6.5T, 104T/9], four-smallest sum in [20T, 46,222,222,222,215)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "ninth-scale census list: the fives with fifth member up to 104T/9 are the list the scale-9 closure used",
+   "passed": true,
+   "detail": "28,290 fives"
+  },
+  {
+   "check": "band list: homogeneous fives with fourth member up to 26T and four-smallest sum at least 20T, counts per band",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "band list: its fives with 6.5T < u3 and u4 <= 26T are in the quarter shell list (homogeneous quotients)",
+   "passed": true,
+   "detail": "39,033 fives"
+  },
+  {
+   "check": "band list: the record that names it also names the comparison of both executions of the band censuses",
+   "passed": true,
+   "detail": "4,670 fives found by both searches up to 58T"
+  },
+  {
+   "check": "closures: five receipts, each for the list its record names, two methods agreeing on every row, no row with a sixth member",
+   "passed": true,
+   "detail": "scales 1, 4, 16, 9 and 9; 2,756,703 rows"
+  },
+  {
+   "check": "closures: the lists of the sixteenth and ninth scale are the archive rows plus the census fives the records name",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "closures: the summary of the step to 104T has no problem and backs all five new hypotheses",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "shell: 21 layers, 6,691 blocks, contiguous blocks that end at each layer's last base sum",
+   "passed": true,
+   "detail": "3,955 up to 58T, 2,736 from 58T to 104T"
+  },
+  {
+   "check": "shell: every first execution covered its whole block and found no six",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "shell: every block has a second execution equal to the first in every counter, one block settled by a third",
+   "passed": true,
+   "detail": "settled: [('M58-104', 226200000000000, {'4-sets': ('1412164844', '1412164845'), 'ext_cand': ('45804531818', '45804531854')})]"
+  },
+  {
+   "check": "shell: the engine source named in each layer's record is a file of shell-104t/engine (sources.json)",
+   "passed": true,
+   "detail": "6 sources"
+  },
+  {
+   "check": "shell: the block counters of the first execution add up to the totals of the collected lists",
+   "passed": true,
+   "detail": "main shell 2,510,217,352,380 fours and 613,541 five lines; census 1,060,958,135,594 and 744,984"
+  },
+  {
+   "check": "bands: 13 censuses, 19,400 blocks, each tiling the base sums from 20T to 4 HIGH - 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "bands: every block has a second execution with the same ten counters and the same output hash",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "bands: the source of every engine is in bands/sources (sources.json); the program of the first execution was rebuilt from it",
+   "passed": true,
+   "detail": "6 sources"
+  },
+  {
+   "check": "bands: the block counters add up to the recorded totals; 224,009 fives, no six",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "certificates: the 13 band certificates name the fives of the published band list, band by band, and the counts of the block records",
+   "passed": true,
+   "detail": "224,009 fives, no six"
+  },
+  {
+   "check": "certificates: the censuses of all fours with fourth member up to 6.5T list fives of their ranges and no six; the shell search used these fives",
+   "passed": true,
+   "detail": "1,074 fives; 179 are in the ninth-scale list and 3 in the sixteenth-scale list"
+  },
+  {
+   "check": "certificates: the lists of quotient fives grow from step to step by the rows each certificate names, each list closed twice, no six",
+   "passed": true,
+   "detail": "2,844,505 rows at scale 4 and 1,722,543 at scale 9 up to 26T"
+  },
+  {
+   "check": "certificates: every certificate names its predecessor, its census and its Lean file by the hash of a file of this folder",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "certificates: none of the 24 reports a six",
+   "passed": true,
+   "detail": "311 of the 1,146 hashes they hold name files or lists of this folder; the others name files that are not published"
+  },
+  {
+   "check": "ordinary census: four runs join without a gap from four-smallest sum 12T to 20T, no six, both checks of each run passed",
+   "passed": true,
+   "detail": "1,057 blocks, 2,560,542 fives"
+  },
+  {
+   "check": "near misses: the catalogue has 2,987 distinct sets of six, each with exactly 14 square pair sums",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "near misses: the 37 of the shell search are the fours with two fifth members of its outputs, each with 14 square sums",
+   "passed": true,
+   "detail": "2 not in the catalogue"
+  },
+  {
+   "check": "release: ninth-104T.csv: 1,429,234 fives, the list its record names, quotients with 26T < 9 u3 and 9 u4 <= 104T",
+   "passed": true,
+   "detail": "largest quotient 11,555,548,969,202 of at most 11,555,555,555,555"
+  },
+  {
+   "check": "release: ninth-104T.csv is the list of the first scale-9 closure plus the 28,290 census fives of the second",
+   "passed": true,
+   "detail": "1,400,944 + 28,290 fives"
+  },
+  {
+   "check": "release: sixteenth-104T.csv: 1,000,689 fives, the list its record names, quotients with 26T < 16 u3 and 16 u4 <= 104T",
+   "passed": true,
+   "detail": "largest quotient 6,499,994,118,408 of at most 6,500,000,000,000"
+  },
+  {
+   "check": "closure repeated: main-104T.csv at scale 1: no sixth member for any of 186,689 fives",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "closure repeated: quarter-104T.csv at scale 4: no sixth member for any of 140,091 fives",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "closure repeated: ninth-census-inside.csv at scale 9: no sixth member for any of 28,290 fives",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "closure repeated: band-fives-26T.csv at scale 1: no sixth member for any of 224,009 fives",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}
